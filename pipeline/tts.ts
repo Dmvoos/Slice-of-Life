@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import { createHash } from 'node:crypto';
 import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
@@ -10,7 +11,7 @@ import {
   type AudioManifestBeat,
 } from '../engine/schema/timeline.schema';
 import { evaluateAbtGate } from './abt-gate';
-import { episodeAudioDir, episodeDir, publicEpisodeAudioDir } from './paths';
+import { EPISODES_DIR, episodeAudioDir, episodeDir, publicEpisodeAudioDir } from './paths';
 
 /**
  * STUDIO SUARA & TIMING ENGINE (Gemini 3.8 Flash TTS + FFmpeg)
@@ -193,18 +194,13 @@ function applyTempoFfmpeg(wavBuffer: Buffer, tempo?: number): Buffer {
 function applyInnerMonologueFilterFfmpeg(wavBuffer: Buffer): Buffer {
   const tmpIn = path.join(os.tmpdir(), `sol_inner_in_${process.pid}_${Date.now()}.wav`);
   const tmpOut = path.join(os.tmpdir(), `sol_inner_out_${process.pid}_${Date.now()}.wav`);
-  // Upgraded v4.2 Inner-Thought Audio Signature:
-  // Warm intimate proximity EQ (cut harsh 2.9kHz presence, roll off >5.8kHz air)
-  // + smooth diffuse 0.72s inner-thought reverb (~15% wet) so ears instantly separate
-  // inner monologue from crisp dry real-world dialogue.
+  // Close-Mic Crisp Broadcast EQ (Shorts storytelling narrator: dry, punchy, clear consonants)
   const filter = [
-    'highpass=f=110',
-    'equalizer=f=210:t=q:w=1.1:g=2.8',
-    'equalizer=f=2900:t=q:w=1.3:g=-3.8',
-    'lowpass=f=5800',
-    'aecho=0.82:0.78:42|95|168|265|390|540|720:0.17|0.14|0.11|0.08|0.055|0.035|0.02',
-    'acompressor=threshold=-22dB:ratio=2.8:attack=6:release=70:makeup=5.5dB',
-    'alimiter=limit=0.82',
+    'highpass=f=90',
+    'equalizer=f=180:t=q:w=1.0:g=2.0',
+    'equalizer=f=3200:t=q:w=1.2:g=2.2',
+    'acompressor=threshold=-20dB:ratio=3.2:attack=5:release=60:makeup=5dB',
+    'alimiter=limit=0.88',
   ].join(',');
   try {
     fs.writeFileSync(tmpIn, wavBuffer);
@@ -431,15 +427,79 @@ async function synthesizeBeatViaCli(
   throw new Error('Exhausted TTS retries');
 }
 
+interface TtsCacheEntry {
+  hash: string;
+  text: string;
+  voice: string;
+  style: string;
+  model: string;
+}
+
+function computeBeatCacheHash(params: {
+  text: string;
+  voice: string;
+  style: string;
+  model: string;
+}): string {
+  return createHash('sha256').update(JSON.stringify(params)).digest('hex');
+}
+
+const AUDITION_VOICES = ['Orus', 'Charon', 'Alnilam', 'Iapetus'] as const;
+const AUDITION_TEXT =
+  'Kamis sore. Evaluasi kamar kos. Semalam Bu Rohmah kirim pengumuman di grup. Penghuni kamar paling tenang, bulan depan bebas biaya tambahan. Itu cuma satu kalimat yang aku baca.';
+const AUDITION_STYLE =
+  'urgent crisp close-mic Indonesian male storyteller, tight punchy cadence, clear consonants, dry studio broadcast delivery, slight narrative tension without shouting';
+
+async function runVoiceAudition(client: GoogleGenAI | null, model: string): Promise<void> {
+  const auditionDir = path.join(EPISODES_DIR, '_voice_audition');
+  fs.mkdirSync(auditionDir, { recursive: true });
+  console.log(`[TTS Audition] Model=${model}, voices=${AUDITION_VOICES.join(', ')}`);
+
+  for (let i = 0; i < AUDITION_VOICES.length; i++) {
+    const voice = AUDITION_VOICES[i];
+    const filename = `${String(i + 1).padStart(2, '0')}_${voice}.wav`;
+    const outPath = path.join(auditionDir, filename);
+    console.log(`[TTS Audition] Generating ${filename} (${voice})...`);
+
+    const rawWav = client
+      ? await synthesizeBeatWav(client, model, AUDITION_TEXT, voice, AUDITION_STYLE)
+      : await synthesizeBeatViaCli(model, AUDITION_TEXT, voice, outPath, AUDITION_STYLE);
+
+    const tempoWav = applyTempoFfmpeg(rawWav, 1.22);
+    const trimmedWav = trimAndTightenWavSilence(tempoWav);
+    const finalWav = applyInnerMonologueFilterFfmpeg(trimmedWav);
+    fs.writeFileSync(outPath, finalWav);
+
+    const metrics = parseWavAndExtractEnvelope(finalWav, FPS);
+    console.log(
+      `  -> ${filename}: ${metrics.durationSec}s (${finalWav.length} bytes)`,
+    );
+  }
+
+  console.log(`[TTS Audition] Done! Files saved to: ${auditionDir}`);
+}
+
 async function main() {
   const args = process.argv.slice(2);
-  const episodeId = args.find((a) => !a.startsWith('--'));
+  const isAudition = args.includes('--audition');
   const force = args.includes('--force');
   const modelFlagIdx = args.indexOf('--model');
   const cliModelOverride = modelFlagIdx >= 0 ? args[modelFlagIdx + 1] : undefined;
+  const episodeId = args.find(
+    (a, idx) => !a.startsWith('--') && (modelFlagIdx < 0 || idx !== modelFlagIdx + 1),
+  );
+
+  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  const model = cliModelOverride || process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
+  const client = apiKey ? new GoogleGenAI({ apiKey, httpOptions: { apiVersion: 'v1beta' } }) : null;
+
+  if (isAudition) {
+    await runVoiceAudition(client, model);
+    return;
+  }
 
   if (!episodeId) {
-    console.error('Usage: npm run tts -- <episodeId> [--force] [--model <tts-model>]');
+    console.error('Usage: npm run tts -- <episodeId> [--force] [--model <tts-model>] | --audition');
     process.exit(1);
   }
 
@@ -499,27 +559,24 @@ async function main() {
     }
   }
 
-  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
-  const model = cliModelOverride || process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
-  const client = apiKey ? new GoogleGenAI({ apiKey, httpOptions: { apiVersion: 'v1beta' } }) : null;
-
   const audioDir = episodeAudioDir(episodeId);
   const pubAudioDir = publicEpisodeAudioDir(episodeId);
   fs.mkdirSync(audioDir, { recursive: true });
   fs.mkdirSync(pubAudioDir, { recursive: true });
 
-  const prevManifestPath = path.join(audioDir, 'audio_manifest.json');
-  const prevTextByBeat = new Map<string, string>();
-  if (fs.existsSync(prevManifestPath)) {
+  const cachePath = path.join(audioDir, '.tts_cache.json');
+  let ttsCache: Record<string, TtsCacheEntry> = {};
+  if (fs.existsSync(cachePath)) {
     try {
-      const prev = JSON.parse(fs.readFileSync(prevManifestPath, 'utf-8')) as {
-        beats?: { id: string; text: string }[];
-      };
-      for (const pb of prev.beats ?? []) {
-        prevTextByBeat.set(pb.id, pb.text);
+      const parsed = JSON.parse(fs.readFileSync(cachePath, 'utf-8')) as Record<
+        string,
+        TtsCacheEntry
+      >;
+      if (parsed && typeof parsed === 'object') {
+        ttsCache = parsed;
       }
     } catch {
-      // ignore invalid previous manifest
+      ttsCache = {};
     }
   }
 
@@ -562,13 +619,22 @@ async function main() {
     const audioEffect = isInnerMonologue ? 'inner_monologue' : 'none';
 
     const voice = beat.voice || scriptData.defaultVoices[beat.speaker] || 'Puck';
+    const beatStyle = beat.style ?? '';
     const wavFilename = `${beat.id}.wav`;
     const wavPath = path.join(audioDir, wavFilename);
     const publicWavPath = path.join(pubAudioDir, wavFilename);
-    const textChanged = prevTextByBeat.get(beat.id) !== beat.text;
+    const cacheHash = computeBeatCacheHash({
+      text: beat.text,
+      voice,
+      style: beatStyle,
+      model,
+    });
+    const cacheHit = Boolean(
+      fs.existsSync(wavPath) && !force && ttsCache[beat.id]?.hash === cacheHash,
+    );
 
     let rawWavBuffer: Buffer;
-    if (fs.existsSync(wavPath) && !force && !textChanged) {
+    if (cacheHit) {
       console.log(
         `[TTS Cache] ${wavFilename} (type=${resolvedDeliveryType}, tempo=${beat.tempo ?? 1.0}x)`,
       );
@@ -583,6 +649,14 @@ async function main() {
       } else {
         rawWavBuffer = await synthesizeBeatViaCli(model, beat.text, voice, wavPath, beat.style);
       }
+      ttsCache[beat.id] = {
+        hash: cacheHash,
+        text: beat.text,
+        voice,
+        style: beatStyle,
+        model,
+      };
+      fs.writeFileSync(cachePath, JSON.stringify(ttsCache, null, 2));
     }
 
     const tempoAdjustedWav = applyTempoFfmpeg(rawWavBuffer, beat.tempo);
@@ -637,7 +711,7 @@ async function main() {
   const isStory60s = scriptData.clipType === 'story_60s';
   const isV7Ep = scriptData.clipType === 'episode' && epNum >= 20;
   const targetMin = isStory60s ? 52 : isV7Ep ? 45 : 18;
-  const targetMax = isStory60s ? 62 : isV7Ep ? 90 : 28;
+  const targetMax = isStory60s ? 62 : isV7Ep ? 60 : 28;
   const withinSweetSpot =
     manifest.totalDurationSec >= targetMin && manifest.totalDurationSec <= targetMax;
   const summary = {
