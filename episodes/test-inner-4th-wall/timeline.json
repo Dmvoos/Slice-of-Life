@@ -1,0 +1,390 @@
+{
+  "episodeId": "test-inner-4th-wall",
+  "title": "Test Klip Inner Monologue + 4th Wall",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "test_clip",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scene": "kasir_minimarket",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.16
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "depan_kasir",
+      "accessories": [
+        "sling_bag",
+        "wristwatch"
+      ]
+    },
+    {
+      "id": "kasir",
+      "name": "Kasir",
+      "variant": "kasir_rompi",
+      "slot": "belakang_kasir",
+      "accessories": [
+        "nametag",
+        "apron_trim"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startSec": 0,
+      "durationSec": 0.884,
+      "postPauseSec": 0.04,
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/test-inner-4th-wall/audio/b01.wav",
+      "lipSyncEnvelope": [
+        0.597,
+        0.803,
+        0.928,
+        0.788,
+        0.607,
+        0.725,
+        0.777,
+        0.513,
+        0.225,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.444,
+        0.67,
+        0.746,
+        0.591,
+        0.451,
+        0.534,
+        0.44,
+        0.182,
+        0,
+        0
+      ],
+      "subtitle": "Iya Kak, nggak apa-apa.",
+      "lighting": "bright_minimarket",
+      "camera": "medium_hero",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "counter_left",
+            "prop": "minuman_kaleng",
+            "anim": "none"
+          },
+          {
+            "slot": "counter_center",
+            "prop": "uang_2000",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "donationJar": true
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "sopan_buru_buru",
+          "posture": "standing",
+          "acting": "nod_awkward",
+          "prop": "uang_2000",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "kasir": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "hookBanner": "TEST: INNER + 4TH WALL",
+      "sfx": [
+        {
+          "id": "pop_ui",
+          "atOffsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "startSec": 0.924,
+      "durationSec": 1.895,
+      "postPauseSec": 0.04,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/test-inner-4th-wall/audio/b02.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Mampus, itu duit parkir terakhir gue.",
+      "lighting": "tense_dilemma",
+      "camera": "closeup_hero_sweat",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "counter_left",
+            "prop": "minuman_kaleng",
+            "anim": "none"
+          },
+          {
+            "slot": "counter_center",
+            "prop": "uang_2000",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "donationJar": true
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "standing",
+          "acting": "micro_tremble",
+          "prop": "uang_2000",
+          "leftProp": "kunci_motor",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "panic_wide",
+            "brows": "worried",
+            "mouth": "wavy_panic",
+            "fx": "sweat_drop"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "kasir": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "heartbeat_loud",
+          "atOffsetSec": 0.05,
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "startSec": 2.859,
+      "durationSec": 1.25,
+      "postPauseSec": 0,
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": false,
+      "audioEffect": "none",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "",
+      "lighting": "comedic_freeze",
+      "camera": "hero_gloom_freeze",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "counter_left",
+            "prop": "minuman_kaleng",
+            "anim": "none"
+          },
+          {
+            "slot": "counter_center",
+            "prop": "uang_2000",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "donationJar": true
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "pegang_dompet",
+          "posture": "standing",
+          "acting": "fourth_wall_stare",
+          "prop": "dompet_kosong",
+          "leftProp": "kunci_motor",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "flat_line",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": true,
+          "visible": true
+        },
+        "kasir": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "vine_boom",
+          "atOffsetSec": 0.02,
+          "volume": 0.72
+        }
+      ]
+    }
+  ]
+}

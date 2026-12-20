@@ -1,0 +1,541 @@
+{
+  "stage_id": "stage_kosan",
+  "alias": "kosan",
+  "label": "Kamar Kosan Anak Rantau — Golden Hour (Indoor 360°)",
+  "description": "Kamar kosan anak rantau standar next-gen PBR: jendela gang berongga dengan sinar Golden Hour & sunbeam/debu, meja kerja PC + pegboard + lampu arsitek, kasur dipan kayu + guling + fairy lights, lemari pakaian, dispenser galon 19L, rak magic com & dus mie instan, kipas angin berputar, jemuran, serta pintu kamar 07 beranimasi.",
+  "zones": [
+    {
+      "id": "zone_kosan_desk",
+      "scene": "stage_kosan",
+      "label": "Zona Meja Belajar & PC Anak Rantau",
+      "description": "Meja creator kayu jati (y=0.72m) menghadap ke dalam ruangan (+Z), monitor IPS budget kos, keyboard mekanikal, lampu arsitek hangat, papan corkboard, rak buku & kursi putar (seat y=0.28m).",
+      "bounds": {
+        "min": [
+          -1.45,
+          0,
+          -3.35
+        ],
+        "max": [
+          1.15,
+          2.65,
+          -0.3
+        ]
+      }
+    },
+    {
+      "id": "zone_kosan_bed",
+      "scene": "stage_kosan",
+      "label": "Zona Kasur Dipan & Jendela Gang Golden Hour",
+      "description": "Kasur dipan kayu rendah (top y=0.29m) dengan sprei linen, selimut garis terakota, bantal & guling, nakas lampu jamur, lampu tumblr, dan jendela gang berteralis besar.",
+      "bounds": {
+        "min": [
+          -3.18,
+          0,
+          -2.05
+        ],
+        "max": [
+          -0.95,
+          2.65,
+          2.65
+        ]
+      }
+    },
+    {
+      "id": "zone_kosan_pantry",
+      "scene": "stage_kosan",
+      "label": "Zona Lemari, Dispenser Galon & Rak Mi Instan",
+      "description": "Lemari pakaian 2 pintu + koper, dispenser galon air 19L biru transparan, rak besi 3 tingkat berisi magic com, teko listrik, dan dus Mie Rantau.",
+      "bounds": {
+        "min": [
+          1.55,
+          0,
+          -3.35
+        ],
+        "max": [
+          3.15,
+          2.85,
+          0.45
+        ]
+      }
+    },
+    {
+      "id": "zone_kosan_door",
+      "scene": "stage_kosan",
+      "label": "Zona Pintu Kamar 07 & Area Tamu / Ibu Kos",
+      "description": "Pintu kamar kos kayu jati beranimasi (doorState) dengan tempelan tata tertib Ibu Kos dan kedalaman lorong kosan di luar.",
+      "bounds": {
+        "min": [
+          1.35,
+          0,
+          0.95
+        ],
+        "max": [
+          3.22,
+          2.45,
+          2.45
+        ]
+      }
+    },
+    {
+      "id": "zone_kosan_center",
+      "scene": "stage_kosan",
+      "label": "Zona Karpet Anyaman, Kipas Angin & Jemuran",
+      "description": "Karpet anyaman terakota tengah ruang, kipas angin berdiri berputar, jemuran handuk, rak sepatu & sendal jepit, serta keranjang laundry.",
+      "bounds": {
+        "min": [
+          -2.45,
+          0,
+          -0.15
+        ],
+        "max": [
+          1.85,
+          2.45,
+          3.25
+        ]
+      }
+    }
+  ],
+  "character_slots": [
+    {
+      "slot_id": "slot_kosan_desk",
+      "zone_id": "zone_kosan_desk",
+      "default_posture": "sitting",
+      "position": [
+        -0.22,
+        0,
+        -1.58
+      ],
+      "rotation_y": 0.06,
+      "default_facing": "Duduk di kursi belajar menghadap meja PC & ruangan (+Z)",
+      "bounding_box": [
+        0.68,
+        1.54,
+        0.62
+      ],
+      "min_clearance_m": 0.55
+    },
+    {
+      "slot_id": "slot_kosan_door",
+      "zone_id": "zone_kosan_door",
+      "default_posture": "standing",
+      "position": [
+        2.04,
+        0,
+        1.62
+      ],
+      "rotation_y": -1.8907963267948966,
+      "default_facing": "Berdiri di ambang pintu kamar 07 menghadap ke dalam (-X/-Z)",
+      "bounding_box": [
+        0.64,
+        1.72,
+        0.46
+      ],
+      "min_clearance_m": 0.55
+    },
+    {
+      "slot_id": "slot_kosan_bed",
+      "zone_id": "zone_kosan_bed",
+      "default_posture": "sitting",
+      "position": [
+        -1.42,
+        0,
+        1.34
+      ],
+      "rotation_y": 1.7507963267948965,
+      "default_facing": "Duduk di tepi kasur menghadap ke tengah kamar (+X)",
+      "bounding_box": [
+        0.64,
+        1.52,
+        0.62
+      ],
+      "min_clearance_m": 0.65
+    },
+    {
+      "slot_id": "slot_kosan_center",
+      "zone_id": "zone_kosan_center",
+      "default_posture": "standing",
+      "position": [
+        -0.88,
+        0,
+        0.24
+      ],
+      "rotation_y": 0.78,
+      "default_facing": "Berdiri di karpet anyaman tengah kamar menghadap kasur/meja (-X/-Z)",
+      "bounding_box": [
+        0.66,
+        1.84,
+        0.48
+      ],
+      "min_clearance_m": 0.65
+    }
+  ],
+  "camera_roles": {
+    "establishing_wide": {
+      "role": "establishing_wide",
+      "preset": "kosan_wide_establish",
+      "alternates": [
+        "kosan_two_shot_desk_friend",
+        "kosan_two_shot_door",
+        "kosan_window_golden"
+      ],
+      "description": "Wide establishing kamar kosan Golden Hour: meja PC, Raka, kasur dipan + guling + jendela senja bersinar, karpet terakota, kipas angin, dan pojok galon.",
+      "safe_headroom_px": 340,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_medium": {
+      "role": "hero_medium",
+      "preset": "kosan_hero_medium",
+      "alternates": [
+        "kosan_two_shot_desk_friend",
+        "kosan_ots_door_to_hero",
+        "kosan_hero_orbit_smug",
+        "kosan_vertical_tilt_reveal",
+        "kosan_desk_macro",
+        "kosan_window_golden",
+        "kosan_ots_desk_screen",
+        "kosan_monitor_screen_clean",
+        "kosan_desk_cup_speaker",
+        "kosan_pov_desk_glance",
+        "kosan_evidence_pc_glow",
+        "kosan_evidence_desk_lamp",
+        "kosan_evidence_fan_spin",
+        "kosan_evidence_power_strip"
+      ],
+      "description": "Medium shot 3/4 Raka duduk di meja belajar/PC dengan tepi meja & lampu arsitek di FG serta kasur/jendela senja di BG.",
+      "safe_headroom_px": 350,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_closeup_tension": {
+      "role": "hero_closeup_tension",
+      "preset": "kosan_hero_closeup",
+      "alternates": [
+        "kosan_hook_pullout",
+        "kosan_hook_pullout_safe",
+        "kosan_dutch_panic",
+        "kosan_vertigo_panic"
+      ],
+      "description": "Close-up ekspresif Raka di meja kerja dengan kontras cahaya sore hangat vs pantulan dingin monitor dan headroom UI >= 340px.",
+      "safe_headroom_px": 360,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "counterpart_reaction": {
+      "role": "counterpart_reaction",
+      "preset": "kosan_door_counterpart",
+      "alternates": [
+        "kosan_door_counterpart_tight",
+        "kosan_door_counterpart_gesture",
+        "kosan_low_angle_door",
+        "kosan_low_angle_door_balanced",
+        "kosan_ots_hero_to_door",
+        "kosan_two_shot_door",
+        "kosan_wall_door_silence"
+      ],
+      "description": "Reaksi Ibu Kos (Bu Rohmah) / teman kos berdiri di ambang pintu kamar 07 dengan tata tertib pintu, dispenser galon, dan lorong kos di latar.",
+      "safe_headroom_px": 350,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "pressure_group": {
+      "role": "pressure_group",
+      "preset": "kosan_bed_pressure",
+      "alternates": [
+        "kosan_two_shot_desk_friend",
+        "kosan_two_shot_door",
+        "kosan_window_golden",
+        "kosan_wide_establish"
+      ],
+      "description": "Medium-wide menyorot teman kos di tepi kasur & tengah karpet dengan jendela Golden Hour dan fairy lights menyala di belakang.",
+      "safe_headroom_px": 340,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "twist_reveal": {
+      "role": "twist_reveal",
+      "preset": "kosan_fourth_wall_stare",
+      "alternates": [
+        "kosan_fourth_wall_snap",
+        "kosan_hook_pullout",
+        "kosan_hook_pullout_safe",
+        "kosan_vertical_tilt_reveal",
+        "kosan_desk_macro",
+        "kosan_hero_closeup"
+      ],
+      "description": "4th wall deadpan stare Raka menoleh lurus ke kamera di atas monitor dengan slow push-in.",
+      "safe_headroom_px": 360,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    }
+  },
+  "prop_anchors": [
+    {
+      "anchor_id": "anchor_kosan_desk_left",
+      "zone_id": "zone_kosan_desk",
+      "tier": "hero",
+      "surface_slot": "kosan_desk_left",
+      "position": [
+        0.34,
+        0.72,
+        -0.78
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": -0.24,
+      "bounding_box": [
+        0.16,
+        0.14,
+        0.16
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "mug_kopi_kos",
+        "kopi",
+        "es_teh_manis",
+        "minuman_kaleng"
+      ],
+      "spatial_relation": "Slot mug kopi kos / gelas minuman di atas permukaan meja belajar (y=0.720m)."
+    },
+    {
+      "anchor_id": "anchor_kosan_desk_center",
+      "zone_id": "zone_kosan_desk",
+      "tier": "hero",
+      "surface_slot": "kosan_desk_center",
+      "position": [
+        -0.14,
+        0.72,
+        -0.68
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0.06,
+      "bounding_box": [
+        0.22,
+        0.14,
+        0.18
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "smartphone_loading",
+        "smartphone_error",
+        "smartphone_qris",
+        "dompet",
+        "dompet_kosong",
+        "laptop_terbuka"
+      ],
+      "spatial_relation": "Slot smartphone / dompet / uang tunai / laptop terbuka di depan Raka (y=0.720m)."
+    },
+    {
+      "anchor_id": "anchor_kosan_desk_right",
+      "zone_id": "zone_kosan_desk",
+      "tier": "hero",
+      "surface_slot": "kosan_desk_right",
+      "position": [
+        -0.48,
+        0.72,
+        -0.66
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0.22,
+      "bounding_box": [
+        0.16,
+        0.16,
+        0.16
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "cup_mie_instan",
+        "roti",
+        "cokelat",
+        "mug_kopi_kos"
+      ],
+      "spatial_relation": "Slot cup mie instan / snack / minuman anak kos di atas meja (y=0.720m)."
+    },
+    {
+      "anchor_id": "anchor_kosan_desk_far_right",
+      "zone_id": "zone_kosan_desk",
+      "tier": "hero",
+      "surface_slot": "kosan_desk_far_right",
+      "position": [
+        0.58,
+        0.72,
+        -0.96
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": -0.35,
+      "bounding_box": [
+        0.2,
+        0.12,
+        0.22
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "kertas_tagihan_kos",
+        "uang_tunai",
+        "dompet_kosong",
+        "struk_kertas"
+      ],
+      "spatial_relation": "Slot kertas tagihan kos / dompet kosong / struk di meja (y=0.720m)."
+    },
+    {
+      "anchor_id": "anchor_kosan_nightstand",
+      "zone_id": "zone_kosan_bed",
+      "tier": "hero",
+      "surface_slot": "kosan_nightstand",
+      "position": [
+        -2.48,
+        0.46,
+        0.02
+      ],
+      "surface_height_y": 0.46,
+      "rotation_y": 0.28,
+      "bounding_box": [
+        0.16,
+        0.14,
+        0.16
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "smartphone_loading",
+        "smartphone_error",
+        "dompet",
+        "mug_kopi_kos"
+      ],
+      "spatial_relation": "Slot HP charging / dompet / mug di sebelah lampu jamur nakas (y=0.460m)."
+    },
+    {
+      "anchor_id": "anchor_kosan_window_golden",
+      "zone_id": "zone_kosan_bed",
+      "tier": "contextual",
+      "position": [
+        -3.2,
+        1.71,
+        -0.85
+      ],
+      "surface_height_y": 0.94,
+      "rotation_y": 1.5707963267948966,
+      "bounding_box": [
+        0.38,
+        1.56,
+        2.34
+      ],
+      "min_clearance_m": 0.25,
+      "supported_props": [],
+      "spatial_relation": "Jendela gang berongga asli dengan teralis besi, blinds kayu, gorden linen, dan sinar matahari sore."
+    },
+    {
+      "anchor_id": "anchor_kosan_galon_pantry",
+      "zone_id": "zone_kosan_pantry",
+      "tier": "contextual",
+      "position": [
+        2.82,
+        0,
+        -0.65
+      ],
+      "surface_height_y": 0,
+      "rotation_y": -1.5707963267948966,
+      "bounding_box": [
+        0.48,
+        1.52,
+        1.48
+      ],
+      "min_clearance_m": 0.3,
+      "supported_props": [],
+      "spatial_relation": "Pojok dispenser galon air 19L biru transparan + rak 3 tingkat magic com & dus Mie Rantau."
+    }
+  ],
+  "mood_presets": {
+    "golden_hour_kosan": {
+      "mood_id": "golden_hour_kosan",
+      "label": "Golden Hour Sore (Jendela Gang Hangat + Rim Dingin)",
+      "lighting_3point": "Sinar matahari jendela miring #FFAC54 (2.85) + bayangan blinds/teralis + langit biru dingin counter-fill + lampu meja arsitek & HDRI Golden Hour",
+      "practical_lights": [
+        "sinar_jendela_golden_hour",
+        "lampu_meja_arsitek",
+        "pantulan_monitor_pc",
+        "lampu_jamur_nakas",
+        "fairy_lights_kasur"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.28
+    },
+    "night_kosan": {
+      "mood_id": "night_kosan",
+      "label": "Malam Begadang Cozy (Lampu Meja + Monitor + Fairy Lights)",
+      "lighting_3point": "Bulan biru dingin dari jendela (0.68) + kolam lampu arsitek hangat (3.2) + glow monitor cyan + fairy lights & lampu nakas",
+      "practical_lights": [
+        "lampu_meja_arsitek",
+        "pantulan_monitor_pc",
+        "lampu_jamur_nakas",
+        "fairy_lights_kasur"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.36
+    },
+    "tense_dilemma": {
+      "mood_id": "tense_dilemma",
+      "label": "Dilema Tanggal Tua / Tagihan Kos",
+      "lighting_3point": "Key sore meredup + spotlight terfokus meja Raka + rim dingin kontras",
+      "practical_lights": [
+        "lampu_meja_arsitek",
+        "pantulan_monitor_pc"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.42
+    },
+    "panic_peak": {
+      "mood_id": "panic_peak",
+      "label": "Panik Ibu Kos Ngetok Pintu / Saldo Menipis",
+      "lighting_3point": "Kontras dramatis + rim koral lembut tanpa flash kasar",
+      "practical_lights": [
+        "lampu_meja_arsitek",
+        "pantulan_monitor_pc"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.46
+    },
+    "comedic_freeze": {
+      "mood_id": "comedic_freeze",
+      "label": "Deadpan Comedic Freeze Anak Kos",
+      "lighting_3point": "Netral-dingin deadpan kontras sedang untuk ekspresi tajam",
+      "practical_lights": [
+        "lampu_meja_arsitek"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.36
+    }
+  },
+  "supported_cameras": [
+    "kosan_wide_establish",
+    "kosan_hero_medium",
+    "kosan_hero_closeup",
+    "kosan_door_counterpart",
+    "kosan_bed_pressure",
+    "kosan_fourth_wall_stare",
+    "kosan_hook_pullout",
+    "kosan_desk_macro",
+    "kosan_dutch_panic",
+    "kosan_low_angle_door",
+    "kosan_fourth_wall_snap",
+    "kosan_vertigo_panic",
+    "kosan_vertical_tilt_reveal",
+    "kosan_hero_orbit_smug",
+    "kosan_window_golden",
+    "kosan_ots_desk_screen",
+    "kosan_pov_desk_glance",
+    "kosan_evidence_pc_glow",
+    "kosan_evidence_desk_lamp",
+    "kosan_evidence_fan_spin",
+    "kosan_evidence_power_strip",
+    "kosan_wall_door_silence",
+    "kosan_two_shot_door",
+    "kosan_two_shot_desk_friend",
+    "kosan_ots_hero_to_door",
+    "kosan_ots_door_to_hero",
+    "kosan_door_counterpart_tight",
+    "kosan_hook_pullout_safe",
+    "kosan_low_angle_door_balanced",
+    "kosan_door_counterpart_gesture",
+    "kosan_monitor_screen_clean",
+    "kosan_desk_cup_speaker"
+  ]
+}

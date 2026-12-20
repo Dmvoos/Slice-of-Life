@@ -1,0 +1,167 @@
+{
+  "episodeId": "ep-014-kalah-sama-kayak-biasa",
+  "title": "Kalah Sama \"Kayak Biasa\" (Drama Warteg #05)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Setelah hari yang sial sejak pagi, Raka datang paling awal ke warteg dan langsung memesan ayam goreng terakhir agar bisa makan siang dengan tenang.",
+      "butMicroObstacle": "Mas Budi sebagai pelanggan tetap baru duduk dan cukup bilang kayak biasa; saat Raka kepedean bilang makasih, piring berisi ayam terakhir malah mendarat ke meja Mas Budi, lalu saat Raka pasrah ganti telur balado ternyata Ibu Warteg lupa pesanannya dan telurnya juga baru habis.",
+      "thereforeReaction": "Raka pasrah di depan meja kosong sambil menatap kamera mempertanyakan apakah besok datang sebelum warteg buka pun ayam terakhirnya tetap jatuh ke Mas Budi."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "ibu": "Kore",
+    "neighbor": "Fenrir"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Face-First Hook - Identitas Raka Selalu Sial & Target Ayam Terakhir",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "tired sighing fast inner monologue of an unlucky young Indonesian man hoping his bad day finally turns around at lunch",
+      "tempo": 1.42,
+      "text": "Dari pagi udah apes terus. Minimal siang ini, ayam goreng terakhir itu punyaku.",
+      "subtitle": "Dari pagi udah apes terus. Minimal siang ini, ayam goreng terakhir itu punyaku.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b02",
+      "role": "Pesan Duluan - Raka Menunjuk Lauk Etalase",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "polite confident smiling young Indonesian man ordering rice and the last fried chicken at a warteg",
+      "tempo": 1.24,
+      "text": "Bu, nasi sama ayam goreng yang tinggal satu itu, ya.",
+      "subtitle": "Bu, nasi sama ayam goreng yang tinggal satu itu, ya.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b03",
+      "role": "False Relief 1 - Ibu Warteg Mengiyakan",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm busy friendly middle-aged Indonesian warteg owner acknowledging an order",
+      "tempo": 1.14,
+      "text": "Sebentar ya, Mas.",
+      "subtitle": "Sebentar ya, Mas.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b04",
+      "role": "Mas Budi Datang - Jurus Pelanggan Tetap",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "style": "relaxed familiar confident Indonesian man sitting down as a VIP regular customer",
+      "tempo": 1.12,
+      "text": "Bu, kayak biasa ya.",
+      "subtitle": "Bu, kayak biasa ya.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b05",
+      "role": "Anticipation - Raka Pede Datang Duluan",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "playful relieved confident inner thought of a young Indonesian man certain his order comes first",
+      "tempo": 1.42,
+      "text": "Santai, aku datang duluan. Pesananku bentar lagi jadi kok.",
+      "subtitle": "Santai, aku datang duluan. Pesananku bentar lagi jadi kok.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b06",
+      "role": "Momen GR Fatal - Terlanjur Bilang Makasih",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "eager cheerful overly confident young Indonesian man warmly thanking the vendor too soon",
+      "tempo": 1.38,
+      "text": "Wah, pas banget! Makasih, Bu!",
+      "subtitle": "Wah, pas banget! Makasih, Bu!",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b07",
+      "role": "Plot Twist - Piring & Ayam Terakhir Mendarat ke Mas Budi",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist"],
+      "style": "cheerful warm middle-aged Indonesian warteg owner proudly serving the last fried chicken to her favorite regular customer",
+      "tempo": 1.38,
+      "text": "Ini Mas Budi, kayak biasa... pas banget ayamnya tinggal satu!",
+      "subtitle": "Ini Mas Budi, kayak biasa... pas banget ayamnya tinggal satu!",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b08",
+      "role": "Peak Panic - Ayam Raib & Malu Salah GR",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "shocked panicked embarrassed fast inner monologue of a young Indonesian man mortified after thanking the vendor prematurely",
+      "tempo": 1.42,
+      "text": "Hah?! Itu ayam incaranku! Udah terlanjur bilang makasih lagi... malu banget!",
+      "subtitle": "Hah?! Itu ayam incaranku! Udah terlanjur bilang makasih lagi... malu banget!",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b09",
+      "role": "Taburan Garam - Mas Budi Santai Makan Duluan",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "style": "polite smiling casual Indonesian man gesturing before eating first",
+      "tempo": 1.12,
+      "text": "Duluan ya, Mas.",
+      "subtitle": "Duluan ya, Mas.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b10",
+      "role": "Usaha Mini Pasrah - Mengalah & Ganti Telur Balado",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "awkward sighing defeated polite young Indonesian man swallowing pride and switching to a backup dish",
+      "tempo": 1.42,
+      "text": "Iya, Mas... Bu, saya pesan duluan tadi. Ganti telur balado aja deh.",
+      "subtitle": "Iya, Mas... Bu, saya pesan duluan tadi. Ganti telur balado aja deh.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b11",
+      "role": "Sial Ketiga - Skakmat Ibu Lupa & Telur Ikut Habis",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm casual matter-of-fact apologetic yet deadpan Indonesian warteg owner admitting she forgot and the backup dish just ran out",
+      "tempo": 1.44,
+      "text": "Oh iya, maaf Mas, Ibu lupa! Tapi telurnya barusan habis... tinggal orek sama kuah.",
+      "subtitle": "Oh iya, maaf Mas, Ibu lupa! Tapi telurnya barusan habis... tinggal orek sama kuah.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b12",
+      "role": "Mental Kena - Rekap Domino Sial",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "exhausted defeated slow sighing inner monologue counting four consecutive misfortunes",
+      "tempo": 1.44,
+      "text": "Datang pertama, nunggu paling lama, kalah sama 'kayak biasa', sekarang tinggal sisa...",
+      "subtitle": "Datang pertama, nunggu paling lama, kalah sama 'kayak biasa', sekarang tinggal sisa...",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b13",
+      "role": "4th Wall Punchline - Nasib MC Selalu Sial",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "dry deadpan resigned young Indonesian man speaking straight into the camera with exhausted comic irony",
+      "tempo": 1.38,
+      "text": "Kalau besok aku datang sebelum wartegnya buka... ayam terakhirnya tetap buat Mas Budi, ya?",
+      "subtitle": "Kalau besok aku datang sebelum wartegnya buka... ayam terakhirnya tetap buat Mas Budi, ya?",
+      "postPauseSec": 0.0
+    }
+  ]
+}

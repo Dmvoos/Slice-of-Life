@@ -1,0 +1,163 @@
+{
+  "episodeId": "ep-016-basa-basi-bayarin-warteg",
+  "deliveryMode": "pure_diegetic",
+  "clipType": "episode",
+  "totalDurationSec": 27.956,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 1.617,
+      "postPauseSec": 0.04,
+      "subtitle": "Eh udah Mas, biar aku aja yang bayar!"
+    },
+    {
+      "id": "b02a",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 1.657,
+      "durationSec": 1.97,
+      "postPauseSec": 0.04,
+      "subtitle": "Waduh, nggak usah, nggak enak..."
+    },
+    {
+      "id": "b02b",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 3.667,
+      "durationSec": 2.123,
+      "postPauseSec": 0.04,
+      "subtitle": "tapi rezeki nggak boleh ditolak! Makasih!"
+    },
+    {
+      "id": "b03_shock",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 5.83,
+      "durationSec": 0.25,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 6.08,
+      "durationSec": 2.836,
+      "postPauseSec": 0.04,
+      "subtitle": "Eh—iya... Mas tadi cuma nasi telur, kan?"
+    },
+    {
+      "id": "b04",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 8.956,
+      "durationSec": 3.017,
+      "postPauseSec": 0.04,
+      "subtitle": "Bukan! Bu, gabung ya! Saya rendang, ayam goreng, es teh dua."
+    },
+    {
+      "id": "b05",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 12.013,
+      "durationSec": 2.123,
+      "postPauseSec": 0.04,
+      "subtitle": "Siap. Makan berdua empat puluh tujuh ribu, Mas."
+    },
+    {
+      "id": "b06a",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 14.176,
+      "durationSec": 1.171,
+      "postPauseSec": 0.04,
+      "subtitle": "Eh, tanggung Mas!"
+    },
+    {
+      "id": "b06b",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 15.387,
+      "durationSec": 1.888,
+      "postPauseSec": 0.04,
+      "subtitle": "Sekalian tambahin dua bungkus rendang buat di kos!"
+    },
+    {
+      "id": "b07",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 17.315,
+      "durationSec": 2.926,
+      "postPauseSec": 0.04,
+      "subtitle": "Oh iya, tambah dua bungkus... total sembilan puluh lima ribu, Mas."
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 20.281,
+      "durationSec": 1.884,
+      "postPauseSec": 0.04,
+      "subtitle": "Bu, uang aku cuma lima belas ribu... cuci piring aja, boleh?"
+    },
+    {
+      "id": "b09a",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 22.205,
+      "durationSec": 1.113,
+      "postPauseSec": 0,
+      "subtitle": "Nggak usah Mas..."
+    },
+    {
+      "id": "b09_react",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 23.318,
+      "durationSec": 0.58,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b09b",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 23.898,
+      "durationSec": 4.018,
+      "postPauseSec": 0.04,
+      "subtitle": "tapi tenaga gratis nggak boleh ditolak. Ke belakang ya."
+    }
+  ]
+}

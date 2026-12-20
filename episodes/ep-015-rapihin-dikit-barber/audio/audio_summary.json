@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep-015-rapihin-dikit-barber",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "totalDurationSec": 28.648,
+  "withinSweetSpot": false,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 3.812,
+      "postPauseSec": 0.06,
+      "subtitle": "Mas, rapihin dikit aja ya. Samping tipisin tipis, atasnya jangan disentuh."
+    },
+    {
+      "id": "b02",
+      "speaker": "barber",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 3.872,
+      "durationSec": 2.559,
+      "postPauseSec": 0.06,
+      "subtitle": "Siap, Mas. Paham banget. Cuma dirapihin dikit."
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 6.491,
+      "durationSec": 4.007,
+      "postPauseSec": 0.06,
+      "subtitle": "Nah, enak nih tukang cukurnya nyambung. Aman lah rambut andalanku."
+    },
+    {
+      "id": "b04",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 10.558,
+      "durationSec": 2.697,
+      "postPauseSec": 0.06,
+      "subtitle": "Tunggu... kok suara mesin cukurnya panjang banget di atas ubun-ubun?!"
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 13.315,
+      "durationSec": 1.986,
+      "postPauseSec": 0.06,
+      "subtitle": "Mas... bagian atas aman, kan?"
+    },
+    {
+      "id": "b06",
+      "speaker": "barber",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 15.361,
+      "durationSec": 3.459,
+      "postPauseSec": 0.08,
+      "subtitle": "Aman, Mas. Tadi agak miring dikit... jadi saya ratain sekalian biar seimbang."
+    },
+    {
+      "id": "b07",
+      "speaker": "barber",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 18.9,
+      "durationSec": 2.615,
+      "postPauseSec": 0.06,
+      "subtitle": "Nah, udah selesai! Coba lihat hasilnya, Mas."
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 21.575,
+      "durationSec": 3.176,
+      "postPauseSec": 0.08,
+      "subtitle": "Lah?! Minta nomor satu, jadinya malah nomor empat cepak begini?!"
+    },
+    {
+      "id": "b09",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 24.831,
+      "durationSec": 3.777,
+      "postPauseSec": 0.04,
+      "subtitle": "Serius nanya... ukuran rapihin dikit di barbershop tuh sebenarnya berapa senti sih?"
+    }
+  ]
+}

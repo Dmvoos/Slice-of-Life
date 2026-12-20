@@ -1,0 +1,2270 @@
+{
+  "episodeId": "ep-007-kalkulator-gaib-warteg",
+  "title": "Kalkulator Gaib (Drama Warteg #01)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scene": "stage_warteg",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.14
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "slot_hero_sit",
+      "accessories": [
+        "sling_bag",
+        "wristwatch"
+      ]
+    },
+    {
+      "id": "neighbor",
+      "name": "Mas Sebelah",
+      "variant": "figuran_kemeja",
+      "slot": "slot_neighbor_sit"
+    },
+    {
+      "id": "ibu",
+      "name": "Ibu Warteg",
+      "variant": "ibu_warteg",
+      "slot": "slot_ibu_warteg",
+      "accessories": [
+        "warteg_apron"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01a",
+      "startSec": 0,
+      "durationSec": 1.55,
+      "postPauseSec": 0,
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b01.wav",
+      "audioDurationSec": 2.965,
+      "lipSyncEnvelope": [
+        0.634,
+        0.846,
+        0.766,
+        0.403,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.408,
+        0.498,
+        0.412,
+        0.294,
+        0.206,
+        0.21,
+        0.307,
+        0.34,
+        0.342,
+        0.41,
+        0.419,
+        0.349,
+        0.309,
+        0.262,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.356,
+        0.476,
+        0.506,
+        0.488,
+        0.47,
+        0.461,
+        0.453,
+        0.509,
+        0.609,
+        0.615,
+        0.519,
+        0.449,
+        0.39,
+        0.26,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Bu, nasi, ayam, orek,",
+      "lighting": "warm_warteg",
+      "camera": "warteg_neighbor_reaction",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "glance_side",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "side_eye_right",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "nunjuk",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "hookBanner": "KALKULATOR GAIB WARTEG",
+      "sfx": [
+        {
+          "id": "pop_ui",
+          "atOffsetSec": 0.04,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "b01b",
+      "startSec": 1.55,
+      "durationSec": 1.415,
+      "postPauseSec": 0.06,
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0.314,
+        0.496,
+        0.571,
+        0.531,
+        0.48,
+        0.608,
+        0.748,
+        0.669,
+        0.402,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.24,
+        0.46,
+        0.447,
+        0.302,
+        0.353,
+        0.562,
+        0.556,
+        0.327,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.199,
+        0.383,
+        0.497,
+        0.45,
+        0.322,
+        0.251,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "es teh. Berapa?",
+      "lighting": "warm_warteg",
+      "camera": "warteg_neighbor_reaction",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "raised",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "melambaikan_tangan",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "raised",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "hookBanner": "KALKULATOR GAIB WARTEG",
+      "sfx": []
+    },
+    {
+      "id": "b02",
+      "startSec": 3.025,
+      "durationSec": 1.001,
+      "postPauseSec": 0.08,
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b02.wav",
+      "lipSyncEnvelope": [
+        0.305,
+        0.671,
+        0.878,
+        0.855,
+        0.828,
+        0.819,
+        0.728,
+        0.686,
+        0.822,
+        0.906,
+        0.779,
+        0.606,
+        0.501,
+        0.446,
+        0.579,
+        0.789,
+        0.783,
+        0.572,
+        0.516,
+        0.69,
+        0.792,
+        0.825,
+        0.84,
+        0.748,
+        0.577,
+        0.438,
+        0.36,
+        0.267,
+        0,
+        0
+      ],
+      "subtitle": "Lima belas ribu, Mas.",
+      "lighting": "warm_warteg",
+      "camera": "warteg_ibu_reaction",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "raised",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "nunjuk",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "chime_relief",
+          "atOffsetSec": 0.12,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "b03a",
+      "startSec": 4.106,
+      "durationSec": 1.55,
+      "postPauseSec": 0,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b03.wav",
+      "audioDurationSec": 2.935,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Mantap, lauk gue persis sama.",
+      "lighting": "warm_warteg",
+      "camera": "warteg_hero_medium",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "sopan_buru_buru",
+          "posture": "sitting",
+          "acting": "nod_awkward",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "raised",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "header": "LAUK SAMA PERSIS",
+        "lines": [
+          "Harusnya: Rp15.000"
+        ],
+        "theme": "light"
+      },
+      "sfx": [
+        {
+          "id": "thud_soft",
+          "atOffsetSec": 0.1,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "b03b",
+      "startSec": 5.656,
+      "durationSec": 1.385,
+      "postPauseSec": 0.08,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Aman lah lima belas ribu.",
+      "lighting": "warm_warteg",
+      "camera": "warteg_hero_closeup",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "header": "LAUK SAMA PERSIS",
+        "lines": [
+          "Harusnya: Rp15.000"
+        ],
+        "theme": "light"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b04",
+      "startSec": 7.121,
+      "durationSec": 1.533,
+      "postPauseSec": 0.08,
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b04.wav",
+      "lipSyncEnvelope": [
+        0.6,
+        0.757,
+        0.826,
+        0.8,
+        0.696,
+        0.53,
+        0.396,
+        0.346,
+        0.462,
+        0.739,
+        0.922,
+        0.935,
+        0.919,
+        0.892,
+        0.835,
+        0.783,
+        0.658,
+        0.394,
+        0.275,
+        0.564,
+        0.798,
+        0.662,
+        0.33,
+        0.3,
+        0.526,
+        0.65,
+        0.658,
+        0.523,
+        0.256,
+        0.268,
+        0.575,
+        0.7,
+        0.665,
+        0.671,
+        0.642,
+        0.551,
+        0.491,
+        0.555,
+        0.711,
+        0.805,
+        0.826,
+        0.747,
+        0.542,
+        0.31,
+        0,
+        0
+      ],
+      "subtitle": "Masnya pakai apa aja?",
+      "lighting": "warm_warteg",
+      "camera": "warteg_ibu_reaction",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle_tunggu",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "raised",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "clock_tick",
+          "atOffsetSec": 0.2,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "b05a",
+      "startSec": 8.734,
+      "durationSec": 1.85,
+      "postPauseSec": 0,
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b05.wav",
+      "audioDurationSec": 3.867,
+      "lipSyncEnvelope": [
+        0.24,
+        0.445,
+        0.464,
+        0.42,
+        0.483,
+        0.562,
+        0.52,
+        0.463,
+        0.467,
+        0.342,
+        0.225,
+        0.374,
+        0.479,
+        0.376,
+        0.271,
+        0.29,
+        0.303,
+        0.333,
+        0.401,
+        0.412,
+        0.383,
+        0.324,
+        0.261,
+        0.3,
+        0.436,
+        0.637,
+        0.815,
+        0.792,
+        0.509,
+        0.179,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.309,
+        0.455,
+        0.483,
+        0.402,
+        0.386,
+        0.459,
+        0.469,
+        0.433,
+        0.352,
+        0.291,
+        0.331,
+        0.35,
+        0.316,
+        0.252,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Sama persis, Bu.",
+      "lighting": "warm_warteg",
+      "camera": "warteg_hero_medium",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "nunjuk",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "raised",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b05b",
+      "startSec": 10.584,
+      "durationSec": 2.017,
+      "postPauseSec": 0,
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0.39,
+        0.649,
+        0.748,
+        0.674,
+        0.559,
+        0.506,
+        0.521,
+        0.574,
+        0.65,
+        0.773,
+        0.866,
+        0.841,
+        0.679,
+        0.424,
+        0.248,
+        0.183,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.221,
+        0.601,
+        0.893,
+        0.953,
+        0.827,
+        0.587,
+        0.414,
+        0.452,
+        0.56,
+        0.579,
+        0.52,
+        0.385,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.432,
+        0.697,
+        0.711,
+        0.533,
+        0.385,
+        0.241,
+        0.197,
+        0.437,
+        0.669,
+        0.71,
+        0.577,
+        0.365,
+        0.191,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Nasi, ayam, orek, es teh.",
+      "lighting": "warm_warteg",
+      "camera": "warteg_hero_medium",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "sopan_buru_buru",
+          "posture": "sitting",
+          "acting": "nod_awkward",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "raised",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "raised",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b05_hold",
+      "startSec": 12.601,
+      "durationSec": 0.5,
+      "postPauseSec": 0,
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "audioFile": null,
+      "subtitle": "",
+      "lighting": "warm_warteg",
+      "camera": "warteg_ibu_reaction",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "tangan_di_pinggang",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b06",
+      "startSec": 13.101,
+      "durationSec": 1.465,
+      "postPauseSec": 0.08,
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b06.wav",
+      "lipSyncEnvelope": [
+        0.529,
+        0.661,
+        0.836,
+        0.885,
+        0.789,
+        0.558,
+        0.247,
+        0.236,
+        0.604,
+        0.84,
+        0.803,
+        0.8,
+        0.863,
+        0.682,
+        0.336,
+        0.355,
+        0.599,
+        0.559,
+        0.389,
+        0.503,
+        0.712,
+        0.711,
+        0.655,
+        0.702,
+        0.663,
+        0.519,
+        0.456,
+        0.575,
+        0.712,
+        0.725,
+        0.741,
+        0.796,
+        0.772,
+        0.727,
+        0.701,
+        0.591,
+        0.397,
+        0.267,
+        0.234,
+        0.208,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Dua puluh tujuh ribu, Mas.",
+      "lighting": "tense_dilemma",
+      "camera": "warteg_ibu_reaction",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "error_beep",
+          "atOffsetSec": 0.22,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "b07a",
+      "startSec": 14.646,
+      "durationSec": 1.15,
+      "postPauseSec": 0,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b07.wav",
+      "audioDurationSec": 2.372,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Hah?! Lauknya sama persis,",
+      "lighting": "panic_peak",
+      "camera": "warteg_hero_closeup",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "micro_tremble",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "panic_wide",
+            "brows": "worried",
+            "mouth": "wavy_panic",
+            "fx": "sweat_flood"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "header": "KALKULATOR WARTEG",
+        "lines": [
+          "Mas Sebelah: Rp15.000",
+          "Raka (Lauk Sama): Rp27.000"
+        ],
+        "theme": "danger"
+      },
+      "sfx": [
+        {
+          "id": "vine_boom",
+          "atOffsetSec": 0.02,
+          "volume": 0.72
+        },
+        {
+          "id": "heartbeat_loud",
+          "atOffsetSec": 0.16,
+          "volume": 0.68
+        }
+      ]
+    },
+    {
+      "id": "b07b",
+      "startSec": 15.796,
+      "durationSec": 1.222,
+      "postPauseSec": 0.08,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "bedanya di mana?!",
+      "lighting": "panic_peak",
+      "camera": "warteg_hero_closeup",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "frozen_tension",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "shocked_dots",
+            "brows": "worried",
+            "mouth": "wavy_panic",
+            "fx": "sweat_flood"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "header": "KALKULATOR WARTEG",
+        "lines": [
+          "Mas Sebelah: Rp15.000",
+          "Raka (Lauk Sama): Rp27.000"
+        ],
+        "theme": "danger"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b08a",
+      "startSec": 17.098,
+      "durationSec": 1.85,
+      "postPauseSec": 0,
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-007-kalkulator-gaib-warteg/audio/b08.wav",
+      "audioDurationSec": 3.939,
+      "lipSyncEnvelope": [
+        0.271,
+        0.337,
+        0.393,
+        0.486,
+        0.533,
+        0.594,
+        0.677,
+        0.702,
+        0.68,
+        0.626,
+        0.537,
+        0.544,
+        0.691,
+        0.719,
+        0.621,
+        0.534,
+        0.442,
+        0.384,
+        0.374,
+        0.363,
+        0.368,
+        0.396,
+        0.434,
+        0.455,
+        0.459,
+        0.45,
+        0.339,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.184,
+        0.288,
+        0.421,
+        0.539,
+        0.65,
+        0.74,
+        0.711,
+        0.588,
+        0.534,
+        0.49,
+        0.391,
+        0.422,
+        0.532,
+        0.58,
+        0.549,
+        0.464,
+        0.544,
+        0.795,
+        0.946,
+        0.904,
+        0.826
+      ],
+      "subtitle": "Serius nanya...",
+      "lighting": "comedic_freeze",
+      "camera": "warteg_hero_medium",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "look_at_camera",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": true,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "header": "KALKULATOR WARTEG",
+        "lines": [
+          "Mas Sebelah: Rp15.000",
+          "Raka (Lauk Sama): Rp27.000"
+        ],
+        "theme": "danger"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b08b",
+      "startSec": 18.948,
+      "durationSec": 2.089,
+      "postPauseSec": 0.04,
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0.866,
+        0.902,
+        0.812,
+        0.657,
+        0.463,
+        0.212,
+        0.177,
+        0.323,
+        0.285,
+        0,
+        0,
+        0,
+        0.181,
+        0.483,
+        0.715,
+        0.771,
+        0.774,
+        0.765,
+        0.686,
+        0.582,
+        0.47,
+        0.32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.402,
+        0.45,
+        0.314,
+        0.295,
+        0.49,
+        0.64,
+        0.614,
+        0.566,
+        0.575,
+        0.572,
+        0.581,
+        0.574,
+        0.507,
+        0.451,
+        0.519,
+        0.623,
+        0.596,
+        0.51,
+        0.453,
+        0.367,
+        0.221,
+        0,
+        0,
+        0.383,
+        0.491,
+        0.494,
+        0.482,
+        0.458,
+        0.481,
+        0.504,
+        0.39,
+        0.203,
+        0
+      ],
+      "subtitle": "rumus harga warteg tuh pakai ilmu apa sih?",
+      "lighting": "comedic_freeze",
+      "camera": "warteg_fourth_wall_stare",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "look_at_camera",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "auto_lipsync",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": true,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b09",
+      "startSec": 21.077,
+      "durationSec": 2,
+      "postPauseSec": 0,
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": false,
+      "audioEffect": "none",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "",
+      "lighting": "comedic_freeze",
+      "camera": "warteg_fourth_wall_stare",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "table_hero_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_hero_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          },
+          {
+            "slot": "table_center_kerupuk",
+            "prop": "toples_kerupuk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_plate",
+            "prop": "piring_nasi_lauk",
+            "anim": "none"
+          },
+          {
+            "slot": "table_neighbor_drink",
+            "prop": "es_teh_manis",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "cashOnlySign": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "fourth_wall_stare",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "flat_line",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": true,
+          "visible": true
+        },
+        "neighbor": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "commentPrompt": "Pernah ngalamin harga warteg beda padahal lauk sama?",
+      "sfx": [
+        {
+          "id": "crickets_awkward",
+          "atOffsetSec": 0.1,
+          "volume": 0.6
+        }
+      ]
+    }
+  ]
+}

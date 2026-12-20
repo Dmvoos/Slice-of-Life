@@ -1,0 +1,185 @@
+{
+  "episodeId": "ep-012-token-listrik-kosan",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "story_60s",
+  "totalDurationSec": 60.106,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 4.447,
+      "postPauseSec": 0.12,
+      "subtitle": "Tiga bulan di kamar ini... meteran listrikku nggak pernah bunyi sekali pun."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 4.567,
+      "durationSec": 3.536,
+      "postPauseSec": 0.08,
+      "subtitle": "Awalnya aku nggak sadar. Malam ini cuma ritual rutin tanggal tua."
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 8.183,
+      "durationSec": 5.277,
+      "postPauseSec": 0.08,
+      "subtitle": "Buka catatan pengeluaran, lalu berdoa semoga cukup makan sampai gajian."
+    },
+    {
+      "id": "b04",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 13.54,
+      "durationSec": 3.418,
+      "postPauseSec": 0.08,
+      "subtitle": "Sisa saldo di layar tinggal empat puluh tujuh ribu lima ratus."
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 17.038,
+      "durationSec": 3.381,
+      "postPauseSec": 0.1,
+      "subtitle": "Harusnya aman... asal belum waktunya beli token listrik."
+    },
+    {
+      "id": "b06",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 20.519,
+      "durationSec": 3.569,
+      "postPauseSec": 0.1,
+      "subtitle": "Tapi pas kulihat riwayat transaksi ke bawah... aku langsung terdiam."
+    },
+    {
+      "id": "b07",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 24.188,
+      "durationSec": 2.625,
+      "postPauseSec": 0.1,
+      "subtitle": "Bulan ini nggak ada token. Bulan lalu juga kosong."
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 26.913,
+      "durationSec": 3.911,
+      "postPauseSec": 0.1,
+      "subtitle": "Terakhir aku beli token dua puluh ribu... tiga bulan yang lalu."
+    },
+    {
+      "id": "b09",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 30.924,
+      "durationSec": 4.099,
+      "postPauseSec": 0.08,
+      "subtitle": "Padahal tiap malam komputer nyala, lampu hidup, kipas muter terus."
+    },
+    {
+      "id": "b10",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 35.103,
+      "durationSec": 2.741,
+      "postPauseSec": 0.08,
+      "subtitle": "Mustahil token dua puluh ribu bisa tahan sembilan puluh hari."
+    },
+    {
+      "id": "b11",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 37.924,
+      "durationSec": 4.369,
+      "postPauseSec": 0.1,
+      "subtitle": "Padahal kamar sebelah tiap minggu bunyi tit-tit. Kamarku? Hening total."
+    },
+    {
+      "id": "b12",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 42.393,
+      "durationSec": 3.61,
+      "postPauseSec": 0.55,
+      "subtitle": "Baru sekarang aku ingat omongan Ibu Kos waktu kasih kunci."
+    },
+    {
+      "id": "b13",
+      "speaker": "ibu_kos",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 46.553,
+      "durationSec": 2.289,
+      "postPauseSec": 0.08,
+      "subtitle": "Kamar nol tujuh paling murah, Mas."
+    },
+    {
+      "id": "b14",
+      "speaker": "ibu_kos",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 48.922,
+      "durationSec": 2.863,
+      "postPauseSec": 0.1,
+      "subtitle": "Soal listriknya... nggak usah dipikirin."
+    },
+    {
+      "id": "b15",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 51.885,
+      "durationSec": 4.017,
+      "postPauseSec": 0.12,
+      "subtitle": "Dulu aku kira cuma bonus kamar murah. Ternyata bukan."
+    },
+    {
+      "id": "b16",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 56.022,
+      "durationSec": 4.084,
+      "postPauseSec": 0,
+      "subtitle": "Kalau bukan aku yang bayar... kabel kamar ini nyambung ke mana?"
+    }
+  ]
+}

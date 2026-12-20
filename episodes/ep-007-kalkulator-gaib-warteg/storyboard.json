@@ -1,0 +1,335 @@
+{
+  "episodeId": "ep-007-kalkulator-gaib-warteg",
+  "title": "Kalkulator Gaib (Drama Warteg #01)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "scene": "stage_warteg",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.14
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "slot_hero_sit",
+      "accessories": ["sling_bag", "wristwatch"]
+    },
+    {
+      "id": "neighbor",
+      "name": "Mas Sebelah",
+      "variant": "figuran_kemeja",
+      "slot": "slot_neighbor_sit"
+    },
+    {
+      "id": "ibu",
+      "name": "Ibu Warteg",
+      "variant": "ibu_warteg",
+      "slot": "slot_ibu_warteg",
+      "accessories": ["warteg_apron"]
+    }
+  ],
+  "initialActors": {
+    "hero": {
+      "pose": "idle",
+      "posture": "sitting",
+      "prop": "none",
+      "face": { "eyes": "side_eye_right", "brows": "neutral", "mouth": "closed_neutral" }
+    },
+    "neighbor": {
+      "pose": "nunjuk",
+      "posture": "sitting",
+      "prop": "none",
+      "face": { "eyes": "neutral", "brows": "neutral", "mouth": "auto_lipsync" }
+    },
+    "ibu": {
+      "pose": "idle",
+      "posture": "standing",
+      "prop": "none",
+      "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+    }
+  },
+  "initialStageState": {
+    "cashOnlySign": false,
+    "surfaceProps": [
+      { "slot": "table_hero_plate", "prop": "piring_nasi_lauk" },
+      { "slot": "table_hero_drink", "prop": "es_teh_manis" },
+      { "slot": "table_center_kerupuk", "prop": "toples_kerupuk" },
+      { "slot": "table_neighbor_plate", "prop": "piring_nasi_lauk" },
+      { "slot": "table_neighbor_drink", "prop": "es_teh_manis" }
+    ]
+  },
+  "beats": {
+    "b01": {
+      "shots": [
+        {
+          "durationSec": 1.55,
+          "cameraRole": "pressure_group",
+          "lighting": "warm_warteg",
+          "subtitle": "Bu, nasi, ayam, orek,",
+          "hookBanner": "KALKULATOR GAIB WARTEG",
+          "actors": {
+            "neighbor": {
+              "pose": "nunjuk",
+              "face": { "eyes": "neutral", "brows": "neutral", "mouth": "auto_lipsync" }
+            },
+            "hero": {
+              "pose": "idle",
+              "face": { "eyes": "side_eye_right", "brows": "neutral", "mouth": "closed_neutral" }
+            }
+          },
+          "sfx": [{ "id": "pop_ui", "atOffsetSec": 0.04, "volume": 0.55 }]
+        },
+        {
+          "cameraRole": "pressure_group",
+          "lighting": "warm_warteg",
+          "subtitle": "es teh. Berapa?",
+          "hookBanner": "KALKULATOR GAIB WARTEG",
+          "actors": {
+            "hero": {
+              "face": { "eyes": "neutral", "brows": "raised", "mouth": "closed_neutral" }
+            },
+            "neighbor": {
+              "pose": "melambaikan_tangan",
+              "face": { "eyes": "awkward_smile", "brows": "raised", "mouth": "auto_lipsync" }
+            }
+          }
+        }
+      ]
+    },
+    "b02": {
+      "cameraRole": "counterpart_reaction",
+      "lighting": "warm_warteg",
+      "actors": {
+        "neighbor": {
+          "pose": "idle",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+        },
+        "ibu": {
+          "pose": "nunjuk",
+          "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "auto_lipsync" }
+        }
+      },
+      "sfx": [{ "id": "chime_relief", "atOffsetSec": 0.12, "volume": 0.5 }]
+    },
+    "b03": {
+      "shots": [
+        {
+          "durationSec": 1.55,
+          "cameraRole": "hero_medium",
+          "lighting": "warm_warteg",
+          "subtitle": "Mantap, lauk gue persis sama.",
+          "actors": {
+            "ibu": {
+              "pose": "idle",
+              "face": { "eyes": "neutral", "mouth": "closed_neutral" }
+            },
+            "hero": {
+              "pose": "sopan_buru_buru",
+              "face": { "eyes": "awkward_smile", "brows": "raised", "mouth": "closed_neutral" }
+            }
+          },
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "light",
+            "header": "LAUK SAMA PERSIS",
+            "lines": ["Harusnya: Rp15.000"]
+          },
+          "sfx": [{ "id": "thud_soft", "atOffsetSec": 0.1, "volume": 0.45 }]
+        },
+        {
+          "cameraRole": "hero_closeup_tension",
+          "lighting": "warm_warteg",
+          "subtitle": "Aman lah lima belas ribu.",
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "closed_neutral" }
+            }
+          },
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "light",
+            "header": "LAUK SAMA PERSIS",
+            "lines": ["Harusnya: Rp15.000"]
+          }
+        }
+      ]
+    },
+    "b04": {
+      "cameraRole": "counterpart_reaction",
+      "lighting": "warm_warteg",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+        },
+        "ibu": {
+          "pose": "idle_tunggu",
+          "face": { "eyes": "neutral", "brows": "raised", "mouth": "auto_lipsync" }
+        }
+      },
+      "sfx": [{ "id": "clock_tick", "atOffsetSec": 0.2, "volume": 0.48 }]
+    },
+    "b05": {
+      "shots": [
+        {
+          "durationSec": 1.85,
+          "cameraRole": "hero_medium",
+          "lighting": "warm_warteg",
+          "subtitle": "Sama persis, Bu.",
+          "actors": {
+            "ibu": {
+              "pose": "idle",
+              "face": { "eyes": "neutral", "mouth": "closed_neutral" }
+            },
+            "hero": {
+              "pose": "nunjuk",
+              "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "auto_lipsync" }
+            }
+          }
+        },
+        {
+          "cameraRole": "hero_medium",
+          "lighting": "warm_warteg",
+          "subtitle": "Nasi, ayam, orek, es teh.",
+          "actors": {
+            "hero": {
+              "pose": "sopan_buru_buru",
+              "face": { "eyes": "neutral", "brows": "raised", "mouth": "auto_lipsync" }
+            }
+          }
+        }
+      ],
+      "holdTail": {
+        "durationSec": 0.5,
+        "cameraRole": "counterpart_reaction",
+        "lighting": "warm_warteg",
+        "subtitle": "",
+        "actors": {
+          "hero": {
+            "pose": "idle",
+            "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+          },
+          "ibu": {
+            "pose": "tangan_di_pinggang",
+            "face": { "eyes": "deadpan", "brows": "flat", "mouth": "closed_neutral" }
+          }
+        }
+      }
+    },
+    "b06": {
+      "cameraRole": "counterpart_reaction",
+      "lighting": "tense_dilemma",
+      "actors": {
+        "ibu": {
+          "pose": "idle",
+          "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "auto_lipsync" }
+        }
+      },
+      "sfx": [{ "id": "error_beep", "atOffsetSec": 0.22, "volume": 0.58 }]
+    },
+    "b07": {
+      "shots": [
+        {
+          "durationSec": 1.15,
+          "cameraRole": "hero_closeup_tension",
+          "lighting": "panic_peak",
+          "subtitle": "Hah?! Lauknya sama persis,",
+          "actors": {
+            "ibu": {
+              "pose": "idle",
+              "face": { "eyes": "deadpan", "mouth": "closed_neutral" }
+            },
+            "hero": {
+              "pose": "dilema_tegang",
+              "acting": "micro_tremble",
+              "face": { "eyes": "panic_wide", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_flood" }
+            }
+          },
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "danger",
+            "header": "KALKULATOR WARTEG",
+            "lines": ["Mas Sebelah: Rp15.000", "Raka (Lauk Sama): Rp27.000"]
+          },
+          "sfx": [
+            { "id": "vine_boom", "atOffsetSec": 0.02, "volume": 0.72 },
+            { "id": "heartbeat_loud", "atOffsetSec": 0.16, "volume": 0.68 }
+          ]
+        },
+        {
+          "cameraRole": "hero_closeup_tension",
+          "lighting": "panic_peak",
+          "subtitle": "bedanya di mana?!",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "acting": "frozen_tension",
+              "face": { "eyes": "shocked_dots", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_flood" }
+            }
+          },
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "danger",
+            "header": "KALKULATOR WARTEG",
+            "lines": ["Mas Sebelah: Rp15.000", "Raka (Lauk Sama): Rp27.000"]
+          }
+        }
+      ]
+    },
+    "b08": {
+      "shots": [
+        {
+          "durationSec": 1.85,
+          "cameraRole": "hero_medium",
+          "lighting": "comedic_freeze",
+          "subtitle": "Serius nanya...",
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "acting": "look_at_camera",
+              "lookAtCamera": true,
+              "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync", "fx": "none" }
+            }
+          },
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "danger",
+            "header": "KALKULATOR WARTEG",
+            "lines": ["Mas Sebelah: Rp15.000", "Raka (Lauk Sama): Rp27.000"]
+          }
+        },
+        {
+          "cameraRole": "twist_reveal",
+          "lighting": "comedic_freeze",
+          "subtitle": "rumus harga warteg tuh pakai ilmu apa sih?",
+          "hideActors": ["neighbor"],
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "acting": "look_at_camera",
+              "lookAtCamera": true,
+              "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync", "fx": "dark_gloom" }
+            }
+          }
+        }
+      ]
+    },
+    "b09": {
+      "cameraRole": "twist_reveal",
+      "lighting": "comedic_freeze",
+      "commentPrompt": "Pernah ngalamin harga warteg beda padahal lauk sama?",
+      "hideActors": ["neighbor"],
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "fourth_wall_stare",
+          "lookAtCamera": true,
+          "face": { "eyes": "deadpan", "brows": "flat", "mouth": "flat_line", "fx": "dark_gloom" }
+        }
+      },
+      "sfx": [{ "id": "crickets_awkward", "atOffsetSec": 0.1, "volume": 0.6 }]
+    }
+  }
+}

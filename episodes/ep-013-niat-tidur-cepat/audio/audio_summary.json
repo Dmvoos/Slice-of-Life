@@ -1,0 +1,97 @@
+{
+  "episodeId": "ep-013-niat-tidur-cepat",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "totalDurationSec": 32.587,
+  "withinSweetSpot": false,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 0,
+      "durationSec": 5.03,
+      "postPauseSec": 0.1,
+      "subtitle": "Jam sepuluh malam. Target hari ini: tidur cepat, besok bangun segar."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 5.13,
+      "durationSec": 3.812,
+      "postPauseSec": 0.08,
+      "subtitle": "Tapi kenapa pas lampu redup, otak malah sibuk nanya macam-macam?"
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 9.022,
+      "durationSec": 4.133,
+      "postPauseSec": 0.08,
+      "subtitle": "Kipas tadi udah dimatiin belum, pintu udah dikunci belum, sama file kerjaan udah di-save belum?"
+    },
+    {
+      "id": "b04",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 13.235,
+      "durationSec": 2.675,
+      "postPauseSec": 0.08,
+      "subtitle": "Oke, cek sebentar aja. Dua menit. Habis itu langsung merem."
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 15.99,
+      "durationSec": 5.732,
+      "postPauseSec": 0.08,
+      "subtitle": "Nah, aman, udah ke-save. Eh bentar... mumpung layar nyala, sekalian cek satu tab ini deh."
+    },
+    {
+      "id": "b06",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 21.802,
+      "durationSec": 3.566,
+      "postPauseSec": 0.08,
+      "subtitle": "Cuma satu tab... tahu-tahu beranak jadi dua belas tab."
+    },
+    {
+      "id": "b07",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 25.448,
+      "durationSec": 3.47,
+      "postPauseSec": 0.1,
+      "subtitle": "Kapan juga aku sempat bikin mie? Ini udah lewat empat jam?!"
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 29.018,
+      "durationSec": 3.569,
+      "postPauseSec": 0,
+      "subtitle": "Katanya cuma dua menit. Sekarang udah jam dua pagi."
+    }
+  ]
+}

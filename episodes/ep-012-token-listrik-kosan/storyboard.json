@@ -1,0 +1,542 @@
+{
+  "episodeId": "ep-012-token-listrik-kosan",
+  "title": "Token 20 Ribu yang Nggak Pernah Habis | Misteri Kosan #01",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "story_60s",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Malam tanggal tua, Raka mengecek catatan pengeluaran di monitor dengan sisa saldo Rp47.500, berharap masih cukup sampai gajian asalkan belum waktunya beli token listrik.",
+      "butMicroObstacle": "Riwayat transaksi menunjukkan tidak ada pembelian token bulan ini maupun bulan lalu karena terakhir ia beli Rp20.000 tiga bulan lalu saat pindah, padahal PC, lampu meja, dan kipas menyala tiap malam sementara kamar sebelah rutin bunyi tit-tit.",
+      "thereforeReaction": "Raka teringat ucapan janggal Ibu Kos di hari pertama agar listrik tidak usah dipikirkan, lalu menatap lurus ke kamera dalam keheningan total mempertanyakan kabel listrik kamar 07 sebenarnya menyambung ke mana."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "scene": "stage_kosan",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.14
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "slot_kosan_desk",
+      "accessories": ["wristwatch"]
+    },
+    {
+      "id": "ibu_kos",
+      "name": "Ibu Kos Hj. Rohmah",
+      "variant": "figuran_ibu",
+      "slot": "slot_kosan_door",
+      "accessories": []
+    }
+  ],
+  "initialActors": {
+    "hero": {
+      "pose": "idle",
+      "posture": "sitting",
+      "acting": "look_at_camera",
+      "prop": "none",
+      "lookAtCamera": true,
+      "face": {
+        "eyes": "deadpan",
+        "brows": "worried",
+        "mouth": "auto_lipsync",
+        "fx": "none"
+      }
+    },
+    "ibu_kos": {
+      "pose": "idle",
+      "posture": "standing",
+      "prop": "none",
+      "visible": false,
+      "face": {
+        "eyes": "awkward_smile",
+        "brows": "neutral",
+        "mouth": "closed_neutral",
+        "fx": "none"
+      }
+    }
+  },
+  "initialStageState": {
+    "doorState": "closed",
+    "nightMode": true,
+    "electricFlicker": false,
+    "surfaceProps": [
+      { "slot": "kosan_desk_left", "prop": "mug_kopi_kos" },
+      { "slot": "kosan_desk_right", "prop": "cup_mie_instan" },
+      { "slot": "kosan_desk_far_right", "prop": "kertas_tagihan_kos" },
+      { "slot": "kosan_nightstand", "prop": "smartphone_loading" }
+    ],
+    "monitorScreen": {
+      "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+      "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+      "fileName": "catatan_pengeluaran.xlsx",
+      "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+      "balanceValue": "Rp 47.500",
+      "rows": [
+        { "label": "Sewa Kos Kamar 07", "value": "-Rp 1.250.000", "color": "#F87171" },
+        { "label": "Makan & Kopi Bulanan", "value": "-Rp 410.000", "color": "#FBBF24" },
+        { "label": "Stok Mie Instan 1 Dus", "value": "-Rp 118.000", "color": "#34D399" },
+        { "label": "Laundry & Air Galon", "value": "-Rp 85.000", "color": "#94A3B8" }
+      ],
+      "chatSender": "Ibu Kos Hj. Rohmah",
+      "chatLines": [
+        "Dek Raka, besok tgl 5 ya",
+        "jangan lupa uang kos 🙏"
+      ],
+      "chatStatus": "Kemarin • 19:15",
+      "musicTitle": "Lo-Fi Malam Kosan",
+      "musicSubtitle": "Playing • 23:42"
+    }
+  },
+  "beats": {
+    "b01": {
+      "camera": "kosan_wide_establish",
+      "cameraOverride": {
+        "position": [2.42, 2.38, 3.02],
+        "lookAt": [-0.46, 1.06, -0.52],
+        "dollyEndPosition": [2.04, 2.18, 2.54],
+        "dollyEndLookAt": [-0.36, 1.08, -0.86],
+        "fov": 50,
+        "fovEnd": 46,
+        "easing": "inOutSine"
+      },
+      "lighting": "night_kosan",
+      "bgmTrack": "minimarket_lo_fi",
+      "hookBanner": "TOKEN 20RB, AWET 3 BULAN?!",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "look_at_camera",
+          "lookAtCamera": true,
+          "face": { "eyes": "deadpan", "brows": "worried", "mouth": "auto_lipsync", "fx": "none" }
+        },
+        "ibu_kos": { "visible": false }
+      },
+      "sfx": [
+        { "id": "crickets_awkward", "atOffsetSec": 0.08, "volume": 0.34 },
+        { "id": "pop_ui", "atOffsetSec": 0.1, "volume": 0.45 }
+      ]
+    },
+    "b02": {
+      "camera": "kosan_hero_orbit_smug",
+      "cameraOverride": {
+        "position": [1.74, 1.66, 1.86],
+        "lookAt": [-0.32, 1.06, -1.10],
+        "dollyEndPosition": [1.50, 1.58, 1.60],
+        "dollyEndLookAt": [-0.30, 1.08, -1.22],
+        "orbitDeg": -4,
+        "fov": 45,
+        "fovEnd": 42,
+        "easing": "outCubic"
+      },
+      "lighting": "night_kosan",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "none",
+          "lookAtCamera": false,
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral", "fx": "none" }
+        }
+      },
+      "sfx": []
+    },
+    "b03": {
+      "camera": "kosan_hero_medium",
+      "cameraOverride": {
+        "position": [1.06, 1.42, 1.24],
+        "lookAt": [-0.24, 1.15, -1.44],
+        "dollyEndPosition": [0.84, 1.38, 0.94],
+        "dollyEndLookAt": [-0.28, 1.16, -1.46],
+        "fov": 38,
+        "fovEnd": 35,
+        "easing": "inOutSine"
+      },
+      "lighting": "night_kosan",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "none",
+          "face": { "eyes": "side_eye_left", "brows": "worried", "mouth": "flat_line", "fx": "none" }
+        }
+      },
+      "sfx": [
+        { "id": "mouse_click_soft", "atOffsetSec": 0.25, "volume": 0.58 }
+      ]
+    },
+    "b04": {
+      "camera": "kosan_ots_desk_screen",
+      "cameraOverride": {
+        "position": [1.32, 1.82, -1.92],
+        "lookAt": [-0.74, 1.06, -0.78],
+        "dollyEndPosition": [1.18, 1.76, -1.78],
+        "dollyEndLookAt": [-0.78, 1.05, -0.74],
+        "fov": 38,
+        "fovEnd": 35,
+        "easing": "outCubic"
+      },
+      "lighting": "night_kosan",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "none",
+          "face": { "eyes": "neutral", "brows": "worried", "mouth": "closed_neutral", "fx": "none" }
+        }
+      },
+      "sfx": []
+    },
+    "b05": {
+      "camera": "kosan_pov_desk_glance",
+      "cameraOverride": {
+        "position": [-0.39, 1.15, -1.29],
+        "lookAt": [-0.785, 1.10, -0.705],
+        "dollyEndPosition": [-0.43, 1.14, -1.23],
+        "dollyEndLookAt": [-0.785, 1.09, -0.705],
+        "fov": 49,
+        "fovEnd": 46,
+        "easing": "outCubic"
+      },
+      "lighting": "night_kosan",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "none",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral", "fx": "none" }
+        }
+      },
+      "sfx": [
+        { "id": "mouse_click_soft", "atOffsetSec": 0.12, "volume": 0.52 }
+      ]
+    },
+    "b06": {
+      "camera": "kosan_vertical_tilt_reveal",
+      "cameraOverride": {
+        "position": [-0.43, 1.16, -1.20],
+        "lookAt": [-0.79, 1.10, -0.705],
+        "dollyEndPosition": [-0.46, 0.99, -1.18],
+        "dollyEndLookAt": [-0.795, 0.95, -0.71],
+        "fov": 54,
+        "fovEnd": 51,
+        "snapDurationSec": 0,
+        "easing": "inOutSine"
+      },
+      "lighting": "tense_dilemma",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            { "label": "Sewa Kos Kamar 07", "value": "-Rp 1.250.000", "color": "#F87171" },
+            { "label": "Token Listrik (Bulan Ini)", "value": "Rp 0", "color": "#94A3B8" },
+            { "label": "Token Listrik (Bulan Lalu)", "value": "Rp 0", "color": "#94A3B8" },
+            { "label": "Token Listrik (3 Bln Lalu)", "value": "-Rp 20.000", "color": "#38BDF8" }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        }
+      },
+      "actors": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "acting": "frozen_tension",
+          "face": { "eyes": "squint_sus", "brows": "worried", "mouth": "flat_line", "fx": "none" }
+        }
+      },
+      "sfx": [
+        { "id": "clock_tick", "atOffsetSec": 0.15, "volume": 0.52 }
+      ]
+    },
+    "b07": {
+      "tags": ["plot_twist"],
+      "shots": [
+        {
+          "idSuffix": "_relief",
+          "durationSec": 0.85,
+          "tags": ["false_relief"],
+          "camera": "kosan_hero_closeup",
+          "lighting": "tense_dilemma",
+          "subtitle": "Bulan ini nggak ada token.",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "acting": "frozen_tension",
+              "face": { "eyes": "squint_sus", "brows": "raised", "mouth": "flat_line", "fx": "none" }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_payoff",
+          "tags": ["plot_twist", "visual_payoff"],
+          "transition": "whip_pan",
+          "camera": "kosan_pov_desk_glance",
+          "lighting": "tense_dilemma",
+          "subtitle": "Bulan lalu juga kosong.",
+          "stageState": {
+            "monitorScreen": {
+              "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+              "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+              "fileName": "catatan_pengeluaran.xlsx",
+              "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+              "balanceValue": "Rp 47.500",
+              "rows": [
+                { "label": "Sewa Kos Kamar 07", "value": "-Rp 1.250.000", "color": "#F87171" },
+                { "label": "Token Listrik (Bulan Ini)", "value": "Rp 0", "color": "#94A3B8" },
+                { "label": "Token Listrik (Bulan Lalu)", "value": "Rp 0", "color": "#94A3B8" },
+                { "label": "Token Listrik (3 Bln Lalu)", "value": "-Rp 20.000", "color": "#38BDF8" }
+              ],
+              "highlightRowIndex": 3,
+              "chatSender": "Ibu Kos Hj. Rohmah",
+              "chatLines": [
+                "Dek Raka, besok tgl 5 ya",
+                "jangan lupa uang kos 🙏"
+              ],
+              "chatStatus": "Kemarin • 19:15",
+              "musicTitle": "Lo-Fi Malam Kosan",
+              "musicSubtitle": "Paused • 23:42"
+            }
+          },
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "acting": "frozen_tension",
+              "face": { "eyes": "panic_wide", "brows": "worried", "mouth": "flat_line", "fx": "sweat_drop" }
+            }
+          },
+          "sfx": [
+            { "id": "error_beep", "atOffsetSec": -0.2, "volume": 0.65 },
+            { "id": "whip_pan", "atOffsetSec": 0.0, "volume": 0.48 }
+          ]
+        }
+      ]
+    },
+    "b08": {
+      "camera": "kosan_desk_macro",
+      "cameraOverride": {
+        "position": [-0.41, 0.99, -1.23],
+        "lookAt": [-0.78, 0.96, -0.70],
+        "dollyEndPosition": [-0.45, 0.97, -1.18],
+        "dollyEndLookAt": [-0.78, 0.95, -0.70],
+        "fov": 54,
+        "fovEnd": 51,
+        "easing": "outCubic"
+      },
+      "lighting": "tense_dilemma",
+      "actors": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "acting": "frozen_tension",
+          "face": { "eyes": "squint_sus", "brows": "worried", "mouth": "flat_line", "fx": "sweat_drop" }
+        }
+      },
+      "sfx": [
+        { "id": "electric_hum", "atOffsetSec": 0.08, "volume": 0.48 }
+      ]
+    },
+    "b09": {
+      "camera": "kosan_hero_orbit_smug",
+      "cameraOverride": {
+        "position": [2.22, 2.04, -1.68],
+        "lookAt": [-0.36, 1.04, -0.78],
+        "dollyEndPosition": [2.08, 1.96, -1.84],
+        "dollyEndLookAt": [-0.42, 1.04, -0.64],
+        "orbitDeg": 0,
+        "fov": 62,
+        "fovEnd": 58,
+        "easing": "outCubic"
+      },
+      "lighting": "tense_dilemma",
+      "actors": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "acting": "glance_side",
+          "face": { "eyes": "side_eye_right", "brows": "worried", "mouth": "flat_line", "fx": "sweat_drop" }
+        }
+      },
+      "sfx": [
+        { "id": "electric_hum", "atOffsetSec": 0.05, "volume": 0.56 }
+      ]
+    },
+    "b10": {
+      "camera": "kosan_dutch_panic",
+      "lighting": "panic_peak",
+      "actors": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "acting": "micro_tremble",
+          "face": { "eyes": "panic_wide", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_drop" }
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "theme": "danger",
+        "header": "ANOMALI KAMAR 07",
+        "lines": [
+          "Token Rp20.000: 90 Hari Lalu",
+          "PC + Lampu Nyala | Bunyi Meteran: 0×"
+        ]
+      },
+      "sfx": [
+        { "id": "clock_tick", "atOffsetSec": 0.06, "volume": 0.62 },
+        { "id": "heartbeat_loud", "atOffsetSec": 0.25, "volume": 0.58 }
+      ]
+    },
+    "b11": {
+      "camera": "kosan_vertigo_panic",
+      "lighting": "panic_peak",
+      "stageState": {
+        "electricFlicker": true
+      },
+      "actors": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "acting": "glance_side",
+          "face": { "eyes": "side_eye_right", "brows": "worried", "mouth": "flat_line", "fx": "dark_gloom" }
+        }
+      },
+      "sfx": [
+        { "id": "riser_tension", "atOffsetSec": 0.1, "volume": 0.56 },
+        { "id": "electric_hum", "atOffsetSec": 2.4, "volume": 0.44 }
+      ]
+    },
+    "b12": {
+      "tags": ["dramatic_pause"],
+      "camera": "kosan_hero_closeup",
+      "lighting": "tense_dilemma",
+      "stageState": {
+        "electricFlicker": false
+      },
+      "actors": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "acting": "glance_side",
+          "face": { "eyes": "side_eye_left", "brows": "worried", "mouth": "flat_line", "fx": "dark_gloom" }
+        }
+      },
+      "sfx": []
+    },
+    "b13": {
+      "camera": "kosan_door_counterpart",
+      "lighting": "golden_hour_kosan",
+      "stageState": {
+        "nightMode": false,
+        "doorState": "open",
+        "electricFlicker": false
+      },
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "none",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral", "fx": "none" }
+        },
+        "ibu_kos": {
+          "visible": true,
+          "pose": "idle",
+          "acting": "none",
+          "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "auto_lipsync", "fx": "none" }
+        }
+      },
+      "sfx": [
+        { "id": "tape_rewind", "atOffsetSec": -0.18, "volume": 0.68 }
+      ]
+    },
+    "b14": {
+      "camera": "kosan_low_angle_door",
+      "lighting": "golden_hour_kosan",
+      "actors": {
+        "ibu_kos": {
+          "visible": true,
+          "pose": "idle",
+          "acting": "none",
+          "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync", "fx": "none" }
+        }
+      },
+      "sfx": []
+    },
+    "b15": {
+      "transition": "whip_pan",
+      "camera": "kosan_door_counterpart",
+      "lighting": "night_kosan",
+      "bgmTrack": "none",
+      "stageState": {
+        "nightMode": true,
+        "doorState": "closed",
+        "electricFlicker": false
+      },
+      "actors": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "acting": "frozen_tension",
+          "face": { "eyes": "deadpan", "brows": "worried", "mouth": "flat_line", "fx": "dark_gloom" }
+        },
+        "ibu_kos": { "visible": false }
+      },
+      "sfx": [
+        { "id": "whip_pan", "atOffsetSec": 0.0, "volume": 0.45 },
+        { "id": "door_creak_wood", "atOffsetSec": 0.12, "volume": 0.68 }
+      ]
+    },
+    "b16": {
+      "camera": "kosan_fourth_wall_snap",
+      "lighting": "comedic_freeze",
+      "bgmTrack": "none",
+      "stageState": {
+        "nightMode": true,
+        "doorState": "closed",
+        "electricFlicker": true
+      },
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "look_at_camera",
+          "lookAtCamera": true,
+          "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync", "fx": "dark_gloom" }
+        },
+        "ibu_kos": { "visible": false }
+      },
+      "sfx": [],
+      "holdTail": {
+        "id": "b16_hold",
+        "durationSec": 1.85,
+        "tags": ["closing_cta"],
+        "deliveryType": "raka_fourth_wall",
+        "camera": "kosan_fourth_wall_snap",
+        "lighting": "comedic_freeze",
+        "bgmTrack": "none",
+        "stageState": {
+          "nightMode": true,
+          "doorState": "closed",
+          "electricFlicker": true
+        },
+        "commentPrompt": "Menurut kamu, kabel kamar 07 ini sebenarnya nyambung ke mana? 👇",
+        "actors": {
+          "hero": {
+            "pose": "idle",
+            "acting": "fourth_wall_stare",
+            "lookAtCamera": true,
+            "face": { "eyes": "deadpan_glance_up", "brows": "flat", "mouth": "flat_line", "fx": "dark_gloom" }
+          },
+          "ibu_kos": { "visible": false }
+        },
+        "sfx": [
+          { "id": "electric_spark_short", "atOffsetSec": 0.02, "volume": 0.82 },
+          { "id": "electric_hum", "atOffsetSec": 0.42, "volume": 0.24 }
+        ]
+      }
+    }
+  }
+}

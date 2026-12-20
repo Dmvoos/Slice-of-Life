@@ -1,0 +1,121 @@
+{
+  "episodeId": "ep-009-salah-tunjuk-warteg",
+  "title": "Tragedi Salah Tunjuk Warteg (Drama Warteg #03)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Raka berniat makan hemat di warteg dengan menunjuk orek tempe karena cuma membawa uang Rp15.000.",
+      "butMicroObstacle": "Karena sudut pandang kaca etalase yang miring, Ibu Warteg malah mengambilkan rendang di loyang sebelahnya seharga Rp28.000.",
+      "thereforeReaction": "Lauk sudah telanjur mendarat di atas piring, Raka nggak enak hati membatalkan, lalu mengangguk pasrah dan menatap kamera."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "ibu": "Kore"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Beat 1a - Face-First Hook Raka Menunjuk Lauk",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "casual confident young Indonesian man pointing at a warteg dish and ordering",
+      "tempo": 1.15,
+      "text": "Bu, nasi sama yang itu, ya.",
+      "subtitle": "Bu, nasi sama yang itu, ya.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b02",
+      "role": "Beat 1b - Setup Eksplisit Niat Hemat Rp15.000",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "relieved fast inner thought of a young Indonesian man calculating his cheap lunch budget",
+      "tempo": 1.16,
+      "text": "Orek tempe doang. Aman lah, lima belas ribu masih cukup.",
+      "subtitle": "Orek tempe doang. Aman lah, lima belas ribu masih cukup.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b03",
+      "role": "Beat 2a - Ibu Warteg Salah Paham Ambil Rendang",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "cheerful warm middle-aged Indonesian warteg owner confirming a rendang order",
+      "tempo": 1.14,
+      "text": "Siap! Rendangnya satu, kuahnya dibanyakin ya, Mas!",
+      "subtitle": "Siap! Rendangnya satu, kuahnya dibanyakin ya, Mas!",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b04",
+      "role": "Beat 2b - Raka Panik Salah Tunjuk",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "panicked shocked fast inner thought of a young Indonesian man realizing the mistake",
+      "tempo": 1.18,
+      "text": "Hah?! Rendang?! Aku kan nunjuk orek di sebelahnya!",
+      "subtitle": "Hah?! Rendang?! Aku kan nunjuk orek di sebelahnya!",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b05",
+      "role": "Beat 3a - Ibu Warteg Menyebut Total Harga",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "casual matter-of-fact Indonesian warteg owner stating the total price",
+      "tempo": 1.14,
+      "text": "Dua puluh delapan ribu, Mas. Pas ya?",
+      "subtitle": "Dua puluh delapan ribu, Mas. Pas ya?",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b06",
+      "role": "Beat 3b - Raka Mengangguk Kaku Terpaksa",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "nervous awkward smiling young Indonesian man agreeing reluctantly",
+      "tempo": 1.12,
+      "text": "I-iya, Bu... mantap.",
+      "subtitle": "I-iya, Bu... mantap.",
+      "postPauseSec": 0.5
+    },
+    {
+      "id": "b07",
+      "role": "Beat 3c - Batin Raka Pasrah Menatap Dompet",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "tags": ["comedic_timing"],
+      "style": "defeated quiet sighing inner thought of a young Indonesian man",
+      "tempo": 1.14,
+      "text": "Mau batalin nggak enak... tapi dompetku yang nangis.",
+      "subtitle": "Mau batalin nggak enak... tapi dompetku yang nangis.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b08",
+      "role": "Beat 4a - Twist 4th Wall Raka",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "deadpan dry sarcastic young Indonesian man speaking straight to the camera",
+      "tempo": 1.08,
+      "text": "Kaca warteg tuh emang miring... biar harga ikut meleset ya?",
+      "subtitle": "Kaca warteg tuh emang miring... biar harga ikut meleset ya?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b09",
+      "role": "Beat 4b - Closing 4th Wall Stare + CTA",
+      "speaker": "hero",
+      "deliveryType": "silent_action",
+      "tags": ["closing_cta"],
+      "durationSec": 2.0,
+      "text": "",
+      "subtitle": ""
+    }
+  ]
+}

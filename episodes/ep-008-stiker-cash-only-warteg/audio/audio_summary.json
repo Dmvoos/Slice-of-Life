@@ -1,0 +1,118 @@
+{
+  "episodeId": "ep-008-stiker-cash-only-warteg",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "totalDurationSec": 28.065,
+  "withinSweetSpot": false,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 0,
+      "durationSec": 4.484,
+      "postPauseSec": 0.06,
+      "subtitle": "Kesalahan fatal anak cashless: makan dulu di warteg, baru nyari QRIS."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 4.544,
+      "durationSec": 2.052,
+      "postPauseSec": 0.06,
+      "subtitle": "Bu, jadi berapa? Saya scan QRIS ya."
+    },
+    {
+      "id": "b03",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 6.656,
+      "durationSec": 3.514,
+      "postPauseSec": 0.08,
+      "subtitle": "Lima belas ribu, Mas... tapi cuma terima cash."
+    },
+    {
+      "id": "b04",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 10.25,
+      "durationSec": 2.868,
+      "postPauseSec": 0.06,
+      "subtitle": "Hah?! Di tas cuma ada HP sama saldo digital doang lagi!"
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 13.178,
+      "durationSec": 1.709,
+      "postPauseSec": 0.06,
+      "subtitle": "Transfer aja boleh nggak, Bu?"
+    },
+    {
+      "id": "b06",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 14.947,
+      "durationSec": 2.502,
+      "postPauseSec": 0.08,
+      "subtitle": "Nggak bisa, Mas. Cash only."
+    },
+    {
+      "id": "b07",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 17.529,
+      "durationSec": 1.84,
+      "postPauseSec": 0.06,
+      "subtitle": "Saya nitip HP dulu buat lari ke ATM ya, Bu?"
+    },
+    {
+      "id": "b08",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 19.429,
+      "durationSec": 2.765,
+      "postPauseSec": 0.08,
+      "subtitle": "ATM-nya dua kilometer, Mas."
+    },
+    {
+      "id": "b09",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 22.274,
+      "durationSec": 4.651,
+      "postPauseSec": 0.04,
+      "subtitle": "Yang bilang hidup cashless itu gampang... belum pernah diuji stiker ini."
+    },
+    {
+      "id": "b10",
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 26.965,
+      "durationSec": 1.1,
+      "postPauseSec": 0,
+      "subtitle": ""
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "stage_id": "stage_kafe",
+  "alias": "kafe",
+  "label": "Kopi Senja Coffee Shop (Indoor)",
+  "description": "Interior kafe kekinian 360-derajat: meja bar kayu + marmer krem, etalase pastry kaca, mesin espresso stainless, rak sirup, papan menu \"KOPI SENJA\" dengan harga & add-on, lampu gantung Edison, jendela jalanan, dan area antrean.",
+  "zones": [
+    {
+      "id": "zone_kafe_bar",
+      "scene": "stage_kafe",
+      "label": "Zona Bar Pemesanan & Pastry",
+      "description": "Meja bar kayu + marmer krem (y=0.96m), etalase pastry kaca, tablet POS, QRIS stand, dan Hero Props gelas kopi.",
+      "bounds": {
+        "min": [
+          -1.4,
+          0,
+          -0.7
+        ],
+        "max": [
+          1.4,
+          1.35,
+          0.05
+        ]
+      }
+    },
+    {
+      "id": "zone_kafe_barista",
+      "scene": "stage_kafe",
+      "label": "Zona Kerja Barista & Mesin Espresso",
+      "description": "Area belakang bar tempat Barista berdiri dengan mesin espresso stainless, grinder kopi, dan rak sirup.",
+      "bounds": {
+        "min": [
+          -1.5,
+          0,
+          -2.15
+        ],
+        "max": [
+          1.5,
+          2.1,
+          -0.75
+        ]
+      }
+    },
+    {
+      "id": "zone_kafe_customer",
+      "scene": "stage_kafe",
+      "label": "Zona Pelanggan Depan Bar",
+      "description": "Area berdiri Raka di depan meja bar menghadap barista (-Z).",
+      "bounds": {
+        "min": [
+          -1.2,
+          0,
+          0.15
+        ],
+        "max": [
+          1.2,
+          2.1,
+          1.45
+        ]
+      }
+    },
+    {
+      "id": "zone_kafe_queue",
+      "scene": "stage_kafe",
+      "label": "Zona Antrean & Lounge Kafe",
+      "description": "Lorong antrean di belakang Raka dengan sofa kulit dan tanaman kafe sebagai latar.",
+      "bounds": {
+        "min": [
+          -1.8,
+          0,
+          1.85
+        ],
+        "max": [
+          1.8,
+          2.2,
+          3.85
+        ]
+      }
+    },
+    {
+      "id": "zone_kafe_wall",
+      "scene": "stage_kafe",
+      "label": "Zona Dinding Kayu & Menu Board",
+      "description": "Dinding slat kayu oak gelap, papan menu \"KOPI SENJA\", rak botol sirup, dan lampu gantung Edison.",
+      "bounds": {
+        "min": [
+          -3.2,
+          0,
+          -2.35
+        ],
+        "max": [
+          3.2,
+          3.1,
+          -1.95
+        ]
+      }
+    }
+  ],
+  "character_slots": [
+    {
+      "slot_id": "slot_kafe_hero",
+      "zone_id": "zone_kafe_customer",
+      "default_posture": "standing",
+      "position": [
+        0.06,
+        0,
+        0.88
+      ],
+      "rotation_y": 3.021592653589793,
+      "default_facing": "Berdiri di depan bar menghadap Barista (-Z)",
+      "bounding_box": [
+        0.68,
+        1.89,
+        0.45
+      ],
+      "min_clearance_m": 0.45
+    },
+    {
+      "slot_id": "slot_kafe_barista",
+      "zone_id": "zone_kafe_barista",
+      "default_posture": "standing",
+      "position": [
+        -0.12,
+        0,
+        -1.02
+      ],
+      "rotation_y": 0.1,
+      "default_facing": "Berdiri di balik bar menghadap pelanggan (+Z)",
+      "bounding_box": [
+        0.62,
+        1.72,
+        0.42
+      ],
+      "min_clearance_m": 0.4
+    },
+    {
+      "slot_id": "slot_kafe_antrean",
+      "zone_id": "zone_kafe_queue",
+      "default_posture": "standing",
+      "position": [
+        0.48,
+        0,
+        2.18
+      ],
+      "rotation_y": 3.221592653589793,
+      "default_facing": "Berdiri di antrean 1 belakang Raka menghadap bar (-Z)",
+      "bounding_box": [
+        0.64,
+        1.75,
+        0.45
+      ],
+      "min_clearance_m": 0.75
+    },
+    {
+      "slot_id": "slot_kafe_antrean_2",
+      "zone_id": "zone_kafe_queue",
+      "default_posture": "standing",
+      "position": [
+        -0.15,
+        0,
+        2.98
+      ],
+      "rotation_y": 3.081592653589793,
+      "default_facing": "Berdiri di antrean 2 di belakang Antrean 1 menghadap bar (-Z)",
+      "bounding_box": [
+        0.62,
+        1.72,
+        0.45
+      ],
+      "min_clearance_m": 0.75
+    },
+    {
+      "slot_id": "slot_kafe_antrean_3",
+      "zone_id": "zone_kafe_queue",
+      "default_posture": "standing",
+      "position": [
+        0.58,
+        0,
+        3.74
+      ],
+      "rotation_y": 3.241592653589793,
+      "default_facing": "Berdiri di antrean 3 di belakang Antrean 2 menghadap bar (-Z)",
+      "bounding_box": [
+        0.6,
+        1.62,
+        0.45
+      ],
+      "min_clearance_m": 0.75
+    }
+  ],
+  "camera_roles": {
+    "establishing_wide": {
+      "role": "establishing_wide",
+      "preset": "kafe_wide_establish",
+      "alternates": [],
+      "description": "Wide establishing kafe: Raka di depan bar, gelas kopi Regular vs Large di meja, Barista di depan mesin espresso & papan menu \"KOPI SENJA\", serta antrean.",
+      "safe_headroom_px": 340,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_medium": {
+      "role": "hero_medium",
+      "preset": "kafe_hero_medium",
+      "alternates": [
+        "kafe_hero_orbit_smug",
+        "kafe_ots_barista",
+        "kafe_ots_barista_to_raka",
+        "kafe_table_cup_reveal",
+        "kafe_prop_insert_macro",
+        "kafe_top_down_counter"
+      ],
+      "description": "Medium shot Raka di depan meja bar dengan gelas kopi, uang tunai, dan papan promo terlihat jelas.",
+      "safe_headroom_px": 340,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_closeup_tension": {
+      "role": "hero_closeup_tension",
+      "preset": "kafe_hero_closeup",
+      "alternates": [
+        "kafe_dutch_panic",
+        "kafe_vertigo_panic",
+        "kafe_hero_panic_dutch",
+        "kafe_hero_defeat_high",
+        "kafe_low_angle_menu_shock",
+        "kafe_fourth_wall_stare"
+      ],
+      "description": "Close-up ekspresif Raka di kafe (aman untuk micro_tremble & raka_inner) dengan headroom UI >= 272px.",
+      "safe_headroom_px": 360,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "counterpart_reaction": {
+      "role": "counterpart_reaction",
+      "preset": "kafe_barista_reaction",
+      "alternates": [
+        "kafe_barista_skakmat_low",
+        "kafe_barista_tilt_serve",
+        "kafe_ots_barista",
+        "kafe_low_angle_menu_shock",
+        "kafe_low_angle_menu_addon"
+      ],
+      "description": "Reaksi Barista bercelemek di balik bar dengan mesin espresso, rak sirup, dan papan menu \"KOPI SENJA\" di latar.",
+      "safe_headroom_px": 350,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "pressure_group": {
+      "role": "pressure_group",
+      "preset": "kafe_queue_pressure",
+      "alternates": [
+        "kafe_queue_compress",
+        "kafe_wide_establish"
+      ],
+      "description": "Shot tekanan sosial antrean di belakang Raka dengan latar sofa lounge & tanaman kafe.",
+      "safe_headroom_px": 330,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "twist_reveal": {
+      "role": "twist_reveal",
+      "preset": "kafe_fourth_wall_stare",
+      "alternates": [
+        "kafe_fourth_wall_snap",
+        "kafe_hook_pullout",
+        "kafe_table_cup_reveal",
+        "kafe_hero_closeup"
+      ],
+      "description": "4th wall stare Raka menoleh ke lensa kamera di depan bar kafe dengan slow push-in.",
+      "safe_headroom_px": 360,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    }
+  },
+  "prop_anchors": [
+    {
+      "anchor_id": "anchor_kafe_counter_left",
+      "zone_id": "zone_kafe_bar",
+      "tier": "hero",
+      "surface_slot": "kafe_counter_left",
+      "position": [
+        -0.24,
+        0.96,
+        -0.34
+      ],
+      "surface_height_y": 0.96,
+      "rotation_y": 0.14,
+      "bounding_box": [
+        0.16,
+        0.22,
+        0.16
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "cup_kopi_regular",
+        "cup_kopi_less_ice",
+        "kopi",
+        "roti"
+      ],
+      "spatial_relation": "Slot gelas kopi Regular atau pastry di meja bar kafe (y=0.96m)."
+    },
+    {
+      "anchor_id": "anchor_kafe_counter_center",
+      "zone_id": "zone_kafe_bar",
+      "tier": "hero",
+      "surface_slot": "kafe_counter_center",
+      "position": [
+        0,
+        0.96,
+        -0.34
+      ],
+      "surface_height_y": 0.96,
+      "rotation_y": 0.04,
+      "bounding_box": [
+        0.18,
+        0.24,
+        0.18
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "cup_kopi_large",
+        "cup_kopi_regular",
+        "cup_kopi_less_ice",
+        "kopi",
+        "struk_kertas"
+      ],
+      "spatial_relation": "Slot gelas kopi Large atau prop utama transaksi (y=0.96m)."
+    },
+    {
+      "anchor_id": "anchor_kafe_counter_right",
+      "zone_id": "zone_kafe_bar",
+      "tier": "hero",
+      "surface_slot": "kafe_counter_right",
+      "position": [
+        0.24,
+        0.96,
+        -0.28
+      ],
+      "surface_height_y": 0.96,
+      "rotation_y": 0.18,
+      "bounding_box": [
+        0.18,
+        0.12,
+        0.16
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "mesin_edc",
+        "uang_tunai",
+        "dompet",
+        "dompet_kosong",
+        "smartphone_qris",
+        "struk_kertas"
+      ],
+      "spatial_relation": "Slot mesin EDC, uang tunai, dompet, atau struk di meja bar (y=0.96m)."
+    },
+    {
+      "anchor_id": "anchor_kafe_counter_far_right",
+      "zone_id": "zone_kafe_bar",
+      "tier": "hero",
+      "surface_slot": "kafe_counter_far_right",
+      "position": [
+        0.34,
+        0.96,
+        -0.46
+      ],
+      "surface_height_y": 0.96,
+      "rotation_y": 0.28,
+      "bounding_box": [
+        0.18,
+        0.2,
+        0.16
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "papan_promo_kafe",
+        "roti"
+      ],
+      "spatial_relation": "Slot stand QRIS akrilik di meja bar kafe (y=0.96m)."
+    },
+    {
+      "anchor_id": "anchor_kafe_espresso_bar",
+      "zone_id": "zone_kafe_barista",
+      "tier": "contextual",
+      "position": [
+        0,
+        0.9,
+        -1.86
+      ],
+      "surface_height_y": 0.9,
+      "rotation_y": 0,
+      "bounding_box": [
+        2.8,
+        0.65,
+        0.54
+      ],
+      "min_clearance_m": 0.25,
+      "supported_props": [],
+      "spatial_relation": "Meja bar belakang berisi mesin espresso dual-group, grinder, dan tumpukan cangkir."
+    },
+    {
+      "anchor_id": "anchor_kafe_menu_board",
+      "zone_id": "zone_kafe_wall",
+      "tier": "contextual",
+      "position": [
+        0,
+        2.34,
+        -2.14
+      ],
+      "surface_height_y": 2.34,
+      "rotation_y": 0,
+      "bounding_box": [
+        2.3,
+        0.9,
+        0.08
+      ],
+      "min_clearance_m": 0.2,
+      "supported_props": [],
+      "spatial_relation": "Papan menu \"KOPI SENJA\" di dinding belakang lengkap dengan daftar harga & add-on."
+    }
+  ],
+  "mood_presets": {
+    "warm_kafe": {
+      "mood_id": "warm_kafe",
+      "label": "Hangat Coffee Shop Kekinian (4000K)",
+      "lighting_3point": "Key hangat 1.68 + Hemisphere 0.66 + Rim biru kontras 1.24 + Pendant Edison praktis",
+      "practical_lights": [
+        "lampu_gantung_edison",
+        "pantulan_jendela_siang"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.22
+    },
+    "tense_dilemma": {
+      "mood_id": "tense_dilemma",
+      "label": "Dilema Tegang Cek Harga Bar Kafe",
+      "lighting_3point": "Key sejuk 1.22 + Spotlight terfokus bar-Raka 7.5 + Rim biru 1.35",
+      "practical_lights": [
+        "lampu_gantung_edison_redup"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.42
+    },
+    "panic_peak": {
+      "mood_id": "panic_peak",
+      "label": "Puncak Panik Totalan Kafe Tanpa Flash Kasar",
+      "lighting_3point": "Key redup 1.08 + Rim koral lembut 1.55 + Fill wajah terkontrol",
+      "practical_lights": [
+        "lampu_gantung_edison_redup"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.46
+    },
+    "comedic_freeze": {
+      "mood_id": "comedic_freeze",
+      "label": "Deadpan Comedic Freeze Kafe",
+      "lighting_3point": "Key netral-dingin kontras sedang + Rim pemisah siluet",
+      "practical_lights": [
+        "lampu_gantung_edison_terkontrol"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.36
+    }
+  },
+  "supported_cameras": [
+    "kafe_wide_establish",
+    "kafe_hero_medium",
+    "kafe_hero_closeup",
+    "kafe_hero_panic_dutch",
+    "kafe_hero_defeat_high",
+    "kafe_barista_reaction",
+    "kafe_barista_skakmat_low",
+    "kafe_ots_barista",
+    "kafe_queue_pressure",
+    "kafe_table_cup_reveal",
+    "kafe_fourth_wall_stare",
+    "kafe_hook_pullout",
+    "kafe_hero_orbit_smug",
+    "kafe_barista_tilt_serve",
+    "kafe_vertigo_panic",
+    "kafe_ots_barista_to_raka",
+    "kafe_prop_insert_macro",
+    "kafe_dutch_panic",
+    "kafe_low_angle_menu_shock",
+    "kafe_low_angle_menu_addon",
+    "kafe_queue_compress",
+    "kafe_top_down_counter",
+    "kafe_fourth_wall_snap"
+  ]
+}

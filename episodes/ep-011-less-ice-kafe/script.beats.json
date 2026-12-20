@@ -1,0 +1,155 @@
+{
+  "episodeId": "ep-011-less-ice-kafe",
+  "title": "15 Detik Lalu Masih Merasa Paling Jenius... | Drama Kafe #01",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Setelah rewind dari pengakuan aftermath, Raka pede memesan es kopi susu regular Rp18.000 dengan request less ice agar mendapat kopi lebih banyak dengan harga sama, dan sempat merasa lolos saat Barista mengiyakan ramah.",
+      "butMicroObstacle": "Begitu gelasnya diserahkan, isinya hanya setengah gelas; Barista menegaskan takaran kopi tetap kecuali tambah extra shot Rp8.000 sementara 3 antrean di belakang sudah mengecek jam.",
+      "thereforeReaction": "Raka mengalah canggung lalu kembali full-circle menatap kamera menyindir dirinya sendiri yang baru saja membeli setengah gelas angin."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "barista": "Charon"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Aftermath Hook - Raka Menyesal Menatap Kamera Tanpa Konteks",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "deadpan dry slow ironic young Indonesian man confessing straight to the camera with subtle regret",
+      "tempo": 1.42,
+      "text": "Lima belas detik lalu, aku merasa paling jenius di sini.",
+      "subtitle": "Lima belas detik lalu, aku merasa paling jenius di sini.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b02",
+      "role": "Flash Rewind - Ide Nekat Raka di Awal",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "playful smug fast energetic inner thought of a young Indonesian man proud of his clever shortcut",
+      "tempo": 1.42,
+      "text": "Bayar sama, tapi dapat lebih banyak. Gampang.",
+      "subtitle": "Bayar sama, tapi dapat lebih banyak. Gampang.",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b03",
+      "role": "Order Eksplisit - Kopi Susu Less Ice",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "smiling confident firm young Indonesian man ordering iced milk coffee with less ice at a coffee bar",
+      "tempo": 1.25,
+      "text": "Kopi susu regular, less ice ya, Kak.",
+      "subtitle": "Kopi susu regular, less ice ya, Kak.",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b04",
+      "role": "False Relief - Barista Mengiyakan Ramah",
+      "speaker": "barista",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm polite smiling Indonesian coffee shop barista confirming the drink price cheerfully",
+      "tempo": 1.18,
+      "text": "Siap, delapan belas ribu, Kak.",
+      "subtitle": "Siap, delapan belas ribu, Kak.",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b05",
+      "role": "Anticipation - Raka Merasa Triknya Lolos",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "playful gloating smiling hushed inner thought of a young Indonesian man celebrating early",
+      "tempo": 1.38,
+      "text": "Yes... lolos. Bentar lagi penuh nih.",
+      "subtitle": "Yes... lolos. Bentar lagi penuh nih.",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b06",
+      "role": "Plot Twist - Barista Menyerahkan Gelas Setengah Isi",
+      "speaker": "barista",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist"],
+      "style": "warm polite then calmly deadpan Indonesian barista handing over a half-filled iced coffee cup",
+      "tempo": 0.84,
+      "text": "Ini pesanannya, Kak.",
+      "subtitle": "Ini pesanannya, Kak.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b07",
+      "role": "Peak Panic - Batin Raka Kaget Lihat Isi Gelas",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "panicked shocked fast serious inner thought of a young Indonesian man staring in disbelief",
+      "tempo": 1.24,
+      "text": "Hah?! Kok isinya cuma segini?!",
+      "subtitle": "Hah?! Kok isinya cuma segini?!",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b08",
+      "role": "Usaha Protes Canggung Raka",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "hesitant awkward polite young Indonesian man carefully asking if the portion was reduced",
+      "tempo": 1.45,
+      "text": "Kak... takarannya nggak dikurangin, kan?",
+      "subtitle": "Kak... takarannya nggak dikurangin, kan?",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b09",
+      "role": "Skakmat Barista dan Upsell Extra Shot",
+      "speaker": "barista",
+      "deliveryType": "counterpart_spoken",
+      "style": "calm deadpan polite smiling Indonesian barista stating fixed recipe and extra shot price",
+      "tempo": 1.24,
+      "text": "Tetap, Kak. Mau penuh? Extra shot delapan ribu.",
+      "subtitle": "Tetap, Kak. Mau penuh? Extra shot delapan ribu.",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b10",
+      "role": "Tekanan Sosial 3 Antrean Belakang",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "tense whispered fast stressed inner thought of a young Indonesian man pressured by the queue behind him",
+      "tempo": 1.24,
+      "text": "Antrean belakang udah cek jam semua.",
+      "subtitle": "Antrean belakang udah cek jam semua.",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b11",
+      "role": "Raka Mengalah Pasrah",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "defeated sighing awkward young Indonesian man politely backing down",
+      "tempo": 1.24,
+      "text": "Eh... udah cukup, Kak.",
+      "subtitle": "Eh... udah cukup, Kak.",
+      "postPauseSec": 0.05
+    },
+    {
+      "id": "b12",
+      "role": "Full-Circle 4th Wall Punchline",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "flat deadpan slow dry sarcastic young Indonesian man staring straight into the camera",
+      "tempo": 1.45,
+      "text": "Dan begitulah... aku beli setengah gelas angin.",
+      "subtitle": "Dan begitulah... aku beli setengah gelas angin.",
+      "postPauseSec": 0.0
+    }
+  ]
+}

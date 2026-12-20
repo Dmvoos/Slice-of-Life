@@ -1,0 +1,42 @@
+{
+  "episodeId": "test-inner-4th-wall",
+  "title": "Test Klip Inner Monologue + 4th Wall",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "defaultVoices": {
+    "hero": "Puck",
+    "kasir": "Charon"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Raka Spoken (Dialog Luar - LipSync Aktif)",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "polite awkward Indonesian young man agreeing quickly at minimarket cashier",
+      "tempo": 1.25,
+      "text": "Iya Kak, nggak apa-apa.",
+      "subtitle": "Iya Kak, nggak apa-apa.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b02",
+      "role": "Raka Inner Monologue (Suara Batin - Mulut Diam)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "fast panicked honest inner thought of Indonesian young man realizing his parking money is gone",
+      "tempo": 1.28,
+      "text": "Mampus, itu duit parkir terakhir gue.",
+      "subtitle": "Mampus, itu duit parkir terakhir gue.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b03",
+      "role": "Fourth Wall Stare (Deadpan + Kedipan Pelan + Push-in)",
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "text": "",
+      "silenceDurationSec": 1.25,
+      "postPauseSec": 0.0
+    }
+  ]
+}

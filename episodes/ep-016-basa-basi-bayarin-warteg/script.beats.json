@@ -1,0 +1,181 @@
+{
+  "episodeId": "ep-016-basa-basi-bayarin-warteg",
+  "title": "Basa-Basi Bayarin di Warteg (Drama Warteg #06)",
+  "deliveryMode": "pure_diegetic",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Selesai makan di warteg dengan uang pas Rp15.000 di meja, Raka melontarkan basa-basi sopan menawarkan bayarin pesanan Mas Sebelah.",
+      "butMicroObstacle": "Lewat misdirection lapis pertama, Mas Sebelah bilang nggak usah lalu langsung menerima dengan dalih rezeki nggak boleh ditolak hingga bon makan berdua naik ke Rp47.000; lalu lewat misdirection lapis kedua, Mas Sebelah bilang tanggung lalu sekalian menambah dua bungkus rendang sehingga total meledak ke Rp95.000.",
+      "thereforeReaction": "Raka menyerah mengaku uangnya cuma Rp15.000 dan menawarkan cuci piring, lalu Ibu Warteg menutup secara ironis dengan membalik kalimat basa-basi yang sama bahwa tenaga gratis tidak boleh ditolak dan menyuruh Raka ke belakang."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "neighbor": "Fenrir",
+    "ibu": "Kore"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Hook Basa-Basi Sopan Raka",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "polite warm smiling young Indonesian man casually offering to pay for his neighbor at a warteg",
+      "tempo": 1.34,
+      "text": "Eh udah Mas, biar aku aja yang bayar!",
+      "subtitle": "Eh udah Mas, biar aku aja yang bayar!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b02a",
+      "role": "Misdirection 1A - Neighbor Pura-Pura Menolak Sopan",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "warm polite hesitant Indonesian man gently declining an offer at first, brisk natural cadence",
+      "tempo": 1.45,
+      "text": "Waduh, nggak usah, nggak enak...",
+      "subtitle": "Waduh, nggak usah, nggak enak...",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b02b",
+      "role": "Misdirection 1B - Neighbor Langsung Menerima Tanpa Sungkan",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "bright cheerful fast smiling shameless Indonesian man eagerly accepting a free meal immediately",
+      "tempo": 1.44,
+      "text": "tapi rezeki nggak boleh ditolak! Makasih!",
+      "subtitle": "tapi rezeki nggak boleh ditolak! Makasih!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b03_shock",
+      "role": "Jeda Kaget Raka 0.25s Sebelum Bicara",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "silenceDurationSec": 0.25,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b03",
+      "role": "Eskalasi 1 - Raka Gugup Mengecek Pesanan & Reveal Uang Rp15.000",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "awkward hesitant nervous young Indonesian man cautiously asking what his neighbor ordered",
+      "tempo": 1.32,
+      "text": "Eh—iya... Mas tadi cuma nasi telur, kan?",
+      "subtitle": "Eh—iya... Mas tadi cuma nasi telur, kan?",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b04",
+      "role": "Snowball 1 - Neighbor Menyebut Pesanan Sultan",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk warm playful Indonesian man cheerfully reporting his expensive warteg order quickly without pauses",
+      "tempo": 1.45,
+      "text": "Bukan! Bu, gabung ya! Saya rendang, ayam goreng, es teh dua.",
+      "subtitle": "Bukan! Bu, gabung ya! Saya rendang, ayam goreng, es teh dua.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b05",
+      "role": "Tagihan Lapis 1 - Ibu Warteg Sebut Rp47.000",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk calm matter-of-fact deadpan middle-aged Indonesian warteg owner stating the combined bill",
+      "tempo": 1.4,
+      "text": "Siap. Makan berdua empat puluh tujuh ribu, Mas.",
+      "subtitle": "Siap. Makan berdua empat puluh tujuh ribu, Mas.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b06a",
+      "role": "Misdirection 2A - Neighbor Memotong Seolah Membatalkan",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "playful warm bright Indonesian man interrupting cheerfully, concise brisk delivery",
+      "tempo": 1.34,
+      "text": "Eh, tanggung Mas!",
+      "subtitle": "Eh, tanggung Mas!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b06b",
+      "role": "Misdirection 2B - Neighbor Tambah Dua Bungkus Rendang",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "warm fast upbeat shameless Indonesian man cheerfully piling on two takeaway rendang orders",
+      "tempo": 1.44,
+      "text": "Sekalian tambahin dua bungkus rendang buat di kos!",
+      "subtitle": "Sekalian tambahin dua bungkus rendang buat di kos!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b07",
+      "role": "Snowball 2 - Skakmat Deadpan Ibu Warteg Rp95.000",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk calm deadpan unbothered middle-aged Indonesian warteg owner adding the takeaway total smoothly",
+      "tempo": 1.44,
+      "text": "Oh iya, tambah dua bungkus... total sembilan puluh lima ribu, Mas.",
+      "subtitle": "Oh iya, tambah dua bungkus... total sembilan puluh lima ribu, Mas.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b08",
+      "role": "Menyerah In-World - Raka Mengaku Uang Cuma Rp15.000",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "fast desperate pleading young Indonesian man panicking and confessing he only has fifteen thousand rupiah and offering to wash dishes, speak briskly without pauses",
+      "tempo": 1.4,
+      "text": "Bu, uang aku cuma lima belas ribu... cuci piring aja, boleh?",
+      "subtitle": "Bu, uang aku cuma lima belas ribu... cuci piring aja, boleh?",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b09a",
+      "role": "Punchline Bagian A - Ibu Memulai Dengan Kalimat Halus",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "calm warm gentle middle-aged Indonesian warteg owner politely declining at first, concise delivery",
+      "tempo": 1.32,
+      "text": "Nggak usah Mas...",
+      "subtitle": "Nggak usah Mas...",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b09_react",
+      "role": "Reaction Cut Singkat Raka Menghela Napas Lega (0.58s)",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "tags": ["comedic_timing", "false_relief"],
+      "silenceDurationSec": 0.58,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b09b",
+      "role": "Punchline Bagian B - Callback Deadpan Ibu Warteg",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["irony", "visual_payoff"],
+      "style": "dry deadpan measured slightly slow comedic finality, middle-aged Indonesian warteg owner sending the broke customer to the kitchen",
+      "tempo": 1.32,
+      "text": "tapi tenaga gratis nggak boleh ditolak. Ke belakang ya.",
+      "subtitle": "tapi tenaga gratis nggak boleh ditolak. Ke belakang ya.",
+      "postPauseSec": 0.04
+    }
+  ]
+}

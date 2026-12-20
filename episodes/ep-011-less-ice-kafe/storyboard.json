@@ -1,0 +1,416 @@
+{
+  "episodeId": "ep-011-less-ice-kafe",
+  "title": "15 Detik Lalu Masih Merasa Paling Jenius... | Drama Kafe #01",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Setelah rewind dari pengakuan aftermath, Raka pede memesan es kopi susu regular Rp18.000 dengan request less ice agar mendapat kopi lebih banyak dengan harga sama, dan sempat merasa lolos saat Barista mengiyakan ramah.",
+      "butMicroObstacle": "Begitu gelasnya diserahkan, isinya hanya setengah gelas; Barista menegaskan takaran kopi tetap kecuali tambah extra shot Rp8.000 sementara 3 antrean di belakang sudah mengecek jam.",
+      "thereforeReaction": "Raka mengalah canggung lalu kembali full-circle menatap kamera menyindir dirinya sendiri yang baru saja membeli setengah gelas angin."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "scene": "stage_kafe",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.14
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "slot_kafe_hero",
+      "accessories": ["sling_bag", "wristwatch"]
+    },
+    {
+      "id": "barista",
+      "name": "Barista",
+      "variant": "barista_kafe",
+      "slot": "slot_kafe_barista",
+      "accessories": ["kafe_apron"]
+    },
+    {
+      "id": "antrean_1",
+      "name": "Antrean 1",
+      "variant": "pekerja_kantor",
+      "slot": "slot_kafe_antrean",
+      "accessories": ["wristwatch", "lanyard"]
+    },
+    {
+      "id": "antrean_2",
+      "name": "Antrean 2",
+      "variant": "driver_ojol",
+      "slot": "slot_kafe_antrean_2",
+      "accessories": []
+    },
+    {
+      "id": "antrean_3",
+      "name": "Antrean 3",
+      "variant": "figuran_ibu",
+      "slot": "slot_kafe_antrean_3",
+      "accessories": ["kerudung"]
+    }
+  ],
+  "initialActors": {
+    "hero": {
+      "pose": "idle",
+      "posture": "standing",
+      "acting": "look_at_camera",
+      "prop": "none",
+      "lookAtCamera": true,
+      "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync", "fx": "dark_gloom" }
+    },
+    "barista": {
+      "pose": "idle",
+      "posture": "standing",
+      "prop": "none",
+      "visible": false,
+      "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+    },
+    "antrean_1": {
+      "pose": "idle_tunggu",
+      "posture": "standing",
+      "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+    },
+    "antrean_2": {
+      "pose": "idle_tunggu",
+      "posture": "standing",
+      "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+    },
+    "antrean_3": {
+      "pose": "idle_tunggu",
+      "posture": "standing",
+      "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+    }
+  },
+  "initialStageState": {
+    "hideQrisStand": true,
+    "surfaceProps": []
+  },
+  "beats": {
+    "b01": {
+      "camera": "kafe_hook_pullout",
+      "lighting": "comedic_freeze",
+      "hookBanner": "15 DETIK YANG LALU...",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "look_at_camera",
+          "lookAtCamera": true,
+          "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync", "fx": "dark_gloom" }
+        },
+        "barista": { "visible": false }
+      },
+      "sfx": [
+        { "id": "whoosh_fast", "atOffsetSec": 0.02, "volume": 0.48 },
+        { "id": "pop_ui", "atOffsetSec": 0.08, "volume": 0.52 }
+      ]
+    },
+    "b02": {
+      "camera": "kafe_hero_orbit_smug",
+      "lighting": "warm_kafe",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "none",
+          "lookAtCamera": false,
+          "face": { "eyes": "awkward_smile", "brows": "raised", "mouth": "closed_neutral", "fx": "none" }
+        },
+        "barista": { "visible": false }
+      },
+      "sfx": [{ "id": "tape_rewind", "atOffsetSec": -0.15, "volume": 0.72 }]
+    },
+    "b03": {
+      "camera": "kafe_ots_barista_to_raka",
+      "lighting": "warm_kafe",
+      "stageState": {
+        "hideQrisStand": false,
+        "surfaceProps": [
+          { "slot": "kafe_counter_right", "prop": "mesin_edc" },
+          { "slot": "kafe_counter_far_right", "prop": "papan_promo_kafe" }
+        ]
+      },
+      "actors": {
+        "hero": {
+          "pose": "nunjuk",
+          "acting": "none",
+          "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "auto_lipsync", "fx": "none" }
+        },
+        "barista": {
+          "visible": true,
+          "pose": "idle",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "theme": "light",
+        "header": "PESANAN RAKA",
+        "lines": ["Es Kopi Susu (Reg): Rp18.000", "Request: Less Ice"]
+      },
+      "sfx": [{ "id": "pop_ui", "atOffsetSec": 0.05, "volume": 0.48 }]
+    },
+    "b04": {
+      "camera": "kafe_barista_reaction",
+      "lighting": "warm_kafe",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "closed_neutral" }
+        },
+        "barista": {
+          "pose": "idle",
+          "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "auto_lipsync" }
+        }
+      },
+      "sfx": [{ "id": "chime_relief", "atOffsetSec": 0.06, "volume": 0.55 }]
+    },
+    "b05": {
+      "camera": "kafe_hero_closeup",
+      "lighting": "warm_kafe",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "none",
+          "face": { "eyes": "awkward_smile", "brows": "raised", "mouth": "closed_neutral", "fx": "none" }
+        },
+        "barista": {
+          "pose": "idle",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+        }
+      }
+    },
+    "b06": {
+      "tags": ["plot_twist"],
+      "shots": [
+        {
+          "idSuffix": "_relief",
+          "durationSec": 0.8,
+          "tags": ["false_relief"],
+          "camera": "kafe_barista_tilt_serve",
+          "lighting": "warm_kafe",
+          "subtitle": "Ini pesanannya,",
+          "stageState": {
+            "hideQrisStand": false,
+            "surfaceProps": [
+              { "slot": "kafe_counter_center", "prop": "cup_kopi_less_ice", "anim": "place_down" },
+              { "slot": "kafe_counter_right", "prop": "mesin_edc" },
+              { "slot": "kafe_counter_far_right", "prop": "papan_promo_kafe" }
+            ]
+          },
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "face": { "eyes": "awkward_smile", "brows": "raised", "mouth": "closed_neutral" }
+            },
+            "barista": {
+              "pose": "taruh_kopi",
+              "prop": "none",
+              "face": { "eyes": "awkward_smile", "brows": "neutral", "mouth": "auto_lipsync" }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_payoff",
+          "tags": ["plot_twist", "visual_payoff"],
+          "transition": "whip_pan",
+          "camera": "kafe_prop_insert_macro",
+          "lighting": "tense_dilemma",
+          "subtitle": "Kak.",
+          "stageState": {
+            "hideQrisStand": false,
+            "surfaceProps": [
+              { "slot": "kafe_counter_center", "prop": "cup_kopi_less_ice" },
+              { "slot": "kafe_counter_right", "prop": "mesin_edc" },
+              { "slot": "kafe_counter_far_right", "prop": "papan_promo_kafe" }
+            ]
+          },
+          "actors": {
+            "barista": {
+              "pose": "idle",
+              "prop": "none",
+              "face": { "eyes": "deadpan", "brows": "neutral", "mouth": "auto_lipsync" }
+            }
+          },
+          "sfx": [
+            { "id": "error_beep", "atOffsetSec": -0.2, "volume": 0.72 },
+            { "id": "whip_pan", "atOffsetSec": 0.0, "volume": 0.55 }
+          ]
+        }
+      ]
+    },
+    "b07": {
+      "shots": [
+        {
+          "durationSec": 0.55,
+          "camera": "kafe_prop_insert_macro",
+          "lighting": "tense_dilemma",
+          "subtitle": "Hah?!",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "acting": "micro_tremble",
+              "face": { "eyes": "shocked_dots", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_drop" }
+            },
+            "barista": {
+              "pose": "idle",
+              "face": { "eyes": "deadpan", "brows": "neutral", "mouth": "closed_neutral" }
+            }
+          }
+        },
+        {
+          "camera": "kafe_vertigo_panic",
+          "lighting": "panic_peak",
+          "subtitle": "Kok isinya cuma segini?!",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "acting": "micro_tremble",
+              "face": { "eyes": "shocked_dots", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_drop" }
+            }
+          },
+          "sfx": [{ "id": "thud_soft", "atOffsetSec": 0.0, "volume": 0.65 }]
+        }
+      ]
+    },
+    "b08": {
+      "camera": "kafe_hero_medium",
+      "lighting": "tense_dilemma",
+      "actors": {
+        "hero": {
+          "pose": "sopan_buru_buru",
+          "acting": "nod_awkward",
+          "face": { "eyes": "pleading", "brows": "worried", "mouth": "auto_lipsync", "fx": "sweat_drop" }
+        }
+      }
+    },
+    "b09": {
+      "shots": [
+        {
+          "durationSec": 0.95,
+          "camera": "kafe_barista_skakmat_low",
+          "lighting": "tense_dilemma",
+          "subtitle": "Tetap, Kak.",
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "acting": "frozen_tension",
+              "face": { "eyes": "squint_sus", "brows": "worried", "mouth": "closed_neutral", "fx": "none" }
+            },
+            "barista": {
+              "pose": "idle",
+              "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync" }
+            }
+          }
+        },
+        {
+          "camera": "kafe_low_angle_menu_addon",
+          "lighting": "tense_dilemma",
+          "subtitle": "Mau penuh? Extra shot delapan ribu.",
+          "actors": {
+            "barista": {
+              "pose": "nunjuk",
+              "face": { "eyes": "deadpan", "brows": "neutral", "mouth": "auto_lipsync" }
+            }
+          },
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "danger",
+            "header": "LOGIKA LESS ICE",
+            "lines": ["Es Batu: -70%", "Kopi: +0% (Extra Shot +8rb)"]
+          },
+          "sfx": [{ "id": "vine_boom", "atOffsetSec": 0.04, "volume": 0.68 }]
+        }
+      ]
+    },
+    "b10": {
+      "camera": "kafe_queue_pressure",
+      "lighting": "tense_dilemma",
+      "actors": {
+        "hero": {
+          "visible": false,
+          "pose": "dilema_tegang",
+          "acting": "glance_side",
+          "face": { "eyes": "side_eye_left", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_drop" }
+        },
+        "barista": {
+          "pose": "idle",
+          "face": { "eyes": "deadpan", "brows": "neutral", "mouth": "closed_neutral" }
+        },
+        "antrean_1": {
+          "pose": "cek_jam_tangan",
+          "face": { "eyes": "squint_sus", "brows": "angry", "mouth": "flat_line" }
+        },
+        "antrean_2": {
+          "pose": "antre_melotot",
+          "face": { "eyes": "deadpan", "brows": "angry", "mouth": "flat_line" }
+        },
+        "antrean_3": {
+          "pose": "cek_jam_tangan",
+          "face": { "eyes": "squint_sus", "brows": "angry", "mouth": "flat_line" }
+        }
+      },
+      "sfx": [{ "id": "dehem_antrean", "atOffsetSec": 0.04, "volume": 0.65 }]
+    },
+    "b11": {
+      "camera": "kafe_top_down_counter",
+      "lighting": "tense_dilemma",
+      "actors": {
+        "hero": {
+          "visible": true,
+          "pose": "nunduk_malu",
+          "acting": "nod_awkward",
+          "face": { "eyes": "awkward_smile", "brows": "worried", "mouth": "auto_lipsync", "fx": "blush_embarrassed" }
+        },
+        "antrean_1": {
+          "pose": "idle_tunggu",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+        },
+        "antrean_2": {
+          "pose": "idle_tunggu",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+        },
+        "antrean_3": {
+          "pose": "idle_tunggu",
+          "face": { "eyes": "neutral", "brows": "neutral", "mouth": "closed_neutral" }
+        }
+      }
+    },
+    "b12": {
+      "camera": "kafe_fourth_wall_snap",
+      "lighting": "comedic_freeze",
+      "commentPrompt": "Kamu tetap tim less ice, atau pasrah normal ice aja? 👇",
+      "actors": {
+        "hero": {
+          "pose": "idle",
+          "acting": "look_at_camera",
+          "lookAtCamera": true,
+          "face": { "eyes": "deadpan", "brows": "flat", "mouth": "auto_lipsync", "fx": "dark_gloom" }
+        }
+      },
+      "holdTail": {
+        "id": "b12_hold",
+        "durationSec": 1.2,
+        "tags": ["closing_cta"],
+        "deliveryType": "raka_fourth_wall",
+        "camera": "kafe_fourth_wall_snap",
+        "lighting": "comedic_freeze",
+        "commentPrompt": "Kamu tetap tim less ice, atau pasrah normal ice aja? 👇",
+        "actors": {
+          "hero": {
+            "pose": "idle",
+            "acting": "fourth_wall_stare",
+            "lookAtCamera": true,
+            "face": { "eyes": "deadpan", "brows": "flat", "mouth": "flat_line", "fx": "dark_gloom" }
+          }
+        },
+        "sfx": [{ "id": "crickets_awkward", "atOffsetSec": 0.06, "volume": 0.65 }]
+      }
+    }
+  }
+}

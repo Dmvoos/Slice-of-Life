@@ -1,0 +1,218 @@
+{
+  "episodeId": "ep-020-kamar-paling-tenang-kosan",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "totalDurationSec": 85.303,
+  "withinSweetSpot": false,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 0,
+      "durationSec": 5.26,
+      "postPauseSec": 0.06,
+      "subtitle": "Kamis sore. Evaluasi kamar kos. Semalam Bu Rohmah kirim pengumuman di grup."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 5.32,
+      "durationSec": 5.836,
+      "postPauseSec": 0.06,
+      "subtitle": "Penghuni kamar paling tenang, bulan depan bebas biaya tambahan. Itu cuma satu kalimat yang aku baca."
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 11.216,
+      "durationSec": 4.943,
+      "postPauseSec": 0.06,
+      "subtitle": "Cup mie aku singkirin. Speaker aku matiin. Kipas aku turunin ke nomor satu. Kamar nol tujuh siap menang."
+    },
+    {
+      "id": "b04",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 16.219,
+      "durationSec": 1.719,
+      "postPauseSec": 0.06,
+      "subtitle": "Ka. Kipasnya kencengin aja. Biar ribut."
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 17.998,
+      "durationSec": 5.776,
+      "postPauseSec": 0.06,
+      "subtitle": "Kamar sebelah mulai panik. Dia nyuruh aku bikin bising. Jelas saingan terberat mulai takut kalah."
+    },
+    {
+      "id": "b06",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 23.834,
+      "durationSec": 5.593,
+      "postPauseSec": 0.06,
+      "subtitle": "Jam lima sore, satu lorong mendadak ribut. Pintu dibanting. Ada yang nyetel musik kenceng banget."
+    },
+    {
+      "id": "b07",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 29.487,
+      "durationSec": 5.532,
+      "postPauseSec": 0.06,
+      "subtitle": "Mental satu lantai udah kena. Cuma kamar nol tujuh yang tetap tenang dan berkelas."
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 35.079,
+      "durationSec": 3.974,
+      "postPauseSec": 0.06,
+      "subtitle": "Jam setengah enam. Bu Rohmah berhenti di depan pintu. Bawa papan catatan."
+    },
+    {
+      "id": "b09",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 39.113,
+      "durationSec": 2.833,
+      "postPauseSec": 0.06,
+      "subtitle": "Sunyi ya, Mas Raka. Bagus. Kuat mental."
+    },
+    {
+      "id": "b10",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 42.006,
+      "durationSec": 5.743,
+      "postPauseSec": 0.06,
+      "subtitle": "Kuat mental. Itu bukan kata sembarangan dari Ibu Kos. Itu pujian tertinggi. Menang mutlak."
+    },
+    {
+      "id": "b11a",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 47.809,
+      "durationSec": 4.671,
+      "postPauseSec": 0.06,
+      "subtitle": "Selamat ya, Mas Raka. Mulai bulan depan kamu resmi bebas biaya tambahan."
+    },
+    {
+      "id": "b11b",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 52.54,
+      "durationSec": 6.81,
+      "postPauseSec": 0.06,
+      "subtitle": "Karena besok pagi, mesin pompa air baru kita pasang nempel persis di balik tembok kasur kamar nol tujuh."
+    },
+    {
+      "id": "b12_pause",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 59.41,
+      "durationSec": 0.6,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b13",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 60.01,
+      "durationSec": 3.146,
+      "postPauseSec": 0.06,
+      "subtitle": "Kamar lain semua ngeluh berisik. Cuma kamar kamu yang tenang."
+    },
+    {
+      "id": "b14",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 63.216,
+      "durationSec": 3.696,
+      "postPauseSec": 0.06,
+      "subtitle": "Dari lorong, Dimas tepuk tangan paling kenceng. Aku cuma nanya satu hal."
+    },
+    {
+      "id": "b15",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 66.972,
+      "durationSec": 3.361,
+      "postPauseSec": 0.06,
+      "subtitle": "Dim. Pengumuman semalam bunyinya gimana, persisnya?"
+    },
+    {
+      "id": "b16",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 70.393,
+      "durationSec": 4.322,
+      "postPauseSec": 0.06,
+      "subtitle": "Panjang, Ka. Di bawahnya ada tulisan khusus yang mau ditempel pompa. Aku kira kamu baca."
+    },
+    {
+      "id": "b18",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 74.775,
+      "durationSec": 8.468,
+      "postPauseSec": 0.06,
+      "subtitle": "Bonusnya air kamar aku paling kenceng. Bener. Kasurnya juga ikut pijat refleksi. Gratis. Tiap jam tiga pagi."
+    },
+    {
+      "id": "b19_hold",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 83.303,
+      "durationSec": 2,
+      "postPauseSec": 0,
+      "subtitle": ""
+    }
+  ]
+}

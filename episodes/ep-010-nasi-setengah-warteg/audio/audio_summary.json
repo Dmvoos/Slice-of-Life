@@ -1,0 +1,129 @@
+{
+  "episodeId": "ep-010-nasi-setengah-warteg",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "totalDurationSec": 25.62,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 0,
+      "durationSec": 3.245,
+      "postPauseSec": 0.06,
+      "subtitle": "Yah abis... dikit juga ya. Bayar dulu deh."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 3.305,
+      "durationSec": 1.132,
+      "postPauseSec": 0.06,
+      "subtitle": "Bu, jadi berapa?"
+    },
+    {
+      "id": "b03",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 4.497,
+      "durationSec": 1.087,
+      "postPauseSec": 0.06,
+      "subtitle": "Lima belas ribu, Mas."
+    },
+    {
+      "id": "b04",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 5.644,
+      "durationSec": 1.792,
+      "postPauseSec": 0.06,
+      "subtitle": "Kok harga penuh? Nasinya kan setengah!"
+    },
+    {
+      "id": "b05",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 7.496,
+      "durationSec": 4.192,
+      "postPauseSec": 0.06,
+      "subtitle": "Nasi cuma alas piring, Mas. Yang mahal itu lauknya."
+    },
+    {
+      "id": "b06",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 11.748,
+      "durationSec": 2.738,
+      "postPauseSec": 0.06,
+      "subtitle": "Kan saya hematin beras, Bu... potong dua ribu lah?"
+    },
+    {
+      "id": "b07",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 14.546,
+      "durationSec": 3.345,
+      "postPauseSec": 0.08,
+      "subtitle": "Ibu nggak pelit nasi. Mas sendiri yang nolak kenyang."
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 17.971,
+      "durationSec": 1.175,
+      "postPauseSec": 0.08,
+      "subtitle": "Iya juga, sih..."
+    },
+    {
+      "id": "b09",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 19.226,
+      "durationSec": 2.499,
+      "postPauseSec": 0.08,
+      "subtitle": "Niat hemat uang... malah hemat kalori."
+    },
+    {
+      "id": "b10",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 21.805,
+      "durationSec": 2.835,
+      "postPauseSec": 0.06,
+      "subtitle": "Besok nasi gunung aja deh... harganya sama."
+    },
+    {
+      "id": "b11",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 24.7,
+      "durationSec": 0.8,
+      "postPauseSec": 0.12,
+      "subtitle": ""
+    }
+  ]
+}

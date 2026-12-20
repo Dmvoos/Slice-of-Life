@@ -1,0 +1,574 @@
+{
+  "stage_id": "stage_warteg",
+  "alias": "warteg",
+  "label": "Warteg Bahari V2 (Kosan PBR & Motivated Daylight Standard)",
+  "description": "Interior warteg V2 berstandar PBR 512px (lantai keramik teraso, keramik tosca berglasir, plester dinding dengan vertical AO, kayu jati/walnut, brushed stainless steel): etalase kaca 2 tingkat berisi 13 lauk sculpted, meja makan & bangku kayu panjang, Ibu Warteg + dandang nasi mengepul + konter teh, papan nama \"WARTEG BAHARI\" berlampu tanpa daftar harga, kipas dinding berkandang, pintu lipat & jendela krepyak bergorden pendek dengan sunbeam jalanan, serta latar Selatan-Timur lengkap (kulkas minuman menyala, rak kaleng kerupuk blek, sconce enamel hangat, wastafel, dan poster retro).",
+  "zones": [
+    {
+      "id": "zone_counter_etalase",
+      "scene": "stage_warteg",
+      "label": "Zona Etalase Kaca 2 Tingkat",
+      "description": "Etalase kaca reflektif rangka aluminium/kayu berisi 13 baskom/piring lauk warna-warni di depan Ibu Warteg.",
+      "bounds": {
+        "min": [
+          -1.3,
+          0,
+          -1.1
+        ],
+        "max": [
+          1.3,
+          1.25,
+          -0.45
+        ]
+      }
+    },
+    {
+      "id": "zone_dining_bench",
+      "scene": "stage_warteg",
+      "label": "Zona Meja Makan & Bangku Panjang",
+      "description": "Meja makan kayu memanjang dan bangku kayu panjang tempat Raka dan pelanggan sebelah duduk berdampingan.",
+      "bounds": {
+        "min": [
+          -1.35,
+          0,
+          -0.3
+        ],
+        "max": [
+          1.35,
+          1.65,
+          1.15
+        ]
+      }
+    },
+    {
+      "id": "zone_ibu_warteg",
+      "scene": "stage_warteg",
+      "label": "Zona Ibu Warteg & Persiapan",
+      "description": "Area belakang etalase tempat Ibu Warteg berdiri melayani dengan meja persiapan, tumpukan piring, dan centong.",
+      "bounds": {
+        "min": [
+          -1.5,
+          0,
+          -1.9
+        ],
+        "max": [
+          1.2,
+          2,
+          -1.08
+        ]
+      }
+    },
+    {
+      "id": "zone_wall_decor",
+      "scene": "stage_warteg",
+      "label": "Zona Dinding & Dekorasi Warteg",
+      "description": "Dinding keramik tosca setengah dinding, papan nama \"WARTEG BAHARI\" tanpa daftar harga, kalender dinding, dan kipas angin dinding.",
+      "bounds": {
+        "min": [
+          -3.25,
+          0,
+          -2.15
+        ],
+        "max": [
+          3.25,
+          3.15,
+          -1.8
+        ]
+      }
+    },
+    {
+      "id": "zone_entrance",
+      "scene": "stage_warteg",
+      "label": "Zona Pintu & Bukaan Jalanan",
+      "description": "Bukaan pintu/jendela depan warteg di dinding kiri dengan limpahan cahaya siang jalanan dari luar.",
+      "bounds": {
+        "min": [
+          -3.35,
+          0,
+          0.65
+        ],
+        "max": [
+          -2.75,
+          2.45,
+          2.55
+        ]
+      }
+    }
+  ],
+  "character_slots": [
+    {
+      "slot_id": "slot_hero_sit",
+      "zone_id": "zone_dining_bench",
+      "default_posture": "sitting",
+      "position": [
+        -0.42,
+        0,
+        0.82
+      ],
+      "rotation_y": 3.061592653589793,
+      "default_facing": "Duduk di bangku panjang menghadap meja/etalase (-Z)",
+      "bounding_box": [
+        0.68,
+        1.52,
+        0.62
+      ],
+      "min_clearance_m": 0.65
+    },
+    {
+      "slot_id": "slot_neighbor_sit",
+      "zone_id": "zone_dining_bench",
+      "default_posture": "sitting",
+      "position": [
+        0.54,
+        0,
+        0.82
+      ],
+      "rotation_y": 3.201592653589793,
+      "default_facing": "Duduk berdampingan di samping Raka menghadap meja (-Z)",
+      "bounding_box": [
+        0.64,
+        1.5,
+        0.62
+      ],
+      "min_clearance_m": 0.65
+    },
+    {
+      "slot_id": "slot_ibu_warteg",
+      "zone_id": "zone_ibu_warteg",
+      "default_posture": "standing",
+      "position": [
+        0.05,
+        0,
+        -1.36
+      ],
+      "rotation_y": 0.06,
+      "default_facing": "Berdiri di balik etalase menghadap pelanggan (+Z)",
+      "bounding_box": [
+        0.62,
+        1.65,
+        0.45
+      ],
+      "min_clearance_m": 0.45
+    }
+  ],
+  "camera_roles": {
+    "establishing_wide": {
+      "role": "establishing_wide",
+      "preset": "warteg_wide_establish",
+      "alternates": [
+        "warteg_bench_two_shot"
+      ],
+      "description": "Wide establishing warteg: Raka & pelanggan sebelah duduk di bangku panjang, meja dengan Hero Props, etalase lauk 2 tingkat, Ibu Warteg, papan \"WARTEG BAHARI\", dan cahaya pintu jalanan.",
+      "safe_headroom_px": 480,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_medium": {
+      "role": "hero_medium",
+      "preset": "warteg_hero_medium",
+      "alternates": [
+        "warteg_wide_establish",
+        "warteg_point_ots",
+        "warteg_table_money_reveal",
+        "warteg_hero_orbit_smug",
+        "warteg_bench_two_shot"
+      ],
+      "description": "Medium shot Raka duduk di bangku panjang bersama piring lauk, es teh manis, toples kerupuk, dan uang Rp15.000 di foreground meja.",
+      "safe_headroom_px": 360,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_closeup_tension": {
+      "role": "hero_closeup_tension",
+      "preset": "warteg_hero_closeup",
+      "alternates": [
+        "warteg_fourth_wall_stare",
+        "warteg_hero_panic_dutch",
+        "warteg_hero_defeat_high",
+        "warteg_hook_pullout",
+        "warteg_vertigo_panic",
+        "warteg_fourth_wall_snap"
+      ],
+      "description": "Close-up ekspresif Raka saat duduk (kompatibel micro_tremble & raka_inner tanpa lip-sync) dengan headroom UI atas >= 272px dan lower-third subtitle aman.",
+      "safe_headroom_px": 392,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "counterpart_reaction": {
+      "role": "counterpart_reaction",
+      "preset": "warteg_ibu_reaction",
+      "alternates": [
+        "warteg_cash_only_reveal",
+        "warteg_ibu_reaction_tight",
+        "warteg_ibu_skakmat_low",
+        "warteg_ibu_serve_tilt"
+      ],
+      "description": "Reaksi Ibu Warteg berdiri di balik etalase kaca dengan deretan lauk di lower foreground dan papan \"WARTEG BAHARI\" di latar.",
+      "safe_headroom_px": 384,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "pressure_group": {
+      "role": "pressure_group",
+      "preset": "warteg_neighbor_reaction",
+      "alternates": [
+        "warteg_wide_establish",
+        "warteg_bench_two_shot",
+        "warteg_neighbor_plate_macro"
+      ],
+      "description": "neighbor_reaction: Shot pelanggan sebelah duduk di bangku panjang dengan piring nasi + lauk identik dan es teh manis di atas meja.",
+      "safe_headroom_px": 345,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "twist_reveal": {
+      "role": "twist_reveal",
+      "preset": "warteg_fourth_wall_stare",
+      "alternates": [
+        "warteg_hero_closeup",
+        "warteg_fourth_wall_snap",
+        "warteg_neighbor_plate_macro"
+      ],
+      "description": "fourth_wall_stare: Raka menoleh tepat ke lensa kamera saat duduk di bangku panjang dengan slow push-in dan area subtitle aman di meja.",
+      "safe_headroom_px": 388,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    }
+  },
+  "prop_anchors": [
+    {
+      "anchor_id": "anchor_warteg_hero_plate",
+      "zone_id": "zone_dining_bench",
+      "tier": "hero",
+      "surface_slot": "table_hero_plate",
+      "position": [
+        -0.42,
+        0.72,
+        0.2
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0.06,
+      "bounding_box": [
+        0.28,
+        0.08,
+        0.28
+      ],
+      "min_clearance_m": 0.16,
+      "supported_props": [
+        "piring_nasi_lauk",
+        "piring_nasi_kosong"
+      ],
+      "spatial_relation": "Piring nasi + lauk Raka di atas meja makan (y = 0.720m)."
+    },
+    {
+      "anchor_id": "anchor_warteg_hero_drink",
+      "zone_id": "zone_dining_bench",
+      "tier": "hero",
+      "surface_slot": "table_hero_drink",
+      "position": [
+        -0.64,
+        0.72,
+        0.14
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": -0.15,
+      "bounding_box": [
+        0.1,
+        0.16,
+        0.1
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "es_teh_manis"
+      ],
+      "spatial_relation": "Gelas es teh manis Raka menapak di meja makan (y = 0.720m)."
+    },
+    {
+      "anchor_id": "anchor_warteg_hero_cash",
+      "zone_id": "zone_dining_bench",
+      "tier": "hero",
+      "surface_slot": "table_hero_cash",
+      "position": [
+        -0.2,
+        0.72,
+        0.25
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0.22,
+      "bounding_box": [
+        0.18,
+        0.04,
+        0.14
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "uang_15000",
+        "uang_tunai",
+        "dompet",
+        "dompet_kosong"
+      ],
+      "spatial_relation": "Slot uang lembar Rp15.000 atau dompet Raka di atas meja makan."
+    },
+    {
+      "anchor_id": "anchor_warteg_center_kerupuk",
+      "zone_id": "zone_dining_bench",
+      "tier": "hero",
+      "surface_slot": "table_center_kerupuk",
+      "position": [
+        0.06,
+        0.72,
+        -0.02
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0.1,
+      "bounding_box": [
+        0.18,
+        0.22,
+        0.18
+      ],
+      "min_clearance_m": 0.14,
+      "supported_props": [
+        "toples_kerupuk"
+      ],
+      "spatial_relation": "Toples kerupuk transparan di tengah meja makan warteg."
+    },
+    {
+      "anchor_id": "anchor_warteg_neighbor_plate",
+      "zone_id": "zone_dining_bench",
+      "tier": "hero",
+      "surface_slot": "table_neighbor_plate",
+      "position": [
+        0.54,
+        0.72,
+        0.2
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": -0.08,
+      "bounding_box": [
+        0.28,
+        0.08,
+        0.28
+      ],
+      "min_clearance_m": 0.16,
+      "supported_props": [
+        "piring_nasi_lauk",
+        "piring_nasi_kosong"
+      ],
+      "spatial_relation": "Piring nasi + lauk identik milik pelanggan sebelah di meja makan."
+    },
+    {
+      "anchor_id": "anchor_warteg_neighbor_drink",
+      "zone_id": "zone_dining_bench",
+      "tier": "hero",
+      "surface_slot": "table_neighbor_drink",
+      "position": [
+        0.76,
+        0.72,
+        0.14
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0.18,
+      "bounding_box": [
+        0.1,
+        0.16,
+        0.1
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "es_teh_manis"
+      ],
+      "spatial_relation": "Gelas es teh manis pelanggan sebelah di meja makan."
+    },
+    {
+      "anchor_id": "anchor_warteg_cash_only",
+      "zone_id": "zone_counter_etalase",
+      "tier": "hero",
+      "surface_slot": "etalase_cash_only",
+      "stage_state_key": "cashOnlySign",
+      "position": [
+        0.88,
+        1.125,
+        -0.52
+      ],
+      "surface_height_y": 1.125,
+      "rotation_y": -0.06,
+      "bounding_box": [
+        0.24,
+        0.15,
+        0.05
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "stiker_cash_only"
+      ],
+      "spatial_relation": "Stiker/kertas opsional \"CASH ONLY\" di etalase kaca kanan."
+    },
+    {
+      "anchor_id": "anchor_warteg_etalase_lauk",
+      "zone_id": "zone_counter_etalase",
+      "tier": "contextual",
+      "position": [
+        0,
+        0.67,
+        -0.78
+      ],
+      "surface_height_y": 0.67,
+      "rotation_y": 0,
+      "bounding_box": [
+        2.48,
+        0.48,
+        0.54
+      ],
+      "min_clearance_m": 0.25,
+      "supported_props": [],
+      "spatial_relation": "Etalase kaca 2 tingkat berisi 13 baskom/piring lauk prosedural."
+    },
+    {
+      "anchor_id": "anchor_warteg_condiments",
+      "zone_id": "zone_dining_bench",
+      "tier": "contextual",
+      "position": [
+        -0.91,
+        0.72,
+        -0.1
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0,
+      "bounding_box": [
+        0.28,
+        0.2,
+        0.16
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [],
+      "spatial_relation": "Botol kecap, botol saus sambal, tempat tisu, dan tempat sendok-garpu."
+    },
+    {
+      "anchor_id": "anchor_warteg_teko",
+      "zone_id": "zone_dining_bench",
+      "tier": "contextual",
+      "position": [
+        1.04,
+        0.72,
+        -0.14
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": -0.3,
+      "bounding_box": [
+        0.18,
+        0.25,
+        0.18
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [],
+      "spatial_relation": "Teko teh plastik besar khas warteg di ujung kanan meja."
+    },
+    {
+      "anchor_id": "anchor_warteg_prep_plates",
+      "zone_id": "zone_ibu_warteg",
+      "tier": "contextual",
+      "position": [
+        -1.08,
+        0.72,
+        -1.52
+      ],
+      "surface_height_y": 0.72,
+      "rotation_y": 0,
+      "bounding_box": [
+        0.78,
+        0.35,
+        0.56
+      ],
+      "min_clearance_m": 0.2,
+      "supported_props": [],
+      "spatial_relation": "Meja persiapan dengan tumpukan piring keramik, dandang nasi, dan centong."
+    },
+    {
+      "anchor_id": "anchor_warteg_wall_decor",
+      "zone_id": "zone_wall_decor",
+      "tier": "contextual",
+      "position": [
+        0.02,
+        2.08,
+        -1.97
+      ],
+      "surface_height_y": 2.08,
+      "rotation_y": 0,
+      "bounding_box": [
+        3.4,
+        1.1,
+        0.15
+      ],
+      "min_clearance_m": 0.2,
+      "supported_props": [],
+      "spatial_relation": "Papan nama \"WARTEG BAHARI\" (tanpa daftar harga), kalender dinding, dan kipas angin dinding."
+    }
+  ],
+  "mood_presets": {
+    "warm_warteg": {
+      "mood_id": "warm_warteg",
+      "label": "Hangat Cerah Warteg V2 Siang/Sore (Motivated Daylight + Practical Pools)",
+      "lighting_3point": "Sinar matahari jendela krepyak & pintu barat 2.32 + Hemisphere langit sejuk/pantulan kayu + Cool sky counter-fill + Soft facial fill + Procedural Warteg HDRI & Dual Softbox",
+      "practical_lights": [
+        "lampu_gantung_enamel_warteg",
+        "cahaya_etalase_lauk_ganda",
+        "pantulan_pintu_jendela_siang",
+        "kulkas_minuman_sconce_selatan"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.22
+    },
+    "tense_dilemma": {
+      "mood_id": "tense_dilemma",
+      "label": "Dilema Tegang Cek Harga & Dompet",
+      "lighting_3point": "Key sejuk 1.22 + Spotlight terfokus meja-Raka 7.5 + Rim biru 1.35",
+      "practical_lights": [
+        "cahaya_etalase_lauk_redup"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.42
+    },
+    "panic_peak": {
+      "mood_id": "panic_peak",
+      "label": "Puncak Panik Totalan Warteg Tanpa Flash Kasar",
+      "lighting_3point": "Key redup 1.08 + Rim koral lembut 1.55 + Fill wajah terkontrol",
+      "practical_lights": [
+        "cahaya_etalase_lauk_redup"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.46
+    },
+    "comedic_freeze": {
+      "mood_id": "comedic_freeze",
+      "label": "Deadpan Comedic Freeze Warteg",
+      "lighting_3point": "Key netral-dingin kontras sedang + Rim pemisah siluet",
+      "practical_lights": [
+        "lampu_gantung_terkontrol"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.36
+    }
+  },
+  "supported_cameras": [
+    "warteg_wide_establish",
+    "warteg_hero_medium",
+    "warteg_hero_closeup",
+    "warteg_ibu_reaction",
+    "warteg_cash_only_reveal",
+    "warteg_neighbor_reaction",
+    "warteg_fourth_wall_stare",
+    "warteg_point_ots",
+    "warteg_hero_panic_dutch",
+    "warteg_ibu_reaction_tight",
+    "warteg_ibu_skakmat_low",
+    "warteg_table_money_reveal",
+    "warteg_hero_defeat_high",
+    "warteg_hook_pullout",
+    "warteg_hero_orbit_smug",
+    "warteg_vertigo_panic",
+    "warteg_bench_two_shot",
+    "warteg_neighbor_plate_macro",
+    "warteg_ibu_serve_tilt",
+    "warteg_fourth_wall_snap"
+  ]
+}

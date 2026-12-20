@@ -1,0 +1,182 @@
+{
+  "episodeId": "ep-017-niat-jujur-warteg",
+  "title": "Niat Jujur Salah Hitung di Warteg (Drama Warteg #07)",
+  "deliveryMode": "pure_diegetic",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Selesai makan di warteg dengan uang pas Rp15.000 di meja, Raka dengan jujur meluruskan tagihan Ibu Warteg yang salah hitung terlalu murah di angka Rp12.000 karena Raka juga mengambil telur balado.",
+      "butMicroObstacle": "Lewat misdirection lapis pertama, Ibu Warteg memuji kejujuran Raka lalu langsung menaikkan total jadi Rp18.000 yang melebihi uangnya; lalu lewat misdirection lapis kedua, Mas Sebelah yang sok membantu malah ikut membocorkan kerupuk dua dan es teh manis sehingga total melonjak ke Rp25.000.",
+      "thereforeReaction": "Raka panik menyerah mengaku uangnya cuma Rp15.000 dan minta batal jujur, lalu Ibu Warteg menutup secara deadpan dengan callback 'khusus anak jujur' menyuruh Raka bayar Rp15.000 dulu dan meninggalkan KTP-nya."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "neighbor": "Fenrir",
+    "ibu": "Kore"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Hook Kejujuran Raka Meluruskan Hitungan Kemurahan",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "brisk polite honest smiling young Indonesian man quickly correcting a warteg owner who undercharged him, no pauses",
+      "tempo": 1.42,
+      "text": "Bu, salah hitung! Aku pakai telur, kok dua belas ribu?",
+      "subtitle": "Bu, salah hitung! Aku pakai telur, kok dua belas ribu?",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b02a",
+      "role": "Misdirection 1A - Ibu Warteg Memuji Kejujuran Raka",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "brisk warm pleased smiling middle-aged Indonesian warteg owner quickly praising an honest customer, concise delivery without pauses",
+      "tempo": 1.42,
+      "text": "Wah, anak jujur jarang sekarang...",
+      "subtitle": "Wah, anak jujur jarang sekarang...",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b02b",
+      "role": "Misdirection 1B - Ibu Warteg Menaikkan Total Jadi Rp18.000",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "brisk calm matter-of-fact deadpan middle-aged Indonesian warteg owner raising the bill smoothly without pauses",
+      "tempo": 1.42,
+      "text": "tambah telur jadi delapan belas ribu.",
+      "subtitle": "tambah telur jadi delapan belas ribu.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b03_shock",
+      "role": "Jeda Kaget Raka 0.25s Sebelum Bicara",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "silenceDurationSec": 0.25,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b03",
+      "role": "Eskalasi 1 - Raka Panik Mengaku Modal Cuma Rp15.000",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "flustered awkward fast nervous young Indonesian man shocked that the corrected bill exceeds his fifteen thousand rupiah",
+      "tempo": 1.34,
+      "text": "Loh?! Uang aku cuma lima belas ribu, Bu!",
+      "subtitle": "Loh?! Uang aku cuma lima belas ribu, Bu!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b04",
+      "role": "False Ally - Mas Sebelah Menawarkan Bantuan Ngomong ke Ibu",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm playful confident Indonesian man casually offering to help speak up for his seatmate",
+      "tempo": 1.44,
+      "text": "Kurang tiga ribu? Tenang, aku bantuin ngomong!",
+      "subtitle": "Kurang tiga ribu? Tenang, aku bantuin ngomong!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b05",
+      "role": "Harapan Palsu Raka Berterima Kasih ke Mas Sebelah",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "bright relieved warm smiling young Indonesian man gratefully thanking his seatmate",
+      "tempo": 1.44,
+      "text": "Serius, Mas? Makasih!",
+      "subtitle": "Serius, Mas? Makasih!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b06a",
+      "role": "Misdirection 2A - Mas Sebelah Sok Membela Raka",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "warm polite sympathetic Indonesian man starting to plead on behalf of his neighbor, brisk natural delivery",
+      "tempo": 1.45,
+      "text": "Bu, kasihan Masnya uang pas...",
+      "subtitle": "Bu, kasihan Masnya uang pas...",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b06b",
+      "role": "Misdirection 2B - Mas Sebelah Malah Membocorkan Kerupuk & Es Teh",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "bright innocent clueless cheerful fast Indonesian man accidentally snitching about two crackers and iced tea",
+      "tempo": 1.42,
+      "text": "tadi cuma kerupuk dua sama es teh kok!",
+      "subtitle": "tadi cuma kerupuk dua sama es teh kok!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b07",
+      "role": "Snowball 2 - Ibu Warteg Menaikkan Total ke Rp25.000",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk calm deadpan unbothered middle-aged Indonesian warteg owner realizing she forgot items and quickly announcing twenty-five thousand without pauses",
+      "tempo": 1.44,
+      "text": "Oh iya lupa! Totalnya pas dua puluh lima ribu, Mas.",
+      "subtitle": "Oh iya lupa! Totalnya pas dua puluh lima ribu, Mas.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b08",
+      "role": "Menyerah In-World - Raka Memelas Minta Batal Jujur",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "fast desperate pleading panicked young Indonesian man confessing his cash limit and begging to take back his honesty",
+      "tempo": 1.44,
+      "text": "Bu, uangku cuma lima belas ribu... nggak jadi jujur aja boleh?",
+      "subtitle": "Bu, uangku cuma lima belas ribu... nggak jadi jujur aja boleh?",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b09a",
+      "role": "Punchline Bagian A - Ibu Warteg Membuka Dengan Nada Ramah",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk warm gentle comforting middle-aged Indonesian warteg owner sounding generous at first, short concise delivery without trailing pause",
+      "tempo": 1.42,
+      "text": "Tenang Mas, khusus anak jujur...",
+      "subtitle": "Tenang Mas, khusus anak jujur...",
+      "subtitle": "Tenang Mas, khusus anak jujur...",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b09_react",
+      "role": "Reaction Cut Singkat Raka Menghela Napas Lega (0.58s)",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "tags": ["comedic_timing", "false_relief"],
+      "silenceDurationSec": 0.58,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b09b",
+      "role": "Punchline Bagian B - Callback Deadpan Ibu Warteg Minta KTP",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["irony", "visual_payoff"],
+      "style": "dry deadpan concise measured comedic finality, middle-aged Indonesian warteg owner asking for fifteen thousand now and holding his ID card, no long pauses",
+      "tempo": 1.38,
+      "text": "lima belas ribu dulu, KTP-nya tinggal sini ya.",
+      "subtitle": "lima belas ribu dulu, KTP-nya tinggal sini ya.",
+      "postPauseSec": 0.04
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "episodeId": "ep-011-less-ice-kafe",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "totalDurationSec": 27.527,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 3.337,
+      "postPauseSec": 0.08,
+      "subtitle": "Lima belas detik lalu, aku merasa paling jenius di sini."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 3.417,
+      "durationSec": 2.978,
+      "postPauseSec": 0.05,
+      "subtitle": "Bayar sama, tapi dapat lebih banyak. Gampang."
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 6.445,
+      "durationSec": 1.758,
+      "postPauseSec": 0.05,
+      "subtitle": "Kopi susu regular, less ice ya, Kak."
+    },
+    {
+      "id": "b04",
+      "speaker": "barista",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 8.253,
+      "durationSec": 1.57,
+      "postPauseSec": 0.05,
+      "subtitle": "Siap, delapan belas ribu, Kak."
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 9.873,
+      "durationSec": 2.165,
+      "postPauseSec": 0.05,
+      "subtitle": "Yes... lolos. Bentar lagi penuh nih."
+    },
+    {
+      "id": "b06",
+      "speaker": "barista",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 12.088,
+      "durationSec": 1.287,
+      "postPauseSec": 0.06,
+      "subtitle": "Ini pesanannya, Kak."
+    },
+    {
+      "id": "b07",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 13.435,
+      "durationSec": 1.509,
+      "postPauseSec": 0.05,
+      "subtitle": "Hah?! Kok isinya cuma segini?!"
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 14.994,
+      "durationSec": 3.326,
+      "postPauseSec": 0.05,
+      "subtitle": "Kak... takarannya nggak dikurangin, kan?"
+    },
+    {
+      "id": "b09",
+      "speaker": "barista",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 18.37,
+      "durationSec": 2.58,
+      "postPauseSec": 0.05,
+      "subtitle": "Tetap, Kak. Mau penuh? Extra shot delapan ribu."
+    },
+    {
+      "id": "b10",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 21,
+      "durationSec": 1.511,
+      "postPauseSec": 0.05,
+      "subtitle": "Antrean belakang udah cek jam semua."
+    },
+    {
+      "id": "b11",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 22.561,
+      "durationSec": 1.561,
+      "postPauseSec": 0.05,
+      "subtitle": "Eh... udah cukup, Kak."
+    },
+    {
+      "id": "b12",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 24.172,
+      "durationSec": 3.355,
+      "postPauseSec": 0,
+      "subtitle": "Dan begitulah... aku beli setengah gelas angin."
+    }
+  ]
+}

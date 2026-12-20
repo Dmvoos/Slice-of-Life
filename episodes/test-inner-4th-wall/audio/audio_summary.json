@@ -1,0 +1,41 @@
+{
+  "episodeId": "test-inner-4th-wall",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "totalDurationSec": 4.109,
+  "withinSweetSpot": false,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 0.884,
+      "postPauseSec": 0.04,
+      "subtitle": "Iya Kak, nggak apa-apa."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 0.924,
+      "durationSec": 1.895,
+      "postPauseSec": 0.04,
+      "subtitle": "Mampus, itu duit parkir terakhir gue."
+    },
+    {
+      "id": "b03",
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 2.859,
+      "durationSec": 1.25,
+      "postPauseSec": 0,
+      "subtitle": ""
+    }
+  ]
+}

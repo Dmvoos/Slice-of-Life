@@ -1,0 +1,87 @@
+{
+  "episodeId": "ep-006-kembalian-donasi-parkir",
+  "totalDurationSec": 25.274,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "kasir",
+      "startSec": 0,
+      "durationSec": 2.189,
+      "postPauseSec": 0.04,
+      "subtitle": "Kembaliannya dua ribu, sekalian didonasikan ya, Kak?"
+    },
+    {
+      "id": "b02",
+      "speaker": "narator",
+      "startSec": 2.229,
+      "durationSec": 2.612,
+      "postPauseSec": 0.04,
+      "subtitle": "Masalahnya, itu uang parkir terakhir Raka."
+    },
+    {
+      "id": "b03",
+      "speaker": null,
+      "startSec": 4.881,
+      "durationSec": 1.75,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b04",
+      "speaker": null,
+      "startSec": 6.631,
+      "durationSec": 1.3,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b05",
+      "speaker": "narator",
+      "startSec": 7.931,
+      "durationSec": 3.914,
+      "postPauseSec": 0.04,
+      "subtitle": "Kalau ditolak, dikira pelit se-toko. Kalau diiyakan, pulang dorong motor."
+    },
+    {
+      "id": "b06",
+      "speaker": "hero",
+      "startSec": 11.885,
+      "durationSec": 3.365,
+      "postPauseSec": 0.04,
+      "subtitle": "Eh... iya Kak, nggak apa-apa, donasikan aja."
+    },
+    {
+      "id": "b07",
+      "speaker": "kasir",
+      "startSec": 15.29,
+      "durationSec": 2.42,
+      "postPauseSec": 0.06,
+      "subtitle": "Makasih Kak! Semoga rezekinya makin lancar ya."
+    },
+    {
+      "id": "b08",
+      "speaker": null,
+      "startSec": 17.77,
+      "durationSec": 1.7,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b09",
+      "speaker": "hero",
+      "startSec": 19.47,
+      "durationSec": 4.04,
+      "postPauseSec": 0.05,
+      "subtitle": "Rezeki lancar sih... lumayan lah, kan di sini..."
+    },
+    {
+      "id": "b10",
+      "speaker": "parkir",
+      "startSec": 23.56,
+      "durationSec": 1.664,
+      "postPauseSec": 0.05,
+      "subtitle": "Terus, Mas, mundur terus!"
+    }
+  ]
+}

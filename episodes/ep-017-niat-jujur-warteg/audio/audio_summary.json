@@ -1,0 +1,163 @@
+{
+  "episodeId": "ep-017-niat-jujur-warteg",
+  "deliveryMode": "pure_diegetic",
+  "clipType": "episode",
+  "totalDurationSec": 24.771,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 2.508,
+      "postPauseSec": 0.04,
+      "subtitle": "Bu, salah hitung! Aku pakai telur, kok dua belas ribu?"
+    },
+    {
+      "id": "b02a",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 2.548,
+      "durationSec": 1.604,
+      "postPauseSec": 0.04,
+      "subtitle": "Wah, anak jujur jarang sekarang..."
+    },
+    {
+      "id": "b02b",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 4.192,
+      "durationSec": 1.989,
+      "postPauseSec": 0.04,
+      "subtitle": "tambah telur jadi delapan belas ribu."
+    },
+    {
+      "id": "b03_shock",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 6.221,
+      "durationSec": 0.25,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 6.471,
+      "durationSec": 1.676,
+      "postPauseSec": 0.04,
+      "subtitle": "Loh?! Uang aku cuma lima belas ribu, Bu!"
+    },
+    {
+      "id": "b04",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 8.187,
+      "durationSec": 2.066,
+      "postPauseSec": 0.04,
+      "subtitle": "Kurang tiga ribu? Tenang, aku bantuin ngomong!"
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 10.293,
+      "durationSec": 1.677,
+      "postPauseSec": 0.04,
+      "subtitle": "Serius, Mas? Makasih!"
+    },
+    {
+      "id": "b06a",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 12.01,
+      "durationSec": 1.936,
+      "postPauseSec": 0.04,
+      "subtitle": "Bu, kasihan Masnya uang pas..."
+    },
+    {
+      "id": "b06b",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 13.986,
+      "durationSec": 1.306,
+      "postPauseSec": 0.04,
+      "subtitle": "tadi cuma kerupuk dua sama es teh kok!"
+    },
+    {
+      "id": "b07",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 15.332,
+      "durationSec": 2.406,
+      "postPauseSec": 0.04,
+      "subtitle": "Oh iya lupa! Totalnya pas dua puluh lima ribu, Mas."
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 17.778,
+      "durationSec": 2.492,
+      "postPauseSec": 0.04,
+      "subtitle": "Bu, uangku cuma lima belas ribu... nggak jadi jujur aja boleh?"
+    },
+    {
+      "id": "b09a",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 20.31,
+      "durationSec": 1.743,
+      "postPauseSec": 0,
+      "subtitle": "Tenang Mas, khusus anak jujur..."
+    },
+    {
+      "id": "b09_react",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 22.053,
+      "durationSec": 0.58,
+      "postPauseSec": 0,
+      "subtitle": ""
+    },
+    {
+      "id": "b09b",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 22.633,
+      "durationSec": 2.098,
+      "postPauseSec": 0.04,
+      "subtitle": "lima belas ribu dulu, KTP-nya tinggal sini ya."
+    }
+  ]
+}

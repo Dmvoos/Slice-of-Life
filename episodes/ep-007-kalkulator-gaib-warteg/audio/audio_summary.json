@@ -1,0 +1,107 @@
+{
+  "episodeId": "ep-007-kalkulator-gaib-warteg",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "totalDurationSec": 22.577,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 2.965,
+      "postPauseSec": 0.06,
+      "subtitle": "Bu, nasi, ayam, orek, es teh. Berapa?"
+    },
+    {
+      "id": "b02",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 3.025,
+      "durationSec": 1.001,
+      "postPauseSec": 0.08,
+      "subtitle": "Lima belas ribu, Mas."
+    },
+    {
+      "id": "b03",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 4.106,
+      "durationSec": 2.935,
+      "postPauseSec": 0.08,
+      "subtitle": "Mantap, lauk gue persis sama. Aman lah lima belas ribu."
+    },
+    {
+      "id": "b04",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 7.121,
+      "durationSec": 1.533,
+      "postPauseSec": 0.08,
+      "subtitle": "Masnya pakai apa aja?"
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 8.734,
+      "durationSec": 3.867,
+      "postPauseSec": 0,
+      "subtitle": "Sama persis, Bu. Nasi, ayam, orek, es teh."
+    },
+    {
+      "id": "b06",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 12.601,
+      "durationSec": 1.465,
+      "postPauseSec": 0.08,
+      "subtitle": "Dua puluh tujuh ribu, Mas."
+    },
+    {
+      "id": "b07",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 14.146,
+      "durationSec": 2.372,
+      "postPauseSec": 0.08,
+      "subtitle": "Hah?! Lauknya sama persis, bedanya di mana?!"
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 16.598,
+      "durationSec": 3.939,
+      "postPauseSec": 0.04,
+      "subtitle": "Serius nanya... rumus harga warteg tuh pakai ilmu apa sih?"
+    },
+    {
+      "id": "b09",
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 20.577,
+      "durationSec": 2,
+      "postPauseSec": 0,
+      "subtitle": ""
+    }
+  ]
+}

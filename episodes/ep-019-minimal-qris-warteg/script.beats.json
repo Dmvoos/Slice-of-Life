@@ -1,0 +1,102 @@
+{
+  "episodeId": "ep-019-minimal-qris-warteg",
+  "title": "Bayar QRIS, Kena Minimal Belanja (Drama Warteg #08)",
+  "deliveryMode": "pure_diegetic",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Selesai makan nasi telur Rp9.000 dengan dompet kosong dan saldo e-wallet pas Rp9.000, Raka langsung minta bayar QRIS.",
+      "butMicroObstacle": "Misdirection 1: Ibu Warteg bilang QRIS bisa lalu menyebut minimal belanja Rp20.000. Misdirection 2: Mas Sebelah sok membantu menggenapkan pesanan, malah menambah ayam bakar dan es teh dua atas nama Raka sehingga total Rp35.000.",
+      "thereforeReaction": "Raka menyerah menawar cuci piring, lalu Ibu Warteg menutup deadpan dengan callback minimal: boleh, minimal dua puluh piring."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": { "hero": "Puck", "neighbor": "Fenrir", "ibu": "Kore" },
+  "beats": [
+    {
+      "id": "b01", "role": "Hook Raka Minta Bayar QRIS", "speaker": "hero", "deliveryType": "raka_spoken",
+      "style": "brisk polite cheerful confident young Indonesian man asking to pay by QRIS, no pauses",
+      "tempo": 1.42, "text": "Bu, bayar QRIS ya! Nasi telur sembilan ribu, kan?",
+      "subtitle": "Bu, bayar QRIS ya! Nasi telur sembilan ribu, kan?", "postPauseSec": 0.04
+    },
+    {
+      "id": "b02a", "role": "Misdirection 1A - Harapan Palsu QRIS Bisa", "speaker": "ibu", "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "brisk warm pleased smiling middle-aged Indonesian warteg owner reassuring a customer, concise without pauses",
+      "tempo": 1.42, "text": "Bisa banget, Nak, QRIS aman...", "subtitle": "Bisa banget, Nak, QRIS aman...", "postPauseSec": 0.04
+    },
+    {
+      "id": "b02b", "role": "Misdirection 1B - Minimal Belanja Rp20.000", "speaker": "ibu", "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "brisk calm matter-of-fact deadpan middle-aged Indonesian warteg owner stating a rule smoothly without pauses",
+      "tempo": 1.42, "text": "minimal belanja dua puluh ribu.", "subtitle": "minimal belanja dua puluh ribu.", "postPauseSec": 0.04
+    },
+    {
+      "id": "b03_shock", "role": "Jeda Kaget Raka 0.25s", "speaker": null, "deliveryType": "silent_action",
+      "text": "", "subtitle": "", "postPauseSec": 0, "silenceDurationSec": 0.25
+    },
+    {
+      "id": "b03", "role": "Eskalasi 1 - Raka Reveal Dompet Kosong", "speaker": "hero", "deliveryType": "raka_spoken",
+      "style": "fast awkward flustered young Indonesian man admitting his wallet is empty, quick without pauses",
+      "tempo": 1.42, "text": "Hah?! Dompetku kosong, saldo cuma sembilan ribu!",
+      "subtitle": "Hah?! Dompetku kosong, saldo cuma sembilan ribu!", "postPauseSec": 0.04
+    },
+    {
+      "id": "b04", "role": "False Ally - Mas Sebelah Sok Bantu", "speaker": "neighbor", "deliveryType": "counterpart_spoken",
+      "style": "brisk warm playful casual young Indonesian man offering to help, no pauses",
+      "tempo": 1.40, "text": "Tenang, Mas, aku bantuin genapin pesananmu!",
+      "subtitle": "Tenang, Mas, aku bantuin genapin pesananmu!", "postPauseSec": 0.04
+    },
+    {
+      "id": "b05", "role": "Harapan Palsu Raka", "speaker": "hero", "deliveryType": "raka_spoken",
+      "style": "brisk relieved warm grateful young Indonesian man, no pauses",
+      "tempo": 1.42, "text": "Serius? Makasih banget, Mas!", "subtitle": "Serius? Makasih banget, Mas!", "postPauseSec": 0.04
+    },
+    {
+      "id": "b06a", "role": "Misdirection 2A - Pesanan Tambahan", "speaker": "neighbor", "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "brisk cheerful casual young Indonesian man calling out an order to the warteg owner, no pauses",
+      "tempo": 1.42, "text": "Bu, tambahin ayam bakar sama es teh dua,", "subtitle": "Bu, tambahin ayam bakar sama es teh dua,", "postPauseSec": 0.04
+    },
+    {
+      "id": "b06b", "role": "Misdirection 2B - Tagihan Atas Nama Raka", "speaker": "neighbor", "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "brisk easy guileless young Indonesian man casually dumping the bill on someone, no pauses",
+      "tempo": 1.42, "text": "tagihannya Mas ini aja, dompetku ketinggalan.", "subtitle": "tagihannya Mas ini aja, dompetku ketinggalan.", "postPauseSec": 0.04
+    },
+    {
+      "id": "b07", "role": "Ibu Menyebut Total Rp35.000", "speaker": "ibu", "deliveryType": "counterpart_spoken",
+      "style": "calm matter-of-fact deadpan middle-aged Indonesian warteg owner announcing the total, slightly slower",
+      "tempo": 1.20, "text": "Jadi tiga puluh lima ribu, Nak.", "subtitle": "Jadi tiga puluh lima ribu, Nak.", "postPauseSec": 0.04
+    },
+    {
+      "id": "b08", "role": "Raka Menyerah Tawar Cuci Piring", "speaker": "hero", "deliveryType": "raka_spoken",
+      "style": "pleading defeated panicked young Indonesian man giving up, begging from the first word",
+      "tempo": 1.30, "text": "Ya udah, Bu... aku cuci piring aja deh.", "subtitle": "Ya udah, Bu... aku cuci piring aja deh.", "postPauseSec": 0.04
+    },
+    {
+      "id": "b09a", "role": "Callback A - Harapan Palsu Boleh Cuci Piring", "speaker": "ibu", "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "warm smiling friendly middle-aged Indonesian warteg owner agreeing, concise without pauses",
+      "tempo": 1.40, "text": "Boleh, cuci piring aja...", "subtitle": "Boleh, cuci piring aja...", "postPauseSec": 0.04
+    },
+    {
+      "id": "b09_react", "role": "Reaction Cut Lega Raka", "speaker": null, "deliveryType": "silent_action",
+      "tags": ["comedic_timing", "false_relief"],
+      "text": "", "subtitle": "", "postPauseSec": 0, "silenceDurationSec": 0.55
+    },
+    {
+      "id": "b09b", "role": "Callback B - Minimal Dua Puluh Piring", "speaker": "ibu", "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "irony"],
+      "style": "calm deadpan slow smug middle-aged Indonesian warteg owner delivering a final blow",
+      "tempo": 1.05, "text": "minimal dua puluh piring, Nak.", "subtitle": "minimal dua puluh piring, Nak.", "postPauseSec": 0.04
+    },
+    {
+      "id": "b10_hold", "role": "Closing Hold Pasrah In-World", "speaker": null, "deliveryType": "silent_action",
+      "tags": ["closing_cta"],
+      "text": "", "subtitle": "", "postPauseSec": 0, "silenceDurationSec": 2.0
+    }
+  ]
+}

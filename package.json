@@ -1,0 +1,46 @@
+{
+  "name": "slice-of-life-3d",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Slice of Life 3D — Token-Efficient Declarative Diorama & Brand-Consistent Short-Form Video Pipeline",
+  "scripts": {
+    "studio": "npx remotion studio engine/index.ts",
+    "typecheck": "npx tsc --noEmit",
+    "manifest": "npx tsx pipeline/gen-manifest.ts",
+    "sfx:gen": "npx tsx pipeline/generate-sfx.ts",
+    "tts": "npx tsx pipeline/tts.ts",
+    "ep:compile": "npx tsx pipeline/compile-storyboard.ts",
+    "ep:validate": "npx tsx pipeline/validate.ts",
+    "ep:qa": "npx tsx pipeline/qa-sheet.ts",
+    "ep:prep": "npx tsx pipeline/ep-prep.ts",
+    "ep:ship": "npx tsx pipeline/ship.ts",
+    "ep:audit": "npx tsx pipeline/audit-dropoff.ts",
+    "stage:qa": "npx tsx pipeline/stage-qa.ts",
+    "viewer:build": "node stage_viewer/build-viewer.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/postprocessing": "^2.19.1",
+    "@remotion/cli": "^4.0.290",
+    "@remotion/google-fonts": "^4.0.290",
+    "@remotion/media-utils": "^4.0.290",
+    "@remotion/three": "^4.0.290",
+    "dotenv": "^16.4.7",
+    "n8ao": "^1.10.3",
+    "postprocessing": "^6.39.6",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.290",
+    "three": "^0.169.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "^0.169.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,4275 @@
+{
+  "episodeId": "ep-012-token-listrik-kosan",
+  "title": "Token 20 Ribu yang Nggak Pernah Habis | Misteri Kosan #01",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "story_60s",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Malam tanggal tua, Raka mengecek catatan pengeluaran di monitor dengan sisa saldo Rp47.500, berharap masih cukup sampai gajian asalkan belum waktunya beli token listrik.",
+      "butMicroObstacle": "Riwayat transaksi menunjukkan tidak ada pembelian token bulan ini maupun bulan lalu karena terakhir ia beli Rp20.000 tiga bulan lalu saat pindah, padahal PC, lampu meja, dan kipas menyala tiap malam sementara kamar sebelah rutin bunyi tit-tit.",
+      "thereforeReaction": "Raka teringat ucapan janggal Ibu Kos di hari pertama agar listrik tidak usah dipikirkan, lalu menatap lurus ke kamera dalam keheningan total mempertanyakan kabel listrik kamar 07 sebenarnya menyambung ke mana."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scene": "stage_kosan",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.14
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "slot_kosan_desk",
+      "accessories": [
+        "wristwatch"
+      ]
+    },
+    {
+      "id": "ibu_kos",
+      "name": "Ibu Kos Hj. Rohmah",
+      "variant": "figuran_ibu",
+      "slot": "slot_kosan_door",
+      "accessories": []
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startSec": 0,
+      "durationSec": 4.447,
+      "postPauseSec": 0.12,
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b01.wav",
+      "lipSyncEnvelope": [
+        0.353,
+        0.37,
+        0.316,
+        0.226,
+        0.205,
+        0.298,
+        0.503,
+        0.643,
+        0.578,
+        0.439,
+        0.323,
+        0.306,
+        0.441,
+        0.61,
+        0.731,
+        0.825,
+        0.868,
+        0.869,
+        0.887,
+        0.825,
+        0.735,
+        0.685,
+        0.622,
+        0.561,
+        0.479,
+        0.371,
+        0.31,
+        0.282,
+        0.206,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.209,
+        0.299,
+        0.25,
+        0.253,
+        0.347,
+        0.412,
+        0.417,
+        0.398,
+        0.387,
+        0.353,
+        0.286,
+        0.263,
+        0.35,
+        0.412,
+        0.385,
+        0.4,
+        0.434,
+        0.379,
+        0.266,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.216,
+        0.406,
+        0.468,
+        0.347,
+        0,
+        0.28,
+        0.525,
+        0.603,
+        0.625,
+        0.632,
+        0.558,
+        0.518,
+        0.514,
+        0.482,
+        0.504,
+        0.531,
+        0.411,
+        0.252,
+        0.218,
+        0.191,
+        0,
+        0,
+        0,
+        0.256,
+        0.496,
+        0.618,
+        0.572,
+        0.505,
+        0.516,
+        0.438,
+        0.249,
+        0,
+        0,
+        0,
+        0,
+        0.265,
+        0.427,
+        0.399,
+        0.343,
+        0.374,
+        0.407,
+        0.407,
+        0.403,
+        0.44,
+        0.477,
+        0.493,
+        0.45,
+        0.328,
+        0.262,
+        0.387,
+        0.552,
+        0.581,
+        0.535,
+        0.497,
+        0.509,
+        0.63,
+        0.709,
+        0.591,
+        0.365,
+        0.28,
+        0.327,
+        0.366,
+        0.332,
+        0.198,
+        0,
+        0.245,
+        0.386,
+        0.337,
+        0.208,
+        0,
+        0
+      ],
+      "subtitle": "Tiga bulan di kamar ini... meteran listrikku nggak pernah bunyi sekali pun.",
+      "lighting": "night_kosan",
+      "camera": "kosan_wide_establish",
+      "cameraOverride": {
+        "position": [
+          2.42,
+          2.38,
+          3.02
+        ],
+        "lookAt": [
+          -0.46,
+          1.06,
+          -0.52
+        ],
+        "dollyEndPosition": [
+          2.04,
+          2.18,
+          2.54
+        ],
+        "dollyEndLookAt": [
+          -0.36,
+          1.08,
+          -0.86
+        ],
+        "fov": 50,
+        "fovEnd": 46,
+        "easing": "inOutSine"
+      },
+      "bgmTrack": "minimarket_lo_fi",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Makan & Kopi Bulanan",
+              "value": "-Rp 410.000",
+              "color": "#FBBF24"
+            },
+            {
+              "label": "Stok Mie Instan 1 Dus",
+              "value": "-Rp 118.000",
+              "color": "#34D399"
+            },
+            {
+              "label": "Laundry & Air Galon",
+              "value": "-Rp 85.000",
+              "color": "#94A3B8"
+            }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Playing • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "look_at_camera",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "worried",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": true,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "hookBanner": "TOKEN 20RB, AWET 3 BULAN?!",
+      "sfx": [
+        {
+          "id": "crickets_awkward",
+          "atOffsetSec": 0.08,
+          "volume": 0.34
+        },
+        {
+          "id": "pop_ui",
+          "atOffsetSec": 0.1,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "startSec": 4.567,
+      "durationSec": 3.536,
+      "postPauseSec": 0.08,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b02.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Awalnya aku nggak sadar. Malam ini cuma ritual rutin tanggal tua.",
+      "lighting": "night_kosan",
+      "camera": "kosan_hero_orbit_smug",
+      "cameraOverride": {
+        "position": [
+          1.74,
+          1.66,
+          1.86
+        ],
+        "lookAt": [
+          -0.32,
+          1.06,
+          -1.1
+        ],
+        "dollyEndPosition": [
+          1.5,
+          1.58,
+          1.6
+        ],
+        "dollyEndLookAt": [
+          -0.3,
+          1.08,
+          -1.22
+        ],
+        "orbitDeg": -4,
+        "fov": 45,
+        "fovEnd": 42,
+        "easing": "outCubic"
+      },
+      "bgmTrack": "minimarket_lo_fi",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Makan & Kopi Bulanan",
+              "value": "-Rp 410.000",
+              "color": "#FBBF24"
+            },
+            {
+              "label": "Stok Mie Instan 1 Dus",
+              "value": "-Rp 118.000",
+              "color": "#34D399"
+            },
+            {
+              "label": "Laundry & Air Galon",
+              "value": "-Rp 85.000",
+              "color": "#94A3B8"
+            }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Playing • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "none",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b03",
+      "startSec": 8.183,
+      "durationSec": 5.277,
+      "postPauseSec": 0.08,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b03.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Buka catatan pengeluaran, lalu berdoa semoga cukup makan sampai gajian.",
+      "lighting": "night_kosan",
+      "camera": "kosan_hero_medium",
+      "cameraOverride": {
+        "position": [
+          1.06,
+          1.42,
+          1.24
+        ],
+        "lookAt": [
+          -0.24,
+          1.15,
+          -1.44
+        ],
+        "dollyEndPosition": [
+          0.84,
+          1.38,
+          0.94
+        ],
+        "dollyEndLookAt": [
+          -0.28,
+          1.16,
+          -1.46
+        ],
+        "fov": 38,
+        "fovEnd": 35,
+        "easing": "inOutSine"
+      },
+      "bgmTrack": "minimarket_lo_fi",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Makan & Kopi Bulanan",
+              "value": "-Rp 410.000",
+              "color": "#FBBF24"
+            },
+            {
+              "label": "Stok Mie Instan 1 Dus",
+              "value": "-Rp 118.000",
+              "color": "#34D399"
+            },
+            {
+              "label": "Laundry & Air Galon",
+              "value": "-Rp 85.000",
+              "color": "#94A3B8"
+            }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Playing • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "none",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "side_eye_left",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "mouse_click_soft",
+          "atOffsetSec": 0.25,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "startSec": 13.54,
+      "durationSec": 3.418,
+      "postPauseSec": 0.08,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b04.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Sisa saldo di layar tinggal empat puluh tujuh ribu lima ratus.",
+      "lighting": "night_kosan",
+      "camera": "kosan_ots_desk_screen",
+      "cameraOverride": {
+        "position": [
+          1.32,
+          1.82,
+          -1.92
+        ],
+        "lookAt": [
+          -0.74,
+          1.06,
+          -0.78
+        ],
+        "dollyEndPosition": [
+          1.18,
+          1.76,
+          -1.78
+        ],
+        "dollyEndLookAt": [
+          -0.78,
+          1.05,
+          -0.74
+        ],
+        "fov": 38,
+        "fovEnd": 35,
+        "easing": "outCubic"
+      },
+      "bgmTrack": "minimarket_lo_fi",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Makan & Kopi Bulanan",
+              "value": "-Rp 410.000",
+              "color": "#FBBF24"
+            },
+            {
+              "label": "Stok Mie Instan 1 Dus",
+              "value": "-Rp 118.000",
+              "color": "#34D399"
+            },
+            {
+              "label": "Laundry & Air Galon",
+              "value": "-Rp 85.000",
+              "color": "#94A3B8"
+            }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Playing • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "none",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "worried",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b05",
+      "startSec": 17.038,
+      "durationSec": 3.381,
+      "postPauseSec": 0.1,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b05.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Harusnya aman... asal belum waktunya beli token listrik.",
+      "lighting": "night_kosan",
+      "camera": "kosan_pov_desk_glance",
+      "cameraOverride": {
+        "position": [
+          -0.39,
+          1.15,
+          -1.29
+        ],
+        "lookAt": [
+          -0.785,
+          1.1,
+          -0.705
+        ],
+        "dollyEndPosition": [
+          -0.43,
+          1.14,
+          -1.23
+        ],
+        "dollyEndLookAt": [
+          -0.785,
+          1.09,
+          -0.705
+        ],
+        "fov": 49,
+        "fovEnd": 46,
+        "easing": "outCubic"
+      },
+      "bgmTrack": "minimarket_lo_fi",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Makan & Kopi Bulanan",
+              "value": "-Rp 410.000",
+              "color": "#FBBF24"
+            },
+            {
+              "label": "Stok Mie Instan 1 Dus",
+              "value": "-Rp 118.000",
+              "color": "#34D399"
+            },
+            {
+              "label": "Laundry & Air Galon",
+              "value": "-Rp 85.000",
+              "color": "#94A3B8"
+            }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Playing • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "none",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "mouse_click_soft",
+          "atOffsetSec": 0.12,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "startSec": 20.519,
+      "durationSec": 3.569,
+      "postPauseSec": 0.1,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b06.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Tapi pas kulihat riwayat transaksi ke bawah... aku langsung terdiam.",
+      "lighting": "tense_dilemma",
+      "camera": "kosan_vertical_tilt_reveal",
+      "cameraOverride": {
+        "position": [
+          -0.43,
+          1.16,
+          -1.2
+        ],
+        "lookAt": [
+          -0.79,
+          1.1,
+          -0.705
+        ],
+        "dollyEndPosition": [
+          -0.46,
+          0.99,
+          -1.18
+        ],
+        "dollyEndLookAt": [
+          -0.795,
+          0.95,
+          -0.71
+        ],
+        "fov": 54,
+        "fovEnd": 51,
+        "snapDurationSec": 0,
+        "easing": "inOutSine"
+      },
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "frozen_tension",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "squint_sus",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "clock_tick",
+          "atOffsetSec": 0.15,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "b07_relief",
+      "startSec": 24.188,
+      "durationSec": 0.85,
+      "postPauseSec": 0,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "tags": [
+        "plot_twist",
+        "false_relief"
+      ],
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b07.wav",
+      "audioDurationSec": 2.625,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Bulan ini nggak ada token.",
+      "lighting": "tense_dilemma",
+      "camera": "kosan_hero_closeup",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "frozen_tension",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "squint_sus",
+            "brows": "raised",
+            "mouth": "flat_line",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b07_payoff",
+      "startSec": 25.038,
+      "durationSec": 1.775,
+      "postPauseSec": 0.1,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "tags": [
+        "plot_twist",
+        "visual_payoff"
+      ],
+      "transition": "whip_pan",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": null,
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Bulan lalu juga kosong.",
+      "lighting": "tense_dilemma",
+      "camera": "kosan_pov_desk_glance",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "frozen_tension",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "panic_wide",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "sweat_drop"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "error_beep",
+          "atOffsetSec": -0.2,
+          "volume": 0.65
+        },
+        {
+          "id": "whip_pan",
+          "atOffsetSec": 0,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "startSec": 26.913,
+      "durationSec": 3.911,
+      "postPauseSec": 0.1,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b08.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Terakhir aku beli token dua puluh ribu... tiga bulan yang lalu.",
+      "lighting": "tense_dilemma",
+      "camera": "kosan_desk_macro",
+      "cameraOverride": {
+        "position": [
+          -0.41,
+          0.99,
+          -1.23
+        ],
+        "lookAt": [
+          -0.78,
+          0.96,
+          -0.7
+        ],
+        "dollyEndPosition": [
+          -0.45,
+          0.97,
+          -1.18
+        ],
+        "dollyEndLookAt": [
+          -0.78,
+          0.95,
+          -0.7
+        ],
+        "fov": 54,
+        "fovEnd": 51,
+        "easing": "outCubic"
+      },
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "frozen_tension",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "squint_sus",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "sweat_drop"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "electric_hum",
+          "atOffsetSec": 0.08,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "startSec": 30.924,
+      "durationSec": 4.099,
+      "postPauseSec": 0.08,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b09.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Padahal tiap malam komputer nyala, lampu hidup, kipas muter terus.",
+      "lighting": "tense_dilemma",
+      "camera": "kosan_hero_orbit_smug",
+      "cameraOverride": {
+        "position": [
+          2.22,
+          2.04,
+          -1.68
+        ],
+        "lookAt": [
+          -0.36,
+          1.04,
+          -0.78
+        ],
+        "dollyEndPosition": [
+          2.08,
+          1.96,
+          -1.84
+        ],
+        "dollyEndLookAt": [
+          -0.42,
+          1.04,
+          -0.64
+        ],
+        "orbitDeg": 0,
+        "fov": 62,
+        "fovEnd": 58,
+        "easing": "outCubic"
+      },
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "glance_side",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "side_eye_right",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "sweat_drop"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "electric_hum",
+          "atOffsetSec": 0.05,
+          "volume": 0.56
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "startSec": 35.103,
+      "durationSec": 2.741,
+      "postPauseSec": 0.08,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b10.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Mustahil token dua puluh ribu bisa tahan sembilan puluh hari.",
+      "lighting": "panic_peak",
+      "camera": "kosan_dutch_panic",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "micro_tremble",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "panic_wide",
+            "brows": "worried",
+            "mouth": "wavy_panic",
+            "fx": "sweat_drop"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "header": "ANOMALI KAMAR 07",
+        "lines": [
+          "Token Rp20.000: 90 Hari Lalu",
+          "PC + Lampu Nyala | Bunyi Meteran: 0×"
+        ],
+        "theme": "danger"
+      },
+      "sfx": [
+        {
+          "id": "clock_tick",
+          "atOffsetSec": 0.06,
+          "volume": 0.62
+        },
+        {
+          "id": "heartbeat_loud",
+          "atOffsetSec": 0.25,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "startSec": 37.924,
+      "durationSec": 4.369,
+      "postPauseSec": 0.1,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b11.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Padahal kamar sebelah tiap minggu bunyi tit-tit. Kamarku? Hening total.",
+      "lighting": "panic_peak",
+      "camera": "kosan_vertigo_panic",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": true
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "glance_side",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "side_eye_right",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "riser_tension",
+          "atOffsetSec": 0.1,
+          "volume": 0.56
+        },
+        {
+          "id": "electric_hum",
+          "atOffsetSec": 2.4,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "b12",
+      "startSec": 42.393,
+      "durationSec": 3.61,
+      "postPauseSec": 0.55,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "tags": [
+        "dramatic_pause"
+      ],
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b12.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Baru sekarang aku ingat omongan Ibu Kos waktu kasih kunci.",
+      "lighting": "tense_dilemma",
+      "camera": "kosan_hero_closeup",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "glance_side",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "side_eye_left",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b13",
+      "startSec": 46.553,
+      "durationSec": 2.289,
+      "postPauseSec": 0.08,
+      "speaker": "ibu_kos",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b13.wav",
+      "lipSyncEnvelope": [
+        0.198,
+        0.463,
+        0.731,
+        0.857,
+        0.898,
+        0.948,
+        0.971,
+        0.923,
+        0.789,
+        0.617,
+        0.617,
+        0.805,
+        0.922,
+        0.93,
+        0.851,
+        0.598,
+        0.299,
+        0.435,
+        0.777,
+        0.896,
+        0.873,
+        0.724,
+        0.421,
+        0.252,
+        0.38,
+        0.633,
+        0.865,
+        0.943,
+        0.944,
+        0.854,
+        0.541,
+        0.199,
+        0.361,
+        0.721,
+        0.822,
+        0.774,
+        0.786,
+        0.835,
+        0.9,
+        0.933,
+        0.918,
+        0.913,
+        0.872,
+        0.797,
+        0.776,
+        0.817,
+        0.855,
+        0.788,
+        0.642,
+        0.508,
+        0.49,
+        0.64,
+        0.747,
+        0.663,
+        0.456,
+        0.376,
+        0.552,
+        0.733,
+        0.751,
+        0.604,
+        0.451,
+        0.467,
+        0.58,
+        0.589,
+        0.424,
+        0.232,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Kamar nol tujuh paling murah, Mas.",
+      "lighting": "golden_hour_kosan",
+      "camera": "kosan_door_counterpart",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "open",
+        "nightMode": false,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "none",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "none",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "tape_rewind",
+          "atOffsetSec": -0.18,
+          "volume": 0.68
+        }
+      ]
+    },
+    {
+      "id": "b14",
+      "startSec": 48.922,
+      "durationSec": 2.863,
+      "postPauseSec": 0.1,
+      "speaker": "ibu_kos",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b14.wav",
+      "lipSyncEnvelope": [
+        0.65,
+        0.86,
+        0.916,
+        0.784,
+        0.616,
+        0.562,
+        0.488,
+        0.438,
+        0.558,
+        0.665,
+        0.698,
+        0.727,
+        0.771,
+        0.762,
+        0.687,
+        0.66,
+        0.626,
+        0.421,
+        0.292,
+        0.452,
+        0.564,
+        0.479,
+        0.249,
+        0,
+        0.251,
+        0.496,
+        0.547,
+        0.462,
+        0.382,
+        0.294,
+        0.206,
+        0,
+        0,
+        0,
+        0.234,
+        0.375,
+        0.478,
+        0.463,
+        0.355,
+        0.207,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.379,
+        0.632,
+        0.612,
+        0.56,
+        0.688,
+        0.708,
+        0.52,
+        0.324,
+        0.386,
+        0.478,
+        0.496,
+        0.613,
+        0.633,
+        0.498,
+        0.423,
+        0.383,
+        0.305,
+        0.22,
+        0.223,
+        0.326,
+        0.318,
+        0,
+        0.225,
+        0.367,
+        0.286,
+        0,
+        0,
+        0,
+        0,
+        0.201,
+        0.192,
+        0.182,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Soal listriknya... nggak usah dipikirin.",
+      "lighting": "golden_hour_kosan",
+      "camera": "kosan_low_angle_door",
+      "bgmTrack": "tension_drone",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "open",
+        "nightMode": false,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "none",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b15",
+      "startSec": 51.885,
+      "durationSec": 4.017,
+      "postPauseSec": 0.12,
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "transition": "whip_pan",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b15.wav",
+      "lipSyncEnvelope": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "subtitle": "Dulu aku kira cuma bonus kamar murah. Ternyata bukan.",
+      "lighting": "night_kosan",
+      "camera": "kosan_door_counterpart",
+      "bgmTrack": "none",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": false
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "frozen_tension",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": false,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "flat_line",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": [
+        {
+          "id": "whip_pan",
+          "atOffsetSec": 0,
+          "volume": 0.45
+        },
+        {
+          "id": "door_creak_wood",
+          "atOffsetSec": 0.12,
+          "volume": 0.68
+        }
+      ]
+    },
+    {
+      "id": "b16",
+      "startSec": 56.022,
+      "durationSec": 4.084,
+      "postPauseSec": 0,
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "audioFile": "episodes/ep-012-token-listrik-kosan/audio/b16.wav",
+      "lipSyncEnvelope": [
+        0.466,
+        0.493,
+        0.633,
+        0.8,
+        0.898,
+        0.938,
+        0.94,
+        0.902,
+        0.823,
+        0.688,
+        0.549,
+        0.54,
+        0.527,
+        0.317,
+        0.277,
+        0.589,
+        0.805,
+        0.824,
+        0.778,
+        0.698,
+        0.526,
+        0.433,
+        0.579,
+        0.663,
+        0.465,
+        0,
+        0,
+        0.381,
+        0.579,
+        0.735,
+        0.816,
+        0.849,
+        0.846,
+        0.808,
+        0.841,
+        0.888,
+        0.83,
+        0.813,
+        0.918,
+        0.945,
+        0.891,
+        0.882,
+        0.887,
+        0.864,
+        0.857,
+        0.875,
+        0.856,
+        0.759,
+        0.573,
+        0.448,
+        0.436,
+        0.333,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.231,
+        0.522,
+        0.723,
+        0.807,
+        0.771,
+        0.663,
+        0.647,
+        0.768,
+        0.901,
+        0.865,
+        0.579,
+        0.326,
+        0.395,
+        0.537,
+        0.672,
+        0.789,
+        0.83,
+        0.83,
+        0.779,
+        0.643,
+        0.48,
+        0.365,
+        0.433,
+        0.6,
+        0.694,
+        0.692,
+        0.685,
+        0.744,
+        0.738,
+        0.615,
+        0.477,
+        0.337,
+        0.183,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.418,
+        0.705,
+        0.827,
+        0.83,
+        0.835,
+        0.753,
+        0.674,
+        0.746,
+        0.768,
+        0.618,
+        0.428,
+        0.475,
+        0.607,
+        0.675,
+        0.774,
+        0.822,
+        0.828,
+        0.814,
+        0.766,
+        0.712,
+        0.59,
+        0.466,
+        0.412,
+        0.317,
+        0.182,
+        0,
+        0
+      ],
+      "subtitle": "Kalau bukan aku yang bayar... kabel kamar ini nyambung ke mana?",
+      "lighting": "comedic_freeze",
+      "camera": "kosan_fourth_wall_snap",
+      "bgmTrack": "none",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": true
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "look_at_camera",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "auto_lipsync",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": true,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "flat_line",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "sfx": []
+    },
+    {
+      "id": "b16_hold",
+      "startSec": 60.106,
+      "durationSec": 1.85,
+      "postPauseSec": 0,
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "tags": [
+        "closing_cta"
+      ],
+      "lipSync": false,
+      "audioEffect": "none",
+      "audioFile": null,
+      "subtitle": "",
+      "lighting": "comedic_freeze",
+      "camera": "kosan_fourth_wall_snap",
+      "bgmTrack": "none",
+      "stageState": {
+        "surfaceProps": [
+          {
+            "slot": "kosan_desk_left",
+            "prop": "mug_kopi_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_right",
+            "prop": "cup_mie_instan",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_desk_far_right",
+            "prop": "kertas_tagihan_kos",
+            "anim": "none"
+          },
+          {
+            "slot": "kosan_nightstand",
+            "prop": "smartphone_loading",
+            "anim": "none"
+          }
+        ],
+        "scannerActive": false,
+        "doorState": "closed",
+        "nightMode": true,
+        "monitorScreen": {
+          "headerTime": "KOSAN-OS  •  MALAM 23:42 WIB",
+          "wifiStatus": "WiFi Kos: 1 Bar   🔋 18%",
+          "fileName": "catatan_pengeluaran.xlsx",
+          "balanceLabel": "SISA SALDO REKENING (TGL 28)",
+          "balanceValue": "Rp 47.500",
+          "rows": [
+            {
+              "label": "Sewa Kos Kamar 07",
+              "value": "-Rp 1.250.000",
+              "color": "#F87171"
+            },
+            {
+              "label": "Token Listrik (Bulan Ini)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (Bulan Lalu)",
+              "value": "Rp 0",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Token Listrik (3 Bln Lalu)",
+              "value": "-Rp 20.000",
+              "color": "#38BDF8"
+            }
+          ],
+          "highlightRowIndex": 3,
+          "chatSender": "Ibu Kos Hj. Rohmah",
+          "chatLines": [
+            "Dek Raka, besok tgl 5 ya",
+            "jangan lupa uang kos 🙏"
+          ],
+          "chatStatus": "Kemarin • 19:15",
+          "musicTitle": "Lo-Fi Malam Kosan",
+          "musicSubtitle": "Paused • 23:42"
+        },
+        "electricFlicker": true
+      },
+      "actorStates": {
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "fourth_wall_stare",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan_glance_up",
+            "brows": "flat",
+            "mouth": "flat_line",
+            "fx": "dark_gloom"
+          },
+          "lookAtCamera": true,
+          "visible": true
+        },
+        "ibu_kos": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "comedic_freeze",
+          "prop": "none",
+          "leftProp": "none",
+          "phoneGlowFace": false,
+          "face": {
+            "eyes": "deadpan",
+            "brows": "flat",
+            "mouth": "flat_line",
+            "fx": "none"
+          },
+          "lookAtCamera": false,
+          "visible": false
+        }
+      },
+      "uiOverlay": {
+        "type": "none"
+      },
+      "commentPrompt": "Menurut kamu, kabel kamar 07 ini sebenarnya nyambung ke mana? 👇",
+      "sfx": [
+        {
+          "id": "electric_spark_short",
+          "atOffsetSec": 0.02,
+          "volume": 0.82
+        },
+        {
+          "id": "electric_hum",
+          "atOffsetSec": 0.42,
+          "volume": 0.24
+        }
+      ]
+    }
+  ]
+}

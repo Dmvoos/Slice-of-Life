@@ -1,0 +1,181 @@
+{
+  "episodeId": "ep-018-uang-kos-pas-kosan",
+  "title": "Bayar Kos Uang Pas, Malah Kena Denda Tamu (Drama Kosan #01)",
+  "deliveryMode": "pure_diegetic",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Saat tanggal bayar kos, Raka dengan lega menyodorkan uang sewa pas Rp800.000 di meja kamarnya kepada Ibu Kos Bu Rohmah.",
+      "butMicroObstacle": "Lewat misdirection lapis pertama, Bu Rohmah memuji kerapian Raka lalu menaikkan biaya listrik Rp50.000 menjadi Rp850.000; lalu lewat misdirection lapis kedua, Teman Kos Sebelah yang sok membela malah membocorkan dirinya sering numpang menginap, mengecas, dan memasak di kamar Raka sehingga Bu Rohmah menjatuhkan denda tamu menjadi Rp1.000.000.",
+      "thereforeReaction": "Raka panik mengaku uangnya cuma Rp800.000 dan menyangkal temannya, lalu Bu Rohmah menutup secara deadpan dengan callback 'khusus anak kos rapi' menyuruh Raka bayar Rp800.000 dulu sambil menyita galon dan kipas angin."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "friend": "Fenrir",
+    "ibu": "Kore"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Hook Uang Pas - Raka Menyodorkan Uang Kos Rp800.000 ke Bu Rohmah",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "brisk polite relieved smiling young Indonesian man proudly telling his landlady that his exact eight hundred thousand rent money is ready on the desk, no pauses",
+      "tempo": 1.42,
+      "text": "Bu Rohmah, uang kos delapan ratus ribu udah pas ya!",
+      "subtitle": "Bu Rohmah, uang kos delapan ratus ribu udah pas ya!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b02a",
+      "role": "Misdirection 1A - Bu Rohmah Memuji Kerapian Raka",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "brisk warm pleased smiling middle-aged Indonesian landlady praising her neatest tenant, concise delivery without pauses",
+      "tempo": 1.42,
+      "text": "Wah, Raka anak kos paling rapi...",
+      "subtitle": "Wah, Raka anak kos paling rapi...",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b02b",
+      "role": "Misdirection 1B - Bu Rohmah Menaikkan Listrik Rp50.000",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "brisk calm matter-of-fact deadpan middle-aged Indonesian landlady announcing a fifty thousand electricity hike smoothly without pauses",
+      "tempo": 1.42,
+      "text": "cuma listrik bulan ini naik lima puluh ribu.",
+      "subtitle": "cuma listrik bulan ini naik lima puluh ribu.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b03_shock",
+      "role": "Jeda Kaget Raka 0.25s Sebelum Bicara",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "silenceDurationSec": 0.25,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b03",
+      "role": "Eskalasi 1 - Raka Panik Mengaku Uangnya Tinggal Pas Rp800.000",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "flustered awkward fast nervous young Indonesian man shocked that the rent hike exceeds his exact eight hundred thousand cash",
+      "tempo": 1.34,
+      "text": "Loh?! Uangku beneran tinggal delapan ratus ribu, Bu!",
+      "subtitle": "Loh?! Uangku beneran tinggal delapan ratus ribu, Bu!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b04",
+      "role": "False Ally - Teman Kos Sebelah Menawarkan Bantuan Menjelaskan",
+      "speaker": "friend",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm playful confident Indonesian young man casually offering to explain things to the landlady for his friend",
+      "tempo": 1.44,
+      "text": "Santai Ka, biar aku jelasin ke Bu Rohmah!",
+      "subtitle": "Santai Ka, biar aku jelasin ke Bu Rohmah!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b05",
+      "role": "Harapan Palsu Raka Berterima Kasih ke Teman Kos",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "bright relieved warm smiling young Indonesian man gratefully asking his friend to tell the landlady how frugal he is",
+      "tempo": 1.44,
+      "text": "Serius? Bilang aku irit ya!",
+      "subtitle": "Serius? Bilang aku irit ya!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b06a",
+      "role": "Misdirection 2A - Teman Kos Sok Membela Raka",
+      "speaker": "friend",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["false_relief"],
+      "style": "warm polite sympathetic Indonesian young man starting to vouch for his friend's frugality to the landlady, brisk natural delivery",
+      "tempo": 1.45,
+      "text": "Bu, Raka itu paling irit di kosan...",
+      "subtitle": "Bu, Raka itu paling irit di kosan...",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b06b",
+      "role": "Misdirection 2B - Teman Kos Keceplosan Sering Numpang Nginep, Ngecas & Masak",
+      "speaker": "friend",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist", "visual_payoff"],
+      "style": "bright innocent clueless cheerful fast Indonesian young man accidentally snitching that he often stays overnight, charges gadgets, and cooks here",
+      "tempo": 1.42,
+      "text": "makanya aku sering numpang nginep, ngecas, sama masak di sini!",
+      "subtitle": "makanya aku sering numpang nginep, ngecas, sama masak di sini!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b07",
+      "role": "Snowball 2 - Bu Rohmah Menjatuhkan Denda Tamu Total Rp1.000.000",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk calm deadpan unbothered middle-aged Indonesian landlady calmly adding an overnight guest fine to make an exact one million rupiah, no pauses",
+      "tempo": 1.44,
+      "text": "Oh, tamu nginep? Denda tamu, totalnya pas sejuta, Ka.",
+      "subtitle": "Oh, tamu nginep? Denda tamu, totalnya pas sejuta, Ka.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b08",
+      "role": "Menyerah In-World - Raka Panik Menyangkal Temannya",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "fast desperate pleading panicked young Indonesian man confessing he only has eight hundred thousand and frantically disowning his friend",
+      "tempo": 1.44,
+      "text": "Bu, uangku cuma delapan ratus... dia bukan tamuku!",
+      "subtitle": "Bu, uangku cuma delapan ratus... dia bukan tamuku!",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b09a",
+      "role": "Punchline Bagian A - Bu Rohmah Membuka Dengan Nada Ramah Callback",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk warm gentle comforting middle-aged Indonesian landlady sounding generous at first, short concise delivery without trailing pause",
+      "tempo": 1.42,
+      "text": "Tenang Ka, khusus anak kos rapi...",
+      "subtitle": "Tenang Ka, khusus anak kos rapi...",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b09_react",
+      "role": "Reaction Cut Singkat Raka Menghela Napas Lega (0.58s)",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "tags": ["comedic_timing", "false_relief"],
+      "silenceDurationSec": 0.58,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b09b",
+      "role": "Punchline Bagian B - Callback Deadpan Bu Rohmah Menyita Galon & Kipas",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["irony", "visual_payoff"],
+      "style": "dry deadpan concise measured comedic finality, middle-aged Indonesian landlady accepting eight hundred thousand now and confiscating the water gallon and fan, no long pauses",
+      "tempo": 1.38,
+      "text": "delapan ratus dulu, galon sama kipasnya Ibu sita ya.",
+      "subtitle": "delapan ratus dulu, galon sama kipasnya Ibu sita ya.",
+      "postPauseSec": 0.04
+    }
+  ]
+}

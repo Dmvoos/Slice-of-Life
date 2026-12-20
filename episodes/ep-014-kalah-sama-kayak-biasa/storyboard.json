@@ -1,0 +1,965 @@
+{
+  "episodeId": "ep-014-kalah-sama-kayak-biasa",
+  "title": "Kalah Sama \"Kayak Biasa\" (Drama Warteg #05)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Setelah hari yang sial sejak pagi, Raka datang paling awal ke warteg dan langsung memesan ayam goreng terakhir agar bisa makan siang dengan tenang.",
+      "butMicroObstacle": "Mas Budi sebagai pelanggan tetap baru duduk dan cukup bilang kayak biasa; saat Raka kepedean bilang makasih, piring berisi ayam terakhir malah mendarat ke meja Mas Budi, lalu saat Raka pasrah ganti telur balado ternyata Ibu Warteg lupa pesanannya dan telurnya juga baru habis.",
+      "thereforeReaction": "Raka pasrah di depan meja kosong sambil menatap kamera mempertanyakan apakah besok datang sebelum warteg buka pun ayam terakhirnya tetap jatuh ke Mas Budi."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "scene": "stage_warteg",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.14
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "slot_hero_sit",
+      "accessories": ["wristwatch", "sling_bag"]
+    },
+    {
+      "id": "neighbor",
+      "name": "Mas Budi",
+      "variant": "pekerja_kantor",
+      "slot": "slot_neighbor_sit",
+      "accessories": ["lanyard"]
+    },
+    {
+      "id": "ibu",
+      "name": "Ibu Warteg",
+      "variant": "ibu_warteg",
+      "slot": "slot_ibu_warteg",
+      "accessories": ["warteg_apron"]
+    }
+  ],
+  "initialActors": {
+    "hero": {
+      "pose": "idle",
+      "posture": "sitting",
+      "acting": "sigh_heavy",
+      "prop": "none",
+      "lookAtCamera": false,
+      "visible": true,
+      "face": {
+        "eyes": "deadpan",
+        "brows": "worried",
+        "mouth": "flat_line",
+        "fx": "none"
+      }
+    },
+    "neighbor": {
+      "pose": "idle",
+      "posture": "sitting",
+      "acting": "none",
+      "prop": "none",
+      "lookAtCamera": false,
+      "visible": false,
+      "face": {
+        "eyes": "neutral",
+        "brows": "neutral",
+        "mouth": "closed_neutral",
+        "fx": "none"
+      }
+    },
+    "ibu": {
+      "pose": "idle",
+      "posture": "standing",
+      "acting": "none",
+      "prop": "none",
+      "lookAtCamera": false,
+      "visible": true,
+      "face": {
+        "eyes": "neutral",
+        "brows": "neutral",
+        "mouth": "closed_neutral",
+        "fx": "none"
+      }
+    }
+  },
+  "initialStageState": {
+    "cashOnlySign": false,
+    "surfaceProps": [
+      { "slot": "table_center_kerupuk", "prop": "toples_kerupuk" }
+    ]
+  },
+  "beats": {
+    "b01": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.5,
+          "camera": "warteg_hook_pullout",
+          "lighting": "warm_warteg",
+          "bgmTrack": "minimarket_lo_fi",
+          "hookBanner": "DATANG PERTAMA, KENA SIAL 3X?!",
+          "subtitle": "Dari pagi udah apes terus.",
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "posture": "sitting",
+              "acting": "sigh_heavy",
+              "face": {
+                "eyes": "deadpan",
+                "brows": "worried",
+                "mouth": "flat_line",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "whoosh_fast", "atOffsetSec": 0.0, "volume": 0.45 },
+            { "id": "pop_ui", "atOffsetSec": 0.05, "volume": 0.48 }
+          ]
+        },
+        {
+          "idSuffix": "_b",
+          "durationSec": 1.5,
+          "camera": "warteg_hero_medium",
+          "lighting": "warm_warteg",
+          "hookBanner": "DATANG PERTAMA, KENA SIAL 3X?!",
+          "subtitle": "Minimal siang ini,",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "posture": "sitting",
+              "acting": "glance_side",
+              "face": {
+                "eyes": "side_eye_right",
+                "brows": "neutral",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_c",
+          "camera": "warteg_table_money_reveal",
+          "lighting": "warm_warteg",
+          "subtitle": "ayam goreng terakhir itu punyaku.",
+          "actors": {
+            "hero": {
+              "pose": "idle_tunggu",
+              "posture": "sitting",
+              "acting": "head_shake_doubt",
+              "face": {
+                "eyes": "squint_sus",
+                "brows": "raised",
+                "mouth": "awkward_grin",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "thud_soft", "atOffsetSec": 0.1, "volume": 0.35 }
+          ]
+        }
+      ]
+    },
+    "b02": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.1,
+          "camera": "warteg_point_ots",
+          "lighting": "warm_warteg",
+          "subtitle": "Bu, nasi sama",
+          "actors": {
+            "hero": {
+              "pose": "nunjuk",
+              "posture": "sitting",
+              "acting": "point_forward",
+              "face": {
+                "eyes": "neutral",
+                "brows": "raised",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_b",
+          "camera": "warteg_hero_orbit_smug",
+          "lighting": "warm_warteg",
+          "subtitle": "ayam goreng yang tinggal satu itu, ya.",
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "light",
+            "header": "ANTREAN #1 — RAKA",
+            "lines": [
+              "Datang Paling Awal",
+              "Target: Ayam Goreng Terakhir"
+            ]
+          },
+          "actors": {
+            "hero": {
+              "pose": "sopan_buru_buru",
+              "posture": "sitting",
+              "acting": "nod_awkward",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "neutral",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "pop_ui", "atOffsetSec": 0.08, "volume": 0.42 }
+          ]
+        }
+      ]
+    },
+    "b03": {
+      "camera": "warteg_ibu_reaction",
+      "lighting": "warm_warteg",
+      "uiOverlay": { "type": "none" },
+      "actors": {
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "nod_awkward",
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "none",
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "chime_relief", "atOffsetSec": 0.12, "volume": 0.45 }
+      ]
+    },
+    "b04": {
+      "camera": "warteg_neighbor_reaction",
+      "lighting": "warm_warteg",
+      "actors": {
+        "neighbor": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "glance_side",
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "ibu": {
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "none",
+          "face": {
+            "eyes": "neutral",
+            "brows": "neutral",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "door_chime", "atOffsetSec": 0.0, "volume": 0.36 }
+      ]
+    },
+    "b05": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.8,
+          "camera": "warteg_hero_closeup",
+          "lighting": "warm_warteg",
+          "subtitle": "Santai, aku datang duluan.",
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "posture": "sitting",
+              "acting": "none",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "neutral",
+                "mouth": "awkward_grin",
+                "fx": "none"
+              }
+            },
+            "neighbor": {
+              "pose": "idle_tunggu",
+              "posture": "sitting",
+              "acting": "none",
+              "face": {
+                "eyes": "neutral",
+                "brows": "neutral",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_b",
+          "camera": "warteg_wide_establish",
+          "lighting": "warm_warteg",
+          "subtitle": "Pesananku bentar lagi jadi kok.",
+          "actors": {
+            "hero": {
+              "pose": "idle_tunggu",
+              "posture": "sitting",
+              "acting": "glance_side",
+              "face": {
+                "eyes": "side_eye_left",
+                "brows": "raised",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "clock_tick", "atOffsetSec": 0.14, "volume": 0.4 }
+          ]
+        }
+      ]
+    },
+    "b06": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.1,
+          "camera": "warteg_bench_two_shot",
+          "lighting": "warm_warteg",
+          "subtitle": "Wah, pas banget!",
+          "actors": {
+            "hero": {
+              "pose": "melambaikan_tangan",
+              "posture": "sitting",
+              "acting": "none",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "raised",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "chime_relief", "atOffsetSec": 0.08, "volume": 0.42 }
+          ]
+        },
+        {
+          "idSuffix": "_b",
+          "camera": "warteg_hook_pullout",
+          "lighting": "warm_warteg",
+          "subtitle": "Makasih, Bu!",
+          "actors": {
+            "hero": {
+              "pose": "sopan_buru_buru",
+              "posture": "sitting",
+              "acting": "nod_awkward",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "neutral",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": []
+        }
+      ]
+    },
+    "b07": {
+      "tags": ["plot_twist"],
+      "shots": [
+        {
+          "idSuffix": "_relief",
+          "durationSec": 0.9,
+          "tags": ["false_relief"],
+          "camera": "warteg_ibu_serve_tilt",
+          "lighting": "warm_warteg",
+          "subtitle": "Ini Mas Budi,",
+          "actors": {
+            "ibu": {
+              "pose": "kasir_geser_barang",
+              "posture": "standing",
+              "acting": "none",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "neutral",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            },
+            "hero": {
+              "pose": "idle",
+              "posture": "sitting",
+              "acting": "none",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "neutral",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_payoff",
+          "durationSec": 1.3,
+          "tags": ["plot_twist", "visual_payoff"],
+          "transition": "whip_pan",
+          "camera": "warteg_neighbor_plate_macro",
+          "lighting": "tense_dilemma",
+          "bgmTrack": "tension_drone",
+          "subtitle": "kayak biasa...",
+          "stageState": {
+            "cashOnlySign": false,
+            "surfaceProps": [
+              { "slot": "table_center_kerupuk", "prop": "toples_kerupuk" },
+              { "slot": "table_neighbor_plate", "prop": "piring_nasi_lauk", "anim": "slide_from_npc" },
+              { "slot": "table_neighbor_drink", "prop": "es_teh_manis", "anim": "slide_from_npc" }
+            ]
+          },
+          "actors": {
+            "ibu": {
+              "pose": "kasir_geser_barang",
+              "posture": "standing",
+              "acting": "nod_awkward",
+              "face": {
+                "eyes": "neutral",
+                "brows": "neutral",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            },
+            "neighbor": {
+              "pose": "idle",
+              "posture": "sitting",
+              "acting": "nod_awkward",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "neutral",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "error_beep", "atOffsetSec": -0.2, "volume": 0.68 },
+            { "id": "whip_pan", "atOffsetSec": 0.0, "volume": 0.5 },
+            { "id": "thud_soft", "atOffsetSec": 0.14, "volume": 0.55 }
+          ]
+        },
+        {
+          "idSuffix": "_after",
+          "camera": "warteg_ibu_reaction_tight",
+          "lighting": "tense_dilemma",
+          "subtitle": "pas banget ayamnya tinggal satu!",
+          "actors": {
+            "ibu": {
+              "pose": "idle",
+              "posture": "standing",
+              "acting": "none",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "raised",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "vine_boom", "atOffsetSec": 0.18, "volume": 0.52 }
+          ]
+        }
+      ]
+    },
+    "b08": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.75,
+          "camera": "warteg_hero_panic_dutch",
+          "lighting": "panic_peak",
+          "bgmTrack": "epic_panic",
+          "subtitle": "Hah?! Itu ayam incaranku!",
+          "actors": {
+            "hero": {
+              "pose": "terkejut_mundur",
+              "posture": "sitting",
+              "acting": "micro_tremble",
+              "face": {
+                "eyes": "shocked_dots",
+                "brows": "worried",
+                "mouth": "open_gasp",
+                "fx": "sweat_drop"
+              }
+            },
+            "ibu": {
+              "pose": "idle",
+              "posture": "standing",
+              "acting": "none",
+              "face": {
+                "eyes": "neutral",
+                "brows": "neutral",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "heartbeat_loud", "atOffsetSec": 0.06, "volume": 0.56 }
+          ]
+        },
+        {
+          "idSuffix": "_b",
+          "camera": "warteg_vertigo_panic",
+          "lighting": "panic_peak",
+          "subtitle": "Udah terlanjur bilang makasih lagi... malu banget!",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "posture": "sitting",
+              "acting": "frozen_tension",
+              "face": {
+                "eyes": "panic_wide",
+                "brows": "worried",
+                "mouth": "wavy_panic",
+                "fx": "blush_embarrassed"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "riser_tension", "atOffsetSec": 0.04, "volume": 0.44 }
+          ]
+        }
+      ]
+    },
+    "b09": {
+      "camera": "warteg_neighbor_reaction",
+      "lighting": "warm_warteg",
+      "bgmTrack": "minimarket_lo_fi",
+      "actors": {
+        "neighbor": {
+          "pose": "suap_taruh_sendok",
+          "posture": "sitting",
+          "acting": "nod_awkward",
+          "prop": "sendok_makan",
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "none",
+          "face": {
+            "eyes": "deadpan",
+            "brows": "worried",
+            "mouth": "flat_line",
+            "fx": "sweat_drop"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "glass_pop", "atOffsetSec": 0.06, "volume": 0.36 }
+      ]
+    },
+    "b10": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.65,
+          "camera": "warteg_wide_establish",
+          "lighting": "warm_warteg",
+          "subtitle": "Iya, Mas... Bu, saya pesan duluan tadi.",
+          "actors": {
+            "hero": {
+              "pose": "sopan_buru_buru",
+              "posture": "sitting",
+              "acting": "nod_awkward",
+              "face": {
+                "eyes": "pleading",
+                "brows": "worried",
+                "mouth": "auto_lipsync",
+                "fx": "sweat_drop"
+              }
+            },
+            "neighbor": {
+              "pose": "suap_taruh_sendok",
+              "posture": "sitting",
+              "acting": "none",
+              "prop": "sendok_makan",
+              "face": {
+                "eyes": "neutral",
+                "brows": "neutral",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_b",
+          "camera": "warteg_hero_medium",
+          "lighting": "tense_dilemma",
+          "subtitle": "Ganti telur balado aja deh.",
+          "actors": {
+            "hero": {
+              "pose": "garuk_kepala",
+              "posture": "sitting",
+              "acting": "sigh_heavy",
+              "face": {
+                "eyes": "side_eye_right",
+                "brows": "worried",
+                "mouth": "auto_lipsync",
+                "fx": "sweat_drop"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "clock_tick", "atOffsetSec": 0.12, "volume": 0.42 }
+          ]
+        }
+      ]
+    },
+    "b11": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.7,
+          "camera": "warteg_ibu_skakmat_low",
+          "lighting": "tense_dilemma",
+          "bgmTrack": "tension_drone",
+          "subtitle": "Oh iya, maaf Mas, Ibu lupa!",
+          "actors": {
+            "ibu": {
+              "pose": "tangan_di_pinggang",
+              "posture": "standing",
+              "acting": "none",
+              "face": {
+                "eyes": "deadpan",
+                "brows": "raised",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            },
+            "hero": {
+              "pose": "dilema_tegang",
+              "posture": "sitting",
+              "acting": "frozen_tension",
+              "face": {
+                "eyes": "panic_wide",
+                "brows": "worried",
+                "mouth": "flat_line",
+                "fx": "sweat_drop"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "vine_boom", "atOffsetSec": 0.14, "volume": 0.56 }
+          ]
+        },
+        {
+          "idSuffix": "_b",
+          "durationSec": 1.75,
+          "camera": "warteg_ibu_reaction",
+          "lighting": "panic_peak",
+          "subtitle": "Tapi telurnya barusan habis...",
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "danger",
+            "header": "REKOR SIAL RAKA (15 MENIT)",
+            "lines": [
+              "Datang #1 -> Pesanan Lupa",
+              "Ayam Terakhir -> Mas Budi",
+              "Telur Balado -> Baru Habis"
+            ]
+          },
+          "actors": {
+            "ibu": {
+              "pose": "tolak_halus",
+              "posture": "standing",
+              "acting": "head_shake_doubt",
+              "face": {
+                "eyes": "neutral",
+                "brows": "neutral",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "error_beep", "atOffsetSec": 0.1, "volume": 0.54 }
+          ]
+        },
+        {
+          "idSuffix": "_c",
+          "camera": "warteg_ibu_serve_tilt",
+          "lighting": "panic_peak",
+          "subtitle": "tinggal orek sama kuah.",
+          "uiOverlay": {
+            "type": "glass_overthinking_card",
+            "theme": "danger",
+            "header": "REKOR SIAL RAKA (15 MENIT)",
+            "lines": [
+              "Datang #1 -> Pesanan Lupa",
+              "Ayam Terakhir -> Mas Budi",
+              "Telur Balado -> Baru Habis"
+            ]
+          },
+          "actors": {
+            "ibu": {
+              "pose": "idle",
+              "posture": "standing",
+              "acting": "nod_awkward",
+              "face": {
+                "eyes": "awkward_smile",
+                "brows": "neutral",
+                "mouth": "auto_lipsync",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": []
+        }
+      ]
+    },
+    "b12": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.45,
+          "camera": "warteg_hero_defeat_high",
+          "lighting": "tense_dilemma",
+          "uiOverlay": { "type": "none" },
+          "subtitle": "Datang pertama,",
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "posture": "sitting",
+              "acting": "sigh_heavy",
+              "face": {
+                "eyes": "deadpan",
+                "brows": "worried",
+                "mouth": "flat_line",
+                "fx": "dark_gloom"
+              }
+            },
+            "ibu": {
+              "pose": "idle",
+              "posture": "standing",
+              "acting": "none",
+              "face": {
+                "eyes": "neutral",
+                "brows": "neutral",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "thud_soft", "atOffsetSec": 0.08, "volume": 0.44 }
+          ]
+        },
+        {
+          "idSuffix": "_b",
+          "durationSec": 1.45,
+          "camera": "warteg_table_money_reveal",
+          "lighting": "tense_dilemma",
+          "subtitle": "nunggu paling lama,",
+          "actors": {
+            "hero": {
+              "pose": "idle_tunggu",
+              "posture": "sitting",
+              "acting": "frozen_tension",
+              "face": {
+                "eyes": "side_eye_left",
+                "brows": "flat",
+                "mouth": "flat_line",
+                "fx": "dark_gloom"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "clock_tick", "atOffsetSec": 0.06, "volume": 0.44 }
+          ]
+        },
+        {
+          "idSuffix": "_c",
+          "durationSec": 1.45,
+          "camera": "warteg_neighbor_plate_macro",
+          "lighting": "tense_dilemma",
+          "subtitle": "kalah sama 'kayak biasa',",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "posture": "sitting",
+              "acting": "glance_side",
+              "face": {
+                "eyes": "squint_sus",
+                "brows": "worried",
+                "mouth": "flat_line",
+                "fx": "dark_gloom"
+              }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "_d",
+          "camera": "warteg_hero_closeup",
+          "lighting": "comedic_freeze",
+          "bgmTrack": "none",
+          "subtitle": "sekarang tinggal sisa...",
+          "actors": {
+            "hero": {
+              "pose": "garuk_kepala",
+              "posture": "sitting",
+              "acting": "head_shake_doubt",
+              "face": {
+                "eyes": "deadpan",
+                "brows": "flat",
+                "mouth": "flat_line",
+                "fx": "dark_gloom"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "crickets_awkward", "atOffsetSec": 0.1, "volume": 0.36 }
+          ]
+        }
+      ]
+    },
+    "b13": {
+      "shots": [
+        {
+          "idSuffix": "a",
+          "durationSec": 1.4,
+          "camera": "warteg_fourth_wall_stare",
+          "lighting": "comedic_freeze",
+          "bgmTrack": "none",
+          "subtitle": "Kalau besok aku datang",
+          "actors": {
+            "hero": {
+              "pose": "idle",
+              "posture": "sitting",
+              "acting": "look_at_camera",
+              "lookAtCamera": true,
+              "face": {
+                "eyes": "deadpan",
+                "brows": "flat",
+                "mouth": "auto_lipsync",
+                "fx": "dark_gloom"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "pop_ui", "atOffsetSec": 0.06, "volume": 0.36 }
+          ]
+        },
+        {
+          "idSuffix": "b",
+          "durationSec": 1.35,
+          "camera": "warteg_hero_orbit_smug",
+          "lighting": "comedic_freeze",
+          "bgmTrack": "none",
+          "subtitle": "sebelum wartegnya buka...",
+          "actors": {
+            "hero": {
+              "pose": "dilema_tegang",
+              "posture": "sitting",
+              "acting": "look_at_camera",
+              "lookAtCamera": true,
+              "face": {
+                "eyes": "squint_sus",
+                "brows": "flat",
+                "mouth": "auto_lipsync",
+                "fx": "dark_gloom"
+              }
+            }
+          },
+          "sfx": []
+        },
+        {
+          "idSuffix": "c",
+          "camera": "warteg_bench_two_shot",
+          "lighting": "comedic_freeze",
+          "bgmTrack": "none",
+          "subtitle": "ayam terakhirnya tetap buat Mas Budi, ya?",
+          "actors": {
+            "hero": {
+              "pose": "idle_tunggu",
+              "posture": "sitting",
+              "acting": "look_at_camera",
+              "lookAtCamera": true,
+              "face": {
+                "eyes": "deadpan_glance_up",
+                "brows": "flat",
+                "mouth": "auto_lipsync",
+                "fx": "dark_gloom"
+              }
+            }
+          },
+          "sfx": []
+        }
+      ],
+      "holdTail": {
+        "id": "b13_hold",
+        "durationSec": 1.9,
+        "tags": ["closing_cta"],
+        "deliveryType": "raka_fourth_wall",
+        "camera": "warteg_fourth_wall_snap",
+        "lighting": "comedic_freeze",
+        "bgmTrack": "none",
+        "uiOverlay": { "type": "none" },
+        "commentPrompt": "Pernah nggak lagi hari sial, sampai mau makan aja semesta ikut ngerjain? 👇",
+        "actors": {
+          "hero": {
+            "pose": "idle",
+            "posture": "sitting",
+            "acting": "fourth_wall_stare",
+            "lookAtCamera": true,
+            "face": {
+              "eyes": "deadpan_glance_up",
+              "brows": "flat",
+              "mouth": "flat_line",
+              "fx": "dark_gloom"
+            }
+          }
+        },
+        "sfx": [
+          { "id": "crickets_awkward", "atOffsetSec": 0.06, "volume": 0.42 }
+        ]
+      }
+    }
+  }
+}

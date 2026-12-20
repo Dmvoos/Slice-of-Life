@@ -1,0 +1,230 @@
+{
+  "episodeId": "ep-006-kembalian-donasi-parkir",
+  "title": "Ujian Gengsi di Kasir (Drama Kasir #06)",
+  "scene": "kasir_minimarket",
+  "bgm": { "track": "minimarket_lo_fi", "volume": 0.14 },
+  "actors": [
+    { "id": "hero", "name": "Raka", "variant": "hero_raka_v2", "slot": "depan_kasir", "accessories": ["sling_bag", "wristwatch"] },
+    { "id": "kasir", "name": "Kasir", "variant": "kasir_rompi", "slot": "belakang_kasir", "accessories": ["nametag", "apron_trim"] },
+    { "id": "antre_1", "name": "Antrean 1", "variant": "figuran_hoodie", "slot": "antrean_1", "accessories": ["wristwatch"] },
+    { "id": "antre_2", "name": "Antrean 2", "variant": "figuran_ibu", "slot": "antrean_2" },
+    { "id": "parkir", "name": "Tukang Parkir", "variant": "tukang_parkir", "slot": "area_tukang_parkir", "accessories": ["rompi_neon", "peluit"] }
+  ],
+  "initialActors": {
+    "antre_1": { "pose": "cek_jam_tangan", "face": { "eyes": "squint_sus", "brows": "angry", "mouth": "flat_line" }, "lookAtCamera": true },
+    "antre_2": { "pose": "antre_melotot", "prop": "keranjang_belanja", "face": { "eyes": "deadpan", "brows": "flat", "mouth": "closed_neutral" }, "lookAtCamera": true },
+    "parkir": { "pose": "idle", "prop": "peluit_parkir", "visible": false }
+  },
+  "initialStageState": {
+    "donationJar": true,
+    "doorState": "closed",
+    "surfaceProps": [
+      { "slot": "counter_left", "prop": "minuman_kaleng", "anim": "place_down" },
+      { "slot": "counter_center", "prop": "uang_2000", "anim": "slide_from_hero" }
+    ],
+    "tentCard": null
+  },
+  "beats": {
+    "b01": {
+      "shots": [
+        {
+          "durationSec": 1.25,
+          "camera": "medium_hero",
+          "lighting": "bright_minimarket",
+          "subtitle": "Kembaliannya dua ribu,",
+          "hookBanner": "UJIAN GENGSI DI KASIR",
+          "actors": {
+            "hero": { "pose": "idle", "prop": "dompet" },
+            "kasir": { "pose": "nunjuk", "prop": "uang_2000", "face": { "eyes": "awkward_smile", "brows": "raised" } }
+          },
+          "sfx": [{ "id": "pop_ui", "atOffsetSec": 0, "volume": 0.55 }, { "id": "scanner_beep", "atOffsetSec": 0.12, "volume": 0.45 }]
+        },
+        {
+          "camera": "closeup_face_panic",
+          "subtitle": "sekalian didonasikan ya, Kak?",
+          "hookBanner": "UJIAN GENGSI DI KASIR",
+          "actors": {
+            "hero": { "pose": "pegang_dompet", "face": { "eyes": "panic_wide", "brows": "raised", "mouth": "open_gasp", "fx": "sweat_drop" }, "lookAtCamera": true },
+            "kasir": { "pose": "nunjuk", "face": { "brows": "neutral" } }
+          },
+          "sfx": [{ "id": "glass_pop", "atOffsetSec": 0.05, "volume": 0.6 }]
+        }
+      ]
+    },
+    "b02": {
+      "shots": [
+        {
+          "durationSec": 1.4,
+          "camera": "closeup_hero_sweat",
+          "lighting": "tense_dilemma",
+          "subtitle": "Masalahnya,",
+          "actors": {
+            "hero": { "pose": "pegang_dompet", "prop": "uang_2000", "leftProp": "kunci_motor", "face": { "brows": "worried", "mouth": "wavy_panic" } },
+            "kasir": { "pose": "idle", "face": { "eyes": "neutral", "brows": "raised" } }
+          },
+          "sfx": [{ "id": "heartbeat_loud", "atOffsetSec": 0.08, "volume": 0.72 }]
+        },
+        {
+          "camera": "ots_kasir_tight",
+          "lighting": "tense_dilemma",
+          "subtitle": "itu uang parkir terakhir Raka.",
+          "actors": {
+            "hero": { "pose": "pegang_dompet", "prop": "uang_2000", "leftProp": "kunci_motor", "face": { "eyes": "side_eye_left", "mouth": "flat_line", "fx": "none" }, "lookAtCamera": false },
+            "kasir": { "pose": "idle_tunggu", "face": { "eyes": "deadpan", "brows": "flat" } }
+          },
+          "sfx": [{ "id": "whoosh_fast", "atOffsetSec": 0, "volume": 0.52 }]
+        }
+      ]
+    },
+    "b03": {
+      "camera": "medium_hero",
+      "lighting": "tense_dilemma",
+      "subtitle": "",
+      "actors": {
+        "hero": { "pose": "cek_saku_kosong", "prop": "none", "leftProp": "kunci_motor", "face": { "eyes": "pleading", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_drop" }, "lookAtCamera": false },
+        "kasir": { "pose": "idle_tunggu" }
+      },
+      "sfx": [{ "id": "thud_soft", "atOffsetSec": 0.25, "volume": 0.5 }, { "id": "error_beep", "atOffsetSec": 1.0, "volume": 0.48 }]
+    },
+    "b04": {
+      "camera": "queue_pressure",
+      "lighting": "tense_dilemma",
+      "subtitle": "",
+      "actors": {
+        "hero": { "pose": "dilema_tegang", "prop": "uang_2000", "leftProp": "kunci_motor", "face": { "eyes": "panic_wide", "mouth": "flat_line", "fx": "sweat_drop" } },
+        "kasir": { "face": { "eyes": "neutral" } }
+      },
+      "sfx": [{ "id": "whip_pan", "atOffsetSec": 0, "volume": 0.68 }, { "id": "dehem_antrean", "atOffsetSec": 0.16, "volume": 0.88 }, { "id": "clock_tick", "atOffsetSec": 0.72, "volume": 0.75 }]
+    },
+    "b05": {
+      "shots": [
+        {
+          "durationSec": 1.95,
+          "camera": "dutch_tilt_chaos",
+          "lighting": "panic_peak",
+          "subtitle": "Kalau ditolak, dikira pelit se-toko.",
+          "actors": {
+            "hero": { "pose": "dilema_tegang", "prop": "uang_2000", "leftProp": "kunci_motor", "face": { "eyes": "panic_wide", "brows": "worried", "mouth": "wavy_panic", "fx": "sweat_flood" }, "lookAtCamera": true },
+            "kasir": { "face": { "eyes": "squint_sus" } }
+          },
+          "uiOverlay": { "type": "glass_overthinking_card", "theme": "light", "header": "DILEMA GENGSI", "lines": ["TOLAK: DIKIRA PELIT", "IYA: PARKIR BAYAR DOA"] },
+          "sfx": [{ "id": "riser_tension", "atOffsetSec": 0.05, "volume": 0.65 }]
+        },
+        {
+          "camera": "closeup_hero_sweat",
+          "lighting": "tense_dilemma",
+          "subtitle": "Kalau diiyakan, pulang dorong motor.",
+          "actors": {
+            "hero": { "pose": "pegang_dompet", "prop": "dompet_kosong", "leftProp": "kunci_motor", "face": { "eyes": "pleading", "mouth": "flat_line", "fx": "blush_embarrassed" } },
+            "kasir": { "face": { "eyes": "neutral", "brows": "raised" } }
+          },
+          "uiOverlay": { "type": "glass_overthinking_card", "theme": "light", "header": "DILEMA GENGSI", "lines": ["TOLAK: DIKIRA PELIT", "IYA: PARKIR BAYAR DOA"] },
+          "sfx": [{ "id": "thud_soft", "atOffsetSec": 0.1, "volume": 0.62 }]
+        }
+      ]
+    },
+    "b06": {
+      "shots": [
+        {
+          "durationSec": 1.3,
+          "camera": "medium_hero",
+          "lighting": "bright_minimarket",
+          "subtitle": "Eh...",
+          "actors": {
+            "hero": { "pose": "sopan_buru_buru", "prop": "dompet", "leftProp": "kunci_motor", "face": { "eyes": "side_eye_left", "brows": "worried", "mouth": "flat_line", "fx": "sweat_drop" }, "lookAtCamera": false },
+            "kasir": { "pose": "idle" }
+          },
+          "sfx": [{ "id": "crickets_awkward", "atOffsetSec": 0.05, "volume": 0.45 }]
+        },
+        {
+          "camera": "closeup_hero_sweat",
+          "subtitle": "iya Kak, nggak apa-apa, donasikan aja.",
+          "actors": {
+            "hero": { "face": { "eyes": "awkward_smile", "mouth": "auto_lipsync", "fx": "blush_embarrassed" }, "lookAtCamera": true },
+            "kasir": { "pose": "kasir_geser_barang", "prop": "none", "face": { "eyes": "awkward_smile" } }
+          },
+          "sfx": [{ "id": "chime_relief", "atOffsetSec": 0.25, "volume": 0.6 }]
+        }
+      ]
+    },
+    "b07": {
+      "shots": [
+        {
+          "durationSec": 1.0,
+          "camera": "kasir_deadpan",
+          "subtitle": "Makasih Kak!",
+          "hideActors": ["hero"],
+          "stageState": { "doorState": "opening" },
+          "actors": { "kasir": { "pose": "idle", "prop": "struk_kertas", "lookAtCamera": true } },
+          "sfx": [{ "id": "pop_ui", "atOffsetSec": 0.05, "volume": 0.5 }]
+        },
+        {
+          "camera": "kasir_push_in",
+          "subtitle": "Semoga rezekinya makin lancar ya.",
+          "actors": { "kasir": { "pose": "sopan_buru_buru", "prop": "none", "face": { "brows": "neutral" } } },
+          "sfx": [{ "id": "chime_relief", "atOffsetSec": 0.15, "volume": 0.65 }]
+        }
+      ]
+    },
+    "b08": {
+      "scene": "luar_minimarket",
+      "camera": "outdoor_exit_walk",
+      "lighting": "outdoor_parking",
+      "subtitle": "",
+      "onlyActors": ["hero"],
+      "stageState": { "doorState": "opening", "parkingSignVisible": false },
+      "actors": {
+        "hero": { "pose": "jalan", "prop": "dompet_kosong", "leftProp": "kunci_dan_kantong", "face": { "eyes": "deadpan", "brows": "worried", "mouth": "flat_line", "fx": "none" }, "lookAtCamera": false, "walkFromSlot": "pintu_luar", "slotOverride": "trotoar_tengah" }
+      },
+      "sfx": [{ "id": "door_slide_open", "atOffsetSec": 0, "volume": 0.72 }, { "id": "door_chime", "atOffsetSec": 0.12, "volume": 0.55 }]
+    },
+    "b09": {
+      "shots": [
+        {
+          "durationSec": 1.9,
+          "camera": "outdoor_wide_exit",
+          "lighting": "outdoor_parking",
+          "subtitle": "Rezeki lancar sih...",
+          "onlyActors": ["hero"],
+          "stageState": { "doorState": "open", "parkingSignVisible": false },
+          "actors": {
+            "hero": { "pose": "pegang_dompet", "prop": "dompet_kosong", "leftProp": "kunci_dan_kantong", "face": { "eyes": "shocked_dots", "brows": "worried", "mouth": "auto_lipsync", "fx": "dark_gloom" }, "lookAtCamera": true }
+          },
+          "sfx": [{ "id": "thud_soft", "atOffsetSec": 0.1, "volume": 0.55 }]
+        },
+        {
+          "camera": "outdoor_punchline_shock",
+          "subtitle": "lumayan lah, kan di sini...",
+          "actors": {
+            "hero": { "pose": "idle", "face": { "eyes": "neutral", "brows": "raised", "mouth": "auto_lipsync", "fx": "none" } }
+          },
+          "sfx": [{ "id": "crickets_awkward", "atOffsetSec": 0.15, "volume": 0.42 }]
+        }
+      ]
+    },
+    "b10": {
+      "camera": "outdoor_parkir_gratis",
+      "lighting": "outdoor_parking",
+      "subtitle": "Terus, Mas, mundur terus!",
+      "onlyActors": ["hero", "parkir"],
+      "stageState": { "doorState": "open", "parkingSignVisible": true },
+      "actors": {
+        "hero": { "pose": "pegang_dompet", "prop": "dompet_kosong", "leftProp": "kunci_dan_kantong", "face": { "eyes": "panic_wide", "brows": "raised", "mouth": "open_gasp", "fx": "sweat_drop" }, "lookAtCamera": false },
+        "parkir": { "pose": "melambaikan_tangan", "prop": "peluit_parkir", "face": { "eyes": "awkward_smile", "brows": "raised", "mouth": "auto_lipsync" }, "lookAtCamera": false }
+      },
+      "sfx": [{ "id": "peluit_priit", "atOffsetSec": 0.02, "volume": 0.9 }],
+      "holdTail": {
+        "id": "b10c",
+        "durationSec": 2.0,
+        "camera": "outdoor_parkir_gratis",
+        "lighting": "comedic_freeze",
+        "actors": {
+          "hero": { "pose": "pegang_dompet", "face": { "eyes": "shocked_dots", "brows": "flat", "mouth": "flat_line", "fx": "dark_gloom" }, "lookAtCamera": true },
+          "parkir": { "pose": "tangan_di_pinggang", "prop": "peluit_parkir", "face": { "eyes": "deadpan", "brows": "raised", "mouth": "awkward_grin" }, "lookAtCamera": true }
+        },
+        "commentPrompt": "Tim jujur \"buat parkir\" atau tim pasrah?",
+        "sfx": [{ "id": "vine_boom", "atOffsetSec": 0.08, "volume": 0.88 }, { "id": "crickets_awkward", "atOffsetSec": 0.28, "volume": 0.55 }]
+      }
+    }
+  }
+}

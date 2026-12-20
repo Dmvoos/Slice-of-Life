@@ -1,0 +1,242 @@
+{
+  "episodeId": "ep-020-kamar-paling-tenang-kosan",
+  "title": "Kamar Paling Tenang (Evaluasi Kosan)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Kamis sore saat evaluasi kamar kos, Raka cuma membaca baris awal pengumuman grup bahwa penghuni kamar paling tenang akan bebas biaya tambahan bulan depan, sehingga ia merapikan dan menenangkan kamar nol tujuh habis-habisan.",
+      "butMicroObstacle": "Tetangga sebelah (Dimas) memperingatkan agar menyalakan kipas biar ribut, satu lorong mendadak berisik, dan Bu Rohmah memuji Raka kuat mental—namun semua petunjuk aneh itu dipelintir confirmation bias Raka sebagai tanda ia menang mutlak.",
+      "thereforeReaction": "Bu Rohmah mengumumkan Raka bebas biaya tambahan karena kamar nol tujuh paling cocok ditempeli mesin pompa air baru tepat di balik tembok kasurnya; Raka menanyakan isi penuh pengumuman ke Dimas secara datar dan menutup dengan ironi kasur pijat refleksi gratis tiap jam tiga pagi."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "neighbor": "Fenrir",
+    "ibu": "Kore"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Babak 1 - In Medias Res & Setup Evaluasi Kosan (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "calm deadpan observational Indonesian young man, crisp staccato cadence",
+      "tempo": 1.32,
+      "text": "Kamis sore. Evaluasi kamar kos. Semalam Bu Rohmah kirim pengumuman di grup.",
+      "subtitle": "Kamis sore. Evaluasi kamar kos. Semalam Bu Rohmah kirim pengumuman di grup.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b02",
+      "role": "Babak 1 - Informasi Terpotong (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "calm confident Indonesian young man, crisp staccato narration",
+      "tempo": 1.34,
+      "text": "Penghuni kamar paling tenang, bulan depan bebas biaya tambahan. Itu cuma satu kalimat yang aku baca.",
+      "subtitle": "Penghuni kamar paling tenang, bulan depan bebas biaya tambahan. Itu cuma satu kalimat yang aku baca.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b03",
+      "role": "Babak 1 - Setup Persiapan Raka (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "matter-of-fact brisk Indonesian young man listing preparations calmly",
+      "tempo": 1.36,
+      "text": "Cup mie aku singkirin. Speaker aku matiin. Kipas aku turunin ke nomor satu. Kamar nol tujuh siap menang.",
+      "subtitle": "Cup mie aku singkirin. Speaker aku matiin. Kipas aku turunin ke nomor satu. Kamar nol tujuh siap menang.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b04",
+      "role": "Babak 1 - Clue 1 Peringatan Singkat Dimas",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "style": "casual flat Indonesian young man giving a brief sincere warning from doorway",
+      "tempo": 1.38,
+      "text": "Ka. Kipasnya kencengin aja. Biar ribut.",
+      "subtitle": "Ka. Kipasnya kencengin aja. Biar ribut.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b05",
+      "role": "Babak 1 - Salah Tafsir Clue 1 (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "dry smug Indonesian young man convinced his rival is scared, crisp staccato",
+      "tempo": 1.4,
+      "text": "Kamar sebelah mulai panik. Dia nyuruh aku bikin bising. Jelas saingan terberat mulai takut kalah.",
+      "subtitle": "Kamar sebelah mulai panik. Dia nyuruh aku bikin bising. Jelas saingan terberat mulai takut kalah.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b06",
+      "role": "Babak 2 - Clue 2 Satu Lorong Mendadak Ribut (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "observational deadpan Indonesian young man noting sudden hallway chaos",
+      "tempo": 1.32,
+      "text": "Jam lima sore, satu lorong mendadak ribut. Pintu dibanting. Ada yang nyetel musik kenceng banget.",
+      "subtitle": "Jam lima sore, satu lorong mendadak ribut. Pintu dibanting. Ada yang nyetel musik kenceng banget.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b07",
+      "role": "Babak 2 - Confirmation Bias Raka (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "calm quietly superior Indonesian young man, crisp staccato cadence",
+      "tempo": 1.34,
+      "text": "Mental satu lantai udah kena. Cuma kamar nol tujuh yang tetap tenang dan berkelas.",
+      "subtitle": "Mental satu lantai udah kena. Cuma kamar nol tujuh yang tetap tenang dan berkelas.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b08",
+      "role": "Babak 2 - Kedatangan Bu Rohmah (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "quiet focused Indonesian young man narrating landlady arrival, staccato",
+      "tempo": 1.36,
+      "text": "Jam setengah enam. Bu Rohmah berhenti di depan pintu. Bawa papan catatan.",
+      "subtitle": "Jam setengah enam. Bu Rohmah berhenti di depan pintu. Bawa papan catatan.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b09",
+      "role": "Babak 2 - Clue 3 Pujian Kuat Mental Bu Rohmah",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm flat deadpan Indonesian landlady quietly impressed while taking notes",
+      "tempo": 1.38,
+      "text": "Sunyi ya, Mas Raka. Bagus. Kuat mental.",
+      "subtitle": "Sunyi ya, Mas Raka. Bagus. Kuat mental.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b10",
+      "role": "Babak 2 - Salah Tafsir Clue 3 (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "proud understated deadpan Indonesian young man sure of victory, staccato",
+      "tempo": 1.4,
+      "text": "Kuat mental. Itu bukan kata sembarangan dari Ibu Kos. Itu pujian tertinggi. Menang mutlak.",
+      "subtitle": "Kuat mental. Itu bukan kata sembarangan dari Ibu Kos. Itu pujian tertinggi. Menang mutlak.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b11a",
+      "role": "Babak 3 - Harapan Palsu Bebas Biaya (False Relief)",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": [],
+      "style": "warm polite Indonesian landlady cheerfully announcing good news",
+      "tempo": 1.32,
+      "text": "Selamat ya, Mas Raka. Mulai bulan depan kamu resmi bebas biaya tambahan.",
+      "subtitle": "Selamat ya, Mas Raka. Mulai bulan depan kamu resmi bebas biaya tambahan.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b11b",
+      "role": "Babak 3 - Reverse-Meaning Twist Mesin Pompa",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": [
+        "plot_twist",
+        "irony"
+      ],
+      "style": "calm matter-of-fact deadpan Indonesian landlady delivering blunt practical reason",
+      "tempo": 1.34,
+      "text": "Karena besok pagi, mesin pompa air baru kita pasang nempel persis di balik tembok kasur kamar nol tujuh.",
+      "subtitle": "Karena besok pagi, mesin pompa air baru kita pasang nempel persis di balik tembok kasur kamar nol tujuh.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b12_pause",
+      "role": "Babak 3 - Jeda Hening Membeku",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "tags": [
+        "comedic_timing"
+      ],
+      "silenceDurationSec": 0.6,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    },
+    {
+      "id": "b13",
+      "role": "Babak 3 - Konfirmasi Clue 2 oleh Bu Rohmah",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "calm reassuring flat Indonesian landlady explaining simply",
+      "tempo": 1.36,
+      "text": "Kamar lain semua ngeluh berisik. Cuma kamar kamu yang tenang.",
+      "subtitle": "Kamar lain semua ngeluh berisik. Cuma kamar kamu yang tenang.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b14",
+      "role": "Babak 3 - Clue 4 Tepuk Tangan Dimas (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "dry flat Indonesian young man narrating quietly without panic",
+      "tempo": 1.38,
+      "text": "Dari lorong, Dimas tepuk tangan paling kenceng. Aku cuma nanya satu hal.",
+      "subtitle": "Dari lorong, Dimas tepuk tangan paling kenceng. Aku cuma nanya satu hal.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b15",
+      "role": "Babak 3 - Pertanyaan Tenang Raka ke Dimas",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "flat tired deadpan Indonesian young man asking one calm question",
+      "tempo": 1.4,
+      "text": "Dim. Pengumuman semalam bunyinya gimana, persisnya?",
+      "subtitle": "Dim. Pengumuman semalam bunyinya gimana, persisnya?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b16",
+      "role": "Babak 3 - Pembongkaran Informasi Terpotong oleh Dimas",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "style": "casual honest unbothered Indonesian young man answering simply",
+      "tempo": 1.32,
+      "text": "Panjang, Ka. Di bawahnya ada tulisan khusus yang mau ditempel pompa. Aku kira kamu baca.",
+      "subtitle": "Panjang, Ka. Di bawahnya ada tulisan khusus yang mau ditempel pompa. Aku kira kamu baca.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b18",
+      "role": "Babak 3 - Button Ending Kering Jam Tiga Pagi (VO)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "tags": [],
+      "style": "ultra-dry deadpan Indonesian young man, slow crisp staccato delivery",
+      "tempo": 1.32,
+      "text": "Bonusnya air kamar aku paling kenceng. Bener. Kasurnya juga ikut pijat refleksi. Gratis. Tiap jam tiga pagi.",
+      "subtitle": "Bonusnya air kamar aku paling kenceng. Bener. Kasurnya juga ikut pijat refleksi. Gratis. Tiap jam tiga pagi.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b19_hold",
+      "role": "Closing Hold & CTA",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "tags": [
+        "closing_cta"
+      ],
+      "silenceDurationSec": 2,
+      "text": "",
+      "subtitle": "",
+      "postPauseSec": 0
+    }
+  ]
+}

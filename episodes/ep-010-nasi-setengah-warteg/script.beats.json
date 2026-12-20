@@ -1,0 +1,142 @@
+{
+  "episodeId": "ep-010-nasi-setengah-warteg",
+  "title": "Nasi Setengah, Harga Utuh (Drama Warteg #04)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Raka memesan nasi setengah di warteg dengan harapan bayarnya lebih murah.",
+      "butMicroObstacle": "Ibu Warteg tetap menagih Rp15.000 dan men-skakmat usaha tawar Raka karena yang mahal adalah lauknya.",
+      "thereforeReaction": "Raka mengakui kekalahannya dengan pasrah lalu menyindir akan pesan nasi gunung besok ke kamera."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "ibu": "Kore"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Beat 1a - Kinetic Hook Suapan Terakhir",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "casual sighing inner thought of a young Indonesian man finishing his last bite at a warteg",
+      "tempo": 1.28,
+      "text": "Yah abis... dikit juga ya. Bayar dulu deh.",
+      "subtitle": "Yah abis... dikit juga ya. Bayar dulu deh.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b02",
+      "role": "Beat 1b - Raka Tanya Total Harga",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "casual cheerful young Indonesian man asking the warteg owner for the bill",
+      "tempo": 1.16,
+      "text": "Bu, jadi berapa?",
+      "subtitle": "Bu, jadi berapa?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b03",
+      "role": "Beat 2a - Ibu Warteg Sebut Harga Penuh",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "casual matter-of-fact middle-aged Indonesian warteg owner stating the price",
+      "tempo": 1.14,
+      "text": "Lima belas ribu, Mas.",
+      "subtitle": "Lima belas ribu, Mas.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b04",
+      "role": "Beat 2b - Instant Snap Raka Protes Kaget",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "panicked shocked fast protesting young Indonesian man",
+      "tempo": 1.18,
+      "text": "Kok harga penuh? Nasinya kan setengah!",
+      "subtitle": "Kok harga penuh? Nasinya kan setengah!",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b05",
+      "role": "Beat 3a - Ibu Warteg Jelaskan Logika Harga",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "calm matter-of-fact Indonesian warteg owner explaining food cost reality",
+      "tempo": 1.14,
+      "text": "Nasi cuma alas piring, Mas. Yang mahal itu lauknya.",
+      "subtitle": "Nasi cuma alas piring, Mas. Yang mahal itu lauknya.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b06",
+      "role": "Beat 3b - Raka Menawar Potongan Harga",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "pleading fast half-insistent young Indonesian man trying to bargain",
+      "tempo": 1.16,
+      "text": "Kan saya hematin beras, Bu... potong dua ribu lah?",
+      "subtitle": "Kan saya hematin beras, Bu... potong dua ribu lah?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b07",
+      "role": "Beat 3c - Skakmat Ibu Warteg",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "calm deadpan witty Indonesian warteg owner delivering a sharp comeback",
+      "tempo": 1.14,
+      "text": "Ibu nggak pelit nasi. Mas sendiri yang nolak kenyang.",
+      "subtitle": "Ibu nggak pelit nasi. Mas sendiri yang nolak kenyang.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b08",
+      "role": "Beat 4a - Raka Kalah Telak & Mengaku",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "nervous defeated young Indonesian man admitting defeat",
+      "tempo": 1.12,
+      "text": "Iya juga, sih...",
+      "subtitle": "Iya juga, sih...",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b09",
+      "role": "Beat 4b - Batin Raka Pasrah",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "sighing deadpan defeated inner thought of a young Indonesian man",
+      "tempo": 1.14,
+      "text": "Niat hemat uang... malah hemat kalori.",
+      "subtitle": "Niat hemat uang... malah hemat kalori.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b10",
+      "role": "Beat 4c - 4th Wall Lock Raka",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "deadpan dry sarcastic young Indonesian man speaking straight to the camera",
+      "tempo": 1.1,
+      "text": "Besok nasi gunung aja deh... harganya sama.",
+      "subtitle": "Besok nasi gunung aja deh... harganya sama.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b11",
+      "role": "Beat 4d - Closing 4th Wall Stare + CTA",
+      "speaker": "hero",
+      "deliveryType": "silent_action",
+      "tags": ["closing_cta"],
+      "durationSec": 1.1,
+      "text": "",
+      "subtitle": ""
+    }
+  ]
+}

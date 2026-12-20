@@ -1,0 +1,491 @@
+{
+  "stage_id": "kasir_minimarket",
+  "alias": "minimarket",
+  "label": "Kasir Minimarket (Indoor)",
+  "description": "Interior minimarket 360-derajat: meja kasir dengan POS/EDC/toples donasi, antrean di depan kulkas minuman berkaca, rak clutter belakang kasir, dan pintu kaca geser.",
+  "zones": [
+    {
+      "id": "zona_meja_kasir",
+      "scene": "kasir_minimarket",
+      "label": "Zona Meja Kasir",
+      "description": "Area transaksi utama: meja kasir, kasir di belakang meja, dan MC di depan meja.",
+      "bounds": {
+        "min": [
+          -1.5,
+          0,
+          -1.2
+        ],
+        "max": [
+          1.5,
+          2.2,
+          1.4
+        ]
+      }
+    },
+    {
+      "id": "zona_antrean",
+      "scene": "kasir_minimarket",
+      "label": "Zona Antrean",
+      "description": "Lorong antrean di belakang MC dengan jarak aman anti-clipping >= 1.5m dari MC.",
+      "bounds": {
+        "min": [
+          -1,
+          0,
+          2
+        ],
+        "max": [
+          1.5,
+          2.2,
+          3.7
+        ]
+      }
+    },
+    {
+      "id": "zona_rak_belakang_kasir",
+      "scene": "kasir_minimarket",
+      "label": "Zona Rak Belakang Kasir",
+      "description": "Dinding rak produk padat di belakang kasir (rokok/snack/minuman + label harga).",
+      "bounds": {
+        "min": [
+          -2,
+          0,
+          -2.2
+        ],
+        "max": [
+          1.8,
+          2.4,
+          -1.75
+        ]
+      }
+    },
+    {
+      "id": "zona_kulkas_minuman",
+      "scene": "kasir_minimarket",
+      "label": "Zona Kulkas Minuman",
+      "description": "Etalase kulkas minuman berkaca reflektif dengan lampu dalam lembut di belakang antrean & lorong kiri.",
+      "bounds": {
+        "min": [
+          -3.2,
+          0,
+          -1.4
+        ],
+        "max": [
+          1,
+          2.45,
+          4.2
+        ]
+      }
+    },
+    {
+      "id": "zona_pintu_kaca",
+      "scene": "kasir_minimarket",
+      "label": "Zona Pintu Kaca",
+      "description": "Pintu kaca geser otomatis minimarket beserta keset masuk/keluar.",
+      "bounds": {
+        "min": [
+          2,
+          0,
+          1.1
+        ],
+        "max": [
+          3.35,
+          2.5,
+          2.9
+        ]
+      }
+    }
+  ],
+  "character_slots": [
+    {
+      "slot_id": "depan_kasir",
+      "zone_id": "zona_meja_kasir",
+      "default_posture": "standing",
+      "position": [
+        0.04,
+        0,
+        0.92
+      ],
+      "rotation_y": 3.001592653589793,
+      "default_facing": "Menghadap meja kasir (-Z)",
+      "bounding_box": [
+        0.68,
+        1.89,
+        0.45
+      ],
+      "min_clearance_m": 0.45
+    },
+    {
+      "slot_id": "belakang_kasir",
+      "zone_id": "zona_meja_kasir",
+      "default_posture": "standing",
+      "position": [
+        -0.14,
+        0,
+        -0.84
+      ],
+      "rotation_y": 0.12,
+      "default_facing": "Menghadap pelanggan (+Z)",
+      "bounding_box": [
+        0.62,
+        1.62,
+        0.42
+      ],
+      "min_clearance_m": 0.4
+    },
+    {
+      "slot_id": "antrean_1",
+      "zone_id": "zona_antrean",
+      "default_posture": "standing",
+      "position": [
+        1.12,
+        0,
+        2.45
+      ],
+      "rotation_y": 3.2615926535897932,
+      "default_facing": "Menghadap ke arah kasir (-Z)",
+      "bounding_box": [
+        0.64,
+        1.75,
+        0.45
+      ],
+      "min_clearance_m": 0.75
+    },
+    {
+      "slot_id": "antrean_2",
+      "zone_id": "zona_antrean",
+      "default_posture": "standing",
+      "position": [
+        0.22,
+        0,
+        3.42
+      ],
+      "rotation_y": 3.041592653589793,
+      "default_facing": "Menghadap ke arah kasir (-Z)",
+      "bounding_box": [
+        0.6,
+        1.56,
+        0.45
+      ],
+      "min_clearance_m": 0.75
+    },
+    {
+      "slot_id": "pintu_dalam_keluar",
+      "zone_id": "zona_pintu_kaca",
+      "default_posture": "walking",
+      "position": [
+        2.15,
+        0,
+        2.02
+      ],
+      "rotation_y": 0.92,
+      "default_facing": "Menghadap pintu kaca keluar (+X)",
+      "bounding_box": [
+        0.68,
+        1.89,
+        0.45
+      ],
+      "min_clearance_m": 0.5
+    }
+  ],
+  "camera_roles": {
+    "establishing_wide": {
+      "role": "establishing_wide",
+      "preset": "wide_establish",
+      "alternates": [
+        "dolly_in_establish",
+        "wide_walk_out"
+      ],
+      "description": "Establishing kasir, meja transaksi, antrean, dan rak latar.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_medium": {
+      "role": "hero_medium",
+      "preset": "medium_hero",
+      "alternates": [
+        "over_shoulder_hp"
+      ],
+      "description": "Medium shot MC di depan meja kasir, menjaga ruang baca bibir meja & prop tangan.",
+      "safe_headroom_px": 280,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_closeup_tension": {
+      "role": "hero_closeup_tension",
+      "preset": "closeup_hero_sweat",
+      "alternates": [
+        "closeup_face_panic",
+        "dutch_tilt_chaos",
+        "ecu_hero_eyes",
+        "slow_zoom_in_eyes",
+        "dutch_tilt_qris"
+      ],
+      "description": "Close-up ekspresi tegang MC dengan headroom bersih di bawah kartu UI atas.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "counterpart_reaction": {
+      "role": "counterpart_reaction",
+      "preset": "kasir_deadpan",
+      "alternates": [
+        "ots_kasir_tight",
+        "kasir_push_in",
+        "low_angle_kasir",
+        "crash_zoom_kasir"
+      ],
+      "description": "Reaksi/dialog kasir dengan rak belakang padat clutter di background.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "pressure_group": {
+      "role": "pressure_group",
+      "preset": "queue_pressure",
+      "alternates": [
+        "whip_pan_queue",
+        "flash_queue_glare"
+      ],
+      "description": "Shot antrean di depan etalase kulkas minuman berkaca menyala.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "twist_reveal": {
+      "role": "twist_reveal",
+      "preset": "hero_gloom_freeze",
+      "alternates": [
+        "closeup_hero_sweat",
+        "wide_walk_out"
+      ],
+      "description": "Freeze komedi / pengungkapan reaksi di area kasir.",
+      "safe_headroom_px": 280,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    }
+  },
+  "prop_anchors": [
+    {
+      "anchor_id": "anchor_meja_tengah",
+      "zone_id": "zona_meja_kasir",
+      "tier": "hero",
+      "surface_slot": "counter_center",
+      "position": [
+        -0.02,
+        0.976,
+        -0.05
+      ],
+      "surface_height_y": 0.976,
+      "rotation_y": 0.08,
+      "bounding_box": [
+        0.24,
+        0.2,
+        0.24
+      ],
+      "min_clearance_m": 0.16,
+      "supported_props": [
+        "uang_2000",
+        "uang_tunai",
+        "minuman_kaleng",
+        "kopi",
+        "roti",
+        "cokelat",
+        "struk_kertas",
+        "kartu_member"
+      ],
+      "spatial_relation": "Di atas permukaan tengah meja kasir (y = 0.976m)."
+    },
+    {
+      "anchor_id": "anchor_meja_kiri",
+      "zone_id": "zona_meja_kasir",
+      "tier": "hero",
+      "surface_slot": "counter_left",
+      "position": [
+        -0.21,
+        0.976,
+        -0.02
+      ],
+      "surface_height_y": 0.976,
+      "rotation_y": 0.18,
+      "bounding_box": [
+        0.22,
+        0.2,
+        0.22
+      ],
+      "min_clearance_m": 0.16,
+      "supported_props": [
+        "uang_2000",
+        "uang_tunai",
+        "minuman_kaleng",
+        "kopi",
+        "roti",
+        "cokelat",
+        "struk_kertas",
+        "kartu_member"
+      ],
+      "spatial_relation": "Di atas meja kasir sisi kiri (area barang belanja MC)."
+    },
+    {
+      "anchor_id": "anchor_meja_kanan",
+      "zone_id": "zona_meja_kasir",
+      "tier": "hero",
+      "surface_slot": "counter_right",
+      "position": [
+        0.15,
+        0.976,
+        0
+      ],
+      "surface_height_y": 0.976,
+      "rotation_y": -0.22,
+      "bounding_box": [
+        0.22,
+        0.2,
+        0.22
+      ],
+      "min_clearance_m": 0.16,
+      "supported_props": [
+        "uang_2000",
+        "uang_tunai",
+        "minuman_kaleng",
+        "kopi",
+        "roti",
+        "cokelat",
+        "struk_kertas",
+        "kartu_member"
+      ],
+      "spatial_relation": "Di atas meja kasir sisi kanan (area uang kembalian / kantong)."
+    },
+    {
+      "anchor_id": "anchor_toples_donasi",
+      "zone_id": "zona_meja_kasir",
+      "tier": "hero",
+      "surface_slot": "counter_far_right",
+      "stage_state_key": "donationJar",
+      "position": [
+        0.34,
+        0.976,
+        -0.03
+      ],
+      "surface_height_y": 0.976,
+      "rotation_y": -0.28,
+      "bounding_box": [
+        0.2,
+        0.22,
+        0.18
+      ],
+      "min_clearance_m": 0.16,
+      "supported_props": [
+        "toples_donasi",
+        "uang_2000",
+        "struk_kertas"
+      ],
+      "spatial_relation": "Di atas meja kasir ujung kanan, jelas terlihat pada shot MC & Kasir."
+    },
+    {
+      "anchor_id": "anchor_pos_edc",
+      "zone_id": "zona_meja_kasir",
+      "tier": "contextual",
+      "position": [
+        -0.92,
+        0.976,
+        -0.15
+      ],
+      "surface_height_y": 0.976,
+      "rotation_y": 0.24,
+      "bounding_box": [
+        0.55,
+        0.36,
+        0.32
+      ],
+      "min_clearance_m": 0.2,
+      "supported_props": [],
+      "spatial_relation": "Di atas meja kasir sisi kiri-belakang (Monitor POS + Mesin EDC)."
+    },
+    {
+      "anchor_id": "anchor_kulkas_antrean",
+      "zone_id": "zona_kulkas_minuman",
+      "tier": "contextual",
+      "position": [
+        -0.65,
+        0,
+        4.02
+      ],
+      "surface_height_y": 0,
+      "rotation_y": 3.141592653589793,
+      "bounding_box": [
+        1.65,
+        2.38,
+        0.68
+      ],
+      "min_clearance_m": 0.45,
+      "supported_props": [],
+      "spatial_relation": "Menempel dinding belakang antrean di kiri-tengah, terbuka jelas di latar shot queue_pressure."
+    }
+  ],
+  "mood_presets": {
+    "bright_minimarket": {
+      "mood_id": "bright_minimarket",
+      "label": "Terang Minimarket Standar (5500K)",
+      "lighting_3point": "Key hangat-netral 1.65 + Hemisphere 0.72 + Rim separator 1.25",
+      "practical_lights": [
+        "neon_plafon_minimarket",
+        "cahaya_etalase_kulkas"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.22
+    },
+    "tense_dilemma": {
+      "mood_id": "tense_dilemma",
+      "label": "Dilema Tegang Fokus Kasir",
+      "lighting_3point": "Key sejuk 1.22 + Spotlight kasir 7.5 + Rim biru 1.35",
+      "practical_lights": [
+        "cahaya_etalase_kulkas_redup"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.42
+    },
+    "panic_peak": {
+      "mood_id": "panic_peak",
+      "label": "Puncak Panik Tanpa Flash Kasar",
+      "lighting_3point": "Key redup 1.08 + Rim koral lembut 1.50 + Fill terkontrol",
+      "practical_lights": [
+        "cahaya_etalase_kulkas_redup"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.46
+    },
+    "comedic_freeze": {
+      "mood_id": "comedic_freeze",
+      "label": "Deadpan Comedic Freeze",
+      "lighting_3point": "Key kontras sedang + Rim pemisah siluet",
+      "practical_lights": [
+        "neon_plafon_terkontrol"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.36
+    }
+  },
+  "supported_cameras": [
+    "wide_establish",
+    "dolly_in_establish",
+    "wide_walk_out",
+    "medium_hero",
+    "ots_kasir_tight",
+    "kasir_push_in",
+    "whip_pan_queue",
+    "closeup_hero_sweat",
+    "low_angle_kasir",
+    "ecu_hero_eyes",
+    "flash_queue_glare",
+    "crash_zoom_kasir",
+    "hero_gloom_freeze",
+    "dutch_tilt_qris",
+    "closeup_face_panic",
+    "slow_zoom_in_eyes",
+    "over_shoulder_hp",
+    "kasir_deadpan",
+    "queue_pressure",
+    "dutch_tilt_chaos"
+  ]
+}

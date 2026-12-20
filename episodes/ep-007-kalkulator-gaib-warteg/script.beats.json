@@ -1,0 +1,109 @@
+{
+  "episodeId": "ep-007-kalkulator-gaib-warteg",
+  "title": "Kalkulator Gaib (Drama Warteg #01)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "defaultVoices": {
+    "hero": "Puck",
+    "neighbor": "Fenrir",
+    "ibu": "Aoede"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Beat 1 - Face-First Hook & Setup Menu Eksplisit (Mas Sebelah)",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "style": "casual relaxed young Indonesian male customer listing his warteg dishes and asking the bill",
+      "tempo": 1.24,
+      "text": "Bu, nasi, ayam, orek, es teh. Berapa?",
+      "subtitle": "Bu, nasi, ayam, orek, es teh. Berapa?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b02",
+      "role": "Beat 2 - Ibu Warteg Menyebut Harga Patokan Rp15.000",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm casual friendly middle-aged Indonesian warteg owner answering effortlessly",
+      "tempo": 1.18,
+      "text": "Lima belas ribu, Mas.",
+      "subtitle": "Lima belas ribu, Mas.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b03",
+      "role": "Beat 3 - Raka Lega Lauk Persis Sama (Raka Inner POV)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "fast relieved happy inner thought of a young Indonesian man noticing his plate matches",
+      "tempo": 1.24,
+      "text": "Mantap, lauk gue persis sama. Aman lah lima belas ribu.",
+      "subtitle": "Mantap, lauk gue persis sama. Aman lah lima belas ribu.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b04",
+      "role": "Beat 4 - Ibu Warteg Menanyakan Menu Raka",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "polite conversational middle-aged Indonesian warteg owner asking what the customer ate",
+      "tempo": 1.2,
+      "text": "Masnya pakai apa aja?",
+      "subtitle": "Masnya pakai apa aja?",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b05",
+      "role": "Beat 5 - Raka Menyebut Menu Sama Persis (Raka Spoken)",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "confident cheerful young Indonesian man listing the exact same dishes clearly",
+      "tempo": 1.22,
+      "text": "Sama persis, Bu. Nasi, ayam, orek, es teh.",
+      "subtitle": "Sama persis, Bu. Nasi, ayam, orek, es teh.",
+      "postPauseSec": 0.0
+    },
+    {
+      "id": "b06",
+      "role": "Beat 6 - Ibu Warteg Menyebut Total Rp27.000 Tanpa Dosa",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "calm deadpan smiling middle-aged Indonesian warteg owner stating a surprisingly high total",
+      "tempo": 1.12,
+      "text": "Dua puluh tujuh ribu, Mas.",
+      "subtitle": "Dua puluh tujuh ribu, Mas.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b07",
+      "role": "Beat 7 - Raka Syok Kena Kalkulator Gaib (Raka Inner)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "fast shocked bewildered inner thought of a young Indonesian man stunned by the price difference",
+      "tempo": 1.26,
+      "text": "Hah?! Lauknya sama persis, bedanya di mana?!",
+      "subtitle": "Hah?! Lauknya sama persis, bedanya di mana?!",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b08",
+      "role": "Beat 8 - Breaking the 4th Wall Punchline (Raka 4th Wall)",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "flat deadpan resigned young Indonesian man asking the audience dryly",
+      "tempo": 1.18,
+      "text": "Serius nanya... rumus harga warteg tuh pakai ilmu apa sih?",
+      "subtitle": "Serius nanya... rumus harga warteg tuh pakai ilmu apa sih?",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b09",
+      "role": "Beat 9 - Fourth Wall Stare & CTA Komentar (2.0s)",
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "text": "",
+      "silenceDurationSec": 2.0,
+      "postPauseSec": 0.0
+    }
+  ]
+}

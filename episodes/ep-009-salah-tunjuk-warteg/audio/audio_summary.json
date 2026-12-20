@@ -1,0 +1,107 @@
+{
+  "episodeId": "ep-009-salah-tunjuk-warteg",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "totalDurationSec": 23.072,
+  "withinSweetSpot": true,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 0,
+      "durationSec": 1.45,
+      "postPauseSec": 0.06,
+      "subtitle": "Bu, nasi sama yang itu, ya."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 1.51,
+      "durationSec": 2.297,
+      "postPauseSec": 0.06,
+      "subtitle": "Orek tempe doang. Aman lah, lima belas ribu masih cukup."
+    },
+    {
+      "id": "b03",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 3.867,
+      "durationSec": 3.257,
+      "postPauseSec": 0.08,
+      "subtitle": "Siap! Rendangnya satu, kuahnya dibanyakin ya, Mas!"
+    },
+    {
+      "id": "b04",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 7.204,
+      "durationSec": 2.459,
+      "postPauseSec": 0.06,
+      "subtitle": "Hah?! Rendang?! Aku kan nunjuk orek di sebelahnya!"
+    },
+    {
+      "id": "b05",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 9.723,
+      "durationSec": 1.938,
+      "postPauseSec": 0.08,
+      "subtitle": "Dua puluh delapan ribu, Mas. Pas ya?"
+    },
+    {
+      "id": "b06",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 11.741,
+      "durationSec": 2.036,
+      "postPauseSec": 0.5,
+      "subtitle": "I-iya, Bu... mantap."
+    },
+    {
+      "id": "b07",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 14.277,
+      "durationSec": 3.86,
+      "postPauseSec": 0.08,
+      "subtitle": "Mau batalin nggak enak... tapi dompetku yang nangis."
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 18.217,
+      "durationSec": 3.875,
+      "postPauseSec": 0.06,
+      "subtitle": "Kaca warteg tuh emang miring... biar harga ikut meleset ya?"
+    },
+    {
+      "id": "b09",
+      "speaker": null,
+      "deliveryType": "silent_action",
+      "lipSync": false,
+      "audioEffect": "none",
+      "startSec": 22.152,
+      "durationSec": 0.8,
+      "postPauseSec": 0.12,
+      "subtitle": ""
+    }
+  ]
+}

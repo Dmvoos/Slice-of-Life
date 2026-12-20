@@ -1,0 +1,133 @@
+{
+  "episodeId": "ep-008-stiker-cash-only-warteg",
+  "title": "Jebakan Stiker Cash Only (Drama Warteg #02)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Raka selesai makan di warteg dan mau langsung bayar scan QRIS pakai HP.",
+      "butMicroObstacle": "Ibu Warteg cuma terima cash (stiker CASH ONLY), di tas selempang Raka cuma ada HP/saldo digital, transfer ditolak, dan ATM terdekat berjarak dua kilometer.",
+      "thereforeReaction": "Raka pasrah menatap kamera menyindir hidup cashless lalu membuktikan stiker CASH ONLY di etalase."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "neighbor": "Fenrir",
+    "ibu": "Aoede"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Beat 1 - Hook Tajam Face-First Raka",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "relaxed confident wry inner thought of a young Indonesian man realizing his cashless mistake at a warteg",
+      "tempo": 1.15,
+      "text": "Kesalahan fatal anak cashless: makan dulu di warteg, baru nyari QRIS.",
+      "subtitle": "Kesalahan fatal anak cashless: makan dulu di warteg, baru nyari QRIS.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b02",
+      "role": "Beat 2a - Raka Tanya Total dan Ajukan QRIS",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "cheerful casual young Indonesian man asking the warteg owner for the bill while holding his phone",
+      "tempo": 1.16,
+      "text": "Bu, jadi berapa? Saya scan QRIS ya.",
+      "subtitle": "Bu, jadi berapa? Saya scan QRIS ya.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b03",
+      "role": "Beat 2b - False Relief Rp15.000 lalu Subversion Cash Only",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist"],
+      "style": "warm casual middle-aged Indonesian warteg owner stating the price politely then casually dropping the cash-only rule",
+      "tempo": 1.14,
+      "text": "Lima belas ribu, Mas... tapi cuma terima cash.",
+      "subtitle": "Lima belas ribu, Mas... tapi cuma terima cash.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b04",
+      "role": "Beat 3a - Eskalasi 1 Cek Tas Selempang dan HP (Raka Inner)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "shocked sweating fast inner thought of a young Indonesian man checking his sling bag and finding only his phone",
+      "tempo": 1.16,
+      "text": "Hah?! Di tas cuma ada HP sama saldo digital doang lagi!",
+      "subtitle": "Hah?! Di tas cuma ada HP sama saldo digital doang lagi!",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b05",
+      "role": "Beat 3b - Usaha Negosiasi Transfer Rekening",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "hopeful awkward pleading young Indonesian man asking if bank transfer is allowed",
+      "tempo": 1.16,
+      "text": "Transfer aja boleh nggak, Bu?",
+      "subtitle": "Transfer aja boleh nggak, Bu?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b06",
+      "role": "Beat 3c - Ibu Warteg Menolak Datar",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "calm deadpan polite middle-aged Indonesian warteg owner refusing transfers flatly",
+      "tempo": 1.14,
+      "text": "Nggak bisa, Mas. Cash only.",
+      "subtitle": "Nggak bisa, Mas. Cash only.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b07",
+      "role": "Beat 4a - Eskalasi 2 Solusi Nekat Nitip HP Lari ke ATM",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "panicked desperate fast young Indonesian man offering to leave his phone as collateral to run to an ATM",
+      "tempo": 1.18,
+      "text": "Saya nitip HP dulu buat lari ke ATM ya, Bu?",
+      "subtitle": "Saya nitip HP dulu buat lari ke ATM ya, Bu?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b08",
+      "role": "Beat 4b - Punchline Dingin Ibu Warteg Soal Jarak ATM",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "style": "flat deadpan calm middle-aged Indonesian warteg owner casually stating the ATM is two kilometers away",
+      "tempo": 1.1,
+      "text": "ATM-nya dua kilometer, Mas.",
+      "subtitle": "ATM-nya dua kilometer, Mas.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b09",
+      "role": "Beat 5a - 4th Wall Break dan Visual Proof Stiker Cash Only",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "tired resigned deadpan young Indonesian man speaking directly to the camera with dry irony",
+      "tempo": 1.12,
+      "text": "Yang bilang hidup cashless itu gampang... belum pernah diuji stiker ini.",
+      "subtitle": "Yang bilang hidup cashless itu gampang... belum pernah diuji stiker ini.",
+      "postPauseSec": 0.04
+    },
+    {
+      "id": "b10",
+      "role": "Beat 5b - Tail Rapat 1.1s & CTA Komentar",
+      "speaker": null,
+      "deliveryType": "raka_fourth_wall",
+      "tags": ["closing_cta"],
+      "text": "",
+      "silenceDurationSec": 1.1,
+      "postPauseSec": 0.0
+    }
+  ]
+}

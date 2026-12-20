@@ -1,0 +1,270 @@
+{
+  "stage_id": "luar_minimarket",
+  "alias": "parkiran",
+  "label": "Luar Minimarket & Parkiran (Outdoor)",
+  "description": "Area depan toko luar ruangan: pintu kaca geser otomatis, kanopi 3-stripe, trotoar, barisan motor matic di marka parkir, papan berdiri \"PARKIR GRATIS\", dan slot Tukang Parkir.",
+  "zones": [
+    {
+      "id": "zona_kanopi_trotoar",
+      "scene": "luar_minimarket",
+      "label": "Zona Kanopi & Trotoar Depan",
+      "description": "Area pintu kaca depan, kanopi 3-stripe minimarket, dan trotoar keramik depan toko.",
+      "bounds": {
+        "min": [
+          -3.6,
+          0,
+          -1.5
+        ],
+        "max": [
+          3.6,
+          3.2,
+          1.8
+        ]
+      }
+    },
+    {
+      "id": "zona_parkir_motor",
+      "scene": "luar_minimarket",
+      "label": "Zona Parkir Motor",
+      "description": "Aspal parkir dengan garis marka putih, stopper ban, dan deretan motor matic di kiri-belakang MC.",
+      "bounds": {
+        "min": [
+          -4.2,
+          -0.02,
+          -0.6
+        ],
+        "max": [
+          0.4,
+          1.4,
+          2.2
+        ]
+      }
+    },
+    {
+      "id": "zona_papan_parkir",
+      "scene": "luar_minimarket",
+      "label": "Zona Papan \"PARKIR GRATIS\" & Tukang Parkir",
+      "description": "Area kanan depan trotoar/tepi parkir tempat papan \"PARKIR GRATIS\" dan slot Tukang Parkir berada.",
+      "bounds": {
+        "min": [
+          0.9,
+          0,
+          0.3
+        ],
+        "max": [
+          2.8,
+          2.2,
+          2.1
+        ]
+      }
+    }
+  ],
+  "character_slots": [
+    {
+      "slot_id": "pintu_luar",
+      "zone_id": "zona_kanopi_trotoar",
+      "default_posture": "walking",
+      "position": [
+        0,
+        0,
+        -0.58
+      ],
+      "rotation_y": 0.08,
+      "default_facing": "Keluar pintu menuju trotoar (+Z)",
+      "bounding_box": [
+        0.68,
+        1.89,
+        0.45
+      ],
+      "min_clearance_m": 0.45
+    },
+    {
+      "slot_id": "trotoar_tengah",
+      "zone_id": "zona_kanopi_trotoar",
+      "default_posture": "standing",
+      "position": [
+        0.24,
+        0,
+        1.02
+      ],
+      "rotation_y": 0.12,
+      "default_facing": "Menghadap kamera (+Z)",
+      "bounding_box": [
+        0.68,
+        1.89,
+        0.45
+      ],
+      "min_clearance_m": 0.6
+    },
+    {
+      "slot_id": "area_tukang_parkir",
+      "zone_id": "zona_papan_parkir",
+      "default_posture": "standing",
+      "position": [
+        1.74,
+        0,
+        1.06
+      ],
+      "rotation_y": -0.26,
+      "default_facing": "Menghadap MC & area motor (-X/+Z)",
+      "bounding_box": [
+        0.64,
+        1.72,
+        0.45
+      ],
+      "min_clearance_m": 0.55
+    }
+  ],
+  "camera_roles": {
+    "establishing_wide": {
+      "role": "establishing_wide",
+      "preset": "outdoor_wide_exit",
+      "alternates": [
+        "outdoor_exit_walk"
+      ],
+      "description": "Wide shot trotoar keluar pintu dengan deretan motor di latar belakang.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_medium": {
+      "role": "hero_medium",
+      "preset": "outdoor_punchline_shock",
+      "alternates": [
+        "outdoor_wide_exit"
+      ],
+      "description": "Medium shot MC di depan toko dan motor merah.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_closeup_tension": {
+      "role": "hero_closeup_tension",
+      "preset": "hero_gloom_freeze",
+      "alternates": [
+        "macro_insert_hp",
+        "outdoor_punchline_shock"
+      ],
+      "description": "Close-up/medium reaksi pasrah MC di parkiran.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "counterpart_reaction": {
+      "role": "counterpart_reaction",
+      "preset": "outdoor_phone_green",
+      "alternates": [
+        "outdoor_parkir_gratis"
+      ],
+      "description": "Reaksi eksternal di area luar toko.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "pressure_group": {
+      "role": "pressure_group",
+      "preset": "outdoor_phone_pov_pullback",
+      "alternates": [
+        "outdoor_wide_exit"
+      ],
+      "description": "Pull-back memperlihatkan lingkungan parkir di belakang MC.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "twist_reveal": {
+      "role": "twist_reveal",
+      "preset": "outdoor_parkir_gratis",
+      "alternates": [
+        "outdoor_wide_exit"
+      ],
+      "description": "Reveal papan \"PARKIR GRATIS\" lengkap + Tukang Parkir + MC tanpa saling menutupi.",
+      "safe_headroom_px": 272,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    }
+  },
+  "prop_anchors": [
+    {
+      "anchor_id": "anchor_motor_utama",
+      "zone_id": "zona_parkir_motor",
+      "tier": "contextual",
+      "position": [
+        -1.18,
+        -0.02,
+        0.18
+      ],
+      "surface_height_y": -0.02,
+      "rotation_y": 0.25,
+      "bounding_box": [
+        0.66,
+        1.15,
+        1.25
+      ],
+      "min_clearance_m": 0.55,
+      "supported_props": [
+        "kunci_motor",
+        "kantong_belanja_kecil"
+      ],
+      "spatial_relation": "Di petak parkir paling kanan (belakang-kiri MC), aman dari tangan MC."
+    },
+    {
+      "anchor_id": "anchor_papan_parkir_gratis",
+      "zone_id": "zona_papan_parkir",
+      "tier": "hero",
+      "stage_state_key": "parkingSignVisible",
+      "position": [
+        1.18,
+        0,
+        0.88
+      ],
+      "surface_height_y": 0,
+      "rotation_y": -0.14,
+      "bounding_box": [
+        0.62,
+        1.25,
+        0.42
+      ],
+      "min_clearance_m": 0.4,
+      "supported_props": [
+        "peluit_parkir",
+        "kunci_dan_kantong",
+        "dompet_kosong"
+      ],
+      "spatial_relation": "Berdiri kokoh di trotoar kanan depan toko dengan jarak aman dari bahu MC."
+    }
+  ],
+  "mood_presets": {
+    "outdoor_parking": {
+      "mood_id": "outdoor_parking",
+      "label": "Outdoor Parkiran Hangat & Langit Gradasi",
+      "lighting_3point": "Key matahari sore hangat + Hemisphere langit/aspal + bayangan aspal tegas",
+      "practical_lights": [
+        "lampu_soffit_kanopi",
+        "pantulan_kaca_toko"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.22
+    },
+    "comedic_freeze": {
+      "mood_id": "comedic_freeze",
+      "label": "Comedic Freeze Outdoor",
+      "lighting_3point": "Key netral-dingin kontras sedang untuk punchline freeze",
+      "practical_lights": [
+        "lampu_soffit_kanopi"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.36
+    }
+  },
+  "supported_cameras": [
+    "outdoor_wide_exit",
+    "outdoor_parkir_gratis",
+    "outdoor_exit_walk",
+    "macro_insert_hp",
+    "outdoor_phone_pov_pullback",
+    "outdoor_phone_green",
+    "outdoor_punchline_shock",
+    "hero_gloom_freeze"
+  ]
+}

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slice of Life 3D — Local Stage Studio Viewer (Kamar Kosan Golden Hour)</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html,
+      body,
+      #root {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0d1016;
+        color: #f1f5f9;
+        font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .viewer-root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at 38% 30%, #1c1917 0%, #0b0e14 80%);
+      }
+
+      .stage-viewport {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transition: width 0.25s ease, height 0.25s ease, border-radius 0.25s ease;
+      }
+      .stage-viewport.vertical-frame {
+        height: min(94vh, 980px);
+        aspect-ratio: 9 / 16;
+        width: auto;
+        border-radius: 22px;
+        overflow: hidden;
+        border: 2px solid rgba(255, 196, 120, 0.42);
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.08);
+      }
+
+      /* Safe Zone Overlay */
+      .safezone-overlay {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 10;
+      }
+      .safezone-overlay .sz-top {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 14%;
+        background: rgba(239, 68, 68, 0.14);
+        border-bottom: 1.5px dashed rgba(248, 113, 113, 0.85);
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        padding-bottom: 6px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #fecaca;
+      }
+      .safezone-overlay .sz-subtitle {
+        position: absolute;
+        top: 60%;
+        left: 7%;
+        right: 14%;
+        height: 8%;
+        background: rgba(16, 185, 129, 0.16);
+        border: 1.5px dashed rgba(52, 211, 153, 0.9);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: 700;
+        color: #a7f3d0;
+      }
+      .safezone-overlay .sz-bottom {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 30%;
+        background: rgba(239, 68, 68, 0.12);
+        border-top: 1.5px dashed rgba(248, 113, 113, 0.8);
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 8px;
+        font-size: 11px;
+        font-weight: 700;
+        color: #fecaca;
+      }
+      .safezone-overlay .sz-right-bar {
+        position: absolute;
+        right: 0;
+        top: 38%;
+        bottom: 30%;
+        width: 12%;
+        background: rgba(245, 158, 11, 0.14);
+        border-left: 1.5px dashed rgba(251, 191, 36, 0.8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: 800;
+        color: #fde68a;
+      }
+
+      /* Top-Left Studio Badge */
+      .top-badge {
+        position: fixed;
+        top: 16px;
+        left: 16px;
+        z-index: 20;
+        background: rgba(15, 20, 30, 0.78);
+        backdrop-filter: blur(14px);
+        border: 1px solid rgba(255, 255, 255, 0.11);
+        border-radius: 14px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+      }
+      .badge-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+      .pulse-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #ffb259;
+        box-shadow: 0 0 10px #ff9f43;
+      }
+      .badge-pill {
+        font-size: 10px;
+        font-weight: 800;
+        background: rgba(255, 178, 89, 0.18);
+        color: #ffd194;
+        border: 1px solid rgba(255, 178, 89, 0.35);
+        padding: 2px 7px;
+        border-radius: 99px;
+      }
+      .badge-sub {
+        margin-top: 5px;
+        font-size: 11px;
+        color: #94a3b8;
+      }
+      .badge-sub code {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 1px 5px;
+        border-radius: 4px;
+        color: #e2e8f0;
+      }
+
+      /* Toggle Button */
+      .hud-toggle-btn {
+        position: fixed;
+        top: 16px;
+        right: 16px;
+        z-index: 30;
+        background: rgba(15, 20, 30, 0.84);
+        backdrop-filter: blur(12px);
+        color: #f8fafc;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 10px;
+        padding: 8px 13px;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.15s ease, border-color 0.15s ease;
+      }
+      .hud-toggle-btn:hover {
+        background: rgba(30, 41, 59, 0.92);
+        border-color: rgba(255, 184, 102, 0.55);
+      }
+
+      /* Right Glassmorphism Studio Inspector Panel */
+      .inspector-panel {
+        position: fixed;
+        top: 58px;
+        right: 16px;
+        bottom: 16px;
+        width: 312px;
+        z-index: 25;
+        background: rgba(13, 18, 28, 0.82);
+        backdrop-filter: blur(18px);
+        border: 1px solid rgba(255, 255, 255, 0.11);
+        border-radius: 16px;
+        padding: 14px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        box-shadow: 0 20px 54px rgba(0, 0, 0, 0.52);
+      }
+      .inspector-panel::-webkit-scrollbar {
+        width: 5px;
+      }
+      .inspector-panel::-webkit-scrollbar-thumb {
+        background: rgba(148, 163, 184, 0.3);
+        border-radius: 99px;
+      }
+
+      .panel-section {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      }
+      .panel-section:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+      .section-label {
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.09em;
+        color: #94a3b8;
+      }
+
+      .btn-row {
+        display: flex;
+        gap: 6px;
+      }
+      .btn-row.wrap {
+        flex-wrap: wrap;
+      }
+      .chip-btn {
+        flex: 1;
+        min-width: 72px;
+        padding: 7px 8px;
+        font-size: 11.5px;
+        font-weight: 700;
+        color: #cbd5e1;
+        background: rgba(30, 41, 59, 0.65);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .chip-btn:hover {
+        background: rgba(51, 65, 85, 0.85);
+        color: #ffffff;
+      }
+      .chip-btn.active {
+        background: linear-gradient(135deg, #d97706, #ea580c);
+        color: #fffdf7;
+        border-color: rgba(253, 186, 116, 0.7);
+        box-shadow: 0 4px 14px rgba(234, 88, 12, 0.35);
+      }
+
+      .mood-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+      }
+      .mood-btn {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        padding: 7px 9px;
+        font-size: 11px;
+        font-weight: 700;
+        color: #cbd5e1;
+        background: rgba(30, 41, 59, 0.55);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 8px;
+        cursor: pointer;
+        text-align: left;
+      }
+      .mood-btn.active {
+        background: rgba(255, 178, 89, 0.16);
+        border-color: #ffb259;
+        color: #fff7ed;
+      }
+      .mood-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        flex-shrink: 0;
+      }
+
+      .cam-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+      }
+      .cam-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        padding: 7px 9px;
+        background: rgba(30, 41, 59, 0.55);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 8px;
+        color: #e2e8f0;
+        cursor: pointer;
+        transition: all 0.14s ease;
+      }
+      .cam-btn:hover {
+        background: rgba(51, 65, 85, 0.8);
+      }
+      .cam-btn.active {
+        background: rgba(56, 189, 248, 0.18);
+        border-color: #38bdf8;
+      }
+      .cam-name {
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .cam-tag {
+        font-size: 9.5px;
+        color: #94a3b8;
+        font-weight: 600;
+      }
+
+      .toggle-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        margin-top: 2px;
+      }
+      .toggle-btn {
+        padding: 7px 8px;
+        font-size: 11px;
+        font-weight: 700;
+        color: #94a3b8;
+        background: rgba(15, 23, 42, 0.7);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      .toggle-btn.on {
+        color: #a7f3d0;
+        background: rgba(16, 185, 129, 0.14);
+        border-color: rgba(52, 211, 153, 0.45);
+      }
+
+      .readout-box {
+        font-family: 'Cascadia Code', Consolas, monospace;
+        font-size: 11px;
+        background: rgba(2, 6, 23, 0.72);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 8px;
+        padding: 8px 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        color: #e2e8f0;
+      }
+      .readout-box span {
+        color: #fbbf24;
+        font-weight: 700;
+        margin-right: 6px;
+      }
+
+      .copy-btn {
+        padding: 8px 10px;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 196, 120, 0.4);
+        background: rgba(255, 178, 89, 0.14);
+        color: #fde68a;
+        font-size: 11.5px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .copy-btn:hover {
+        background: rgba(255, 178, 89, 0.24);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Classic IIFE bundle: works directly via file:// double-click AND local HTTP server! -->
+    <script src="./stage_viewer/viewer.bundle.js"></script>
+  </body>
+</html>

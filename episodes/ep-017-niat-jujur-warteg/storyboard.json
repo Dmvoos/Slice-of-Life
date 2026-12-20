@@ -1,0 +1,767 @@
+{
+  "episodeId": "ep-017-niat-jujur-warteg",
+  "title": "Niat Jujur Salah Hitung di Warteg (Drama Warteg #07)",
+  "deliveryMode": "pure_diegetic",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Selesai makan di warteg dengan uang pas Rp15.000 di meja, Raka dengan jujur meluruskan tagihan Ibu Warteg yang salah hitung terlalu murah di angka Rp12.000 karena Raka juga mengambil telur balado.",
+      "butMicroObstacle": "Lewat misdirection lapis pertama, Ibu Warteg memuji kejujuran Raka lalu langsung menaikkan total jadi Rp18.000 yang melebihi uangnya; lalu lewat misdirection lapis kedua, Mas Sebelah yang sok membantu malah ikut membocorkan kerupuk dua dan es teh manis sehingga total melonjak ke Rp25.000.",
+      "thereforeReaction": "Raka panik menyerah mengaku uangnya cuma Rp15.000 dan minta batal jujur, lalu Ibu Warteg menutup secara deadpan dengan callback 'khusus anak jujur' menyuruh Raka bayar Rp15.000 dulu dan meninggalkan KTP-nya."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "scene": "stage_warteg",
+  "bgm": {
+    "track": "minimarket_lo_fi",
+    "volume": 0.14
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "name": "Raka",
+      "variant": "hero_raka_v2",
+      "slot": "slot_hero_sit",
+      "accessories": ["wristwatch", "sling_bag"]
+    },
+    {
+      "id": "neighbor",
+      "name": "Mas Sebelah",
+      "variant": "pekerja_kantor",
+      "slot": "slot_neighbor_sit",
+      "accessories": ["lanyard"]
+    },
+    {
+      "id": "ibu",
+      "name": "Ibu Warteg",
+      "variant": "ibu_warteg",
+      "slot": "slot_ibu_warteg",
+      "accessories": ["warteg_apron"]
+    }
+  ],
+  "initialActors": {
+    "hero": {
+      "pose": "tolak_halus",
+      "posture": "sitting",
+      "acting": "none",
+      "prop": "none",
+      "lookAtCamera": false,
+      "visible": true,
+      "face": {
+        "eyes": "happy_arc",
+        "brows": "raised",
+        "mouth": "auto_lipsync",
+        "fx": "none"
+      }
+    },
+    "neighbor": {
+      "pose": "idle",
+      "posture": "sitting",
+      "acting": "lean_in_curious",
+      "prop": "none",
+      "lookAtCamera": false,
+      "visible": true,
+      "face": {
+        "eyes": "neutral",
+        "brows": "raised",
+        "mouth": "closed_neutral",
+        "fx": "none"
+      }
+    },
+    "ibu": {
+      "pose": "idle",
+      "posture": "standing",
+      "acting": "none",
+      "prop": "none",
+      "lookAtCamera": false,
+      "visible": true,
+      "face": {
+        "eyes": "neutral",
+        "brows": "neutral",
+        "mouth": "closed_neutral",
+        "fx": "none"
+      }
+    }
+  },
+  "initialStageState": {
+    "cashOnlySign": false,
+    "surfaceProps": [
+      { "slot": "table_hero_plate", "prop": "piring_nasi_lauk", "scale": 1.08, "offset": [-0.04, 0, 0.04] },
+      { "slot": "table_hero_drink", "prop": "es_teh_manis", "scale": 1.15, "offset": [0.02, 0, -0.04] },
+      { "slot": "table_hero_cash", "prop": "uang_15000", "scale": 1.65, "rotationY": -0.52, "offset": [-0.04, 0, -0.32] },
+      { "slot": "table_center_kerupuk", "prop": "toples_kerupuk", "scale": 1.18, "offset": [0.04, 0, 0.16] },
+      { "slot": "table_neighbor_plate", "prop": "piring_nasi_lauk" },
+      { "slot": "table_neighbor_drink", "prop": "es_teh_manis", "scale": 1.15 }
+    ]
+  },
+  "beats": {
+    "b01": {
+      "camera": "warteg_hook_pullout",
+      "cameraOverride": {
+        "position": [-2.42, 1.72, -1.44],
+        "lookAt": [-0.44, 1.14, 0.54],
+        "dollyEndPosition": [-2.88, 1.76, -1.86],
+        "dollyEndLookAt": [-0.44, 1.14, 0.54],
+        "fov": 33,
+        "fovEnd": 39,
+        "snapDurationSec": 0.3,
+        "postSnapCreep": 0.02,
+        "easing": "outExpo"
+      },
+      "lighting": "warm_warteg",
+      "bgmTrack": "minimarket_lo_fi",
+      "hookBanner": "NIAT JUJUR DI WARTEG, MALAH RUGI?!",
+      "hideActors": ["neighbor"],
+      "actors": {
+        "hero": {
+          "visible": true,
+          "pose": "tolak_halus",
+          "posture": "sitting",
+          "acting": "none",
+          "face": {
+            "eyes": "happy_arc",
+            "brows": "raised",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "whoosh_fast", "atOffsetSec": 0.0, "volume": 0.42 },
+        { "id": "pop_ui", "atOffsetSec": 0.05, "volume": 0.48 }
+      ]
+    },
+    "b02a": {
+      "tags": ["false_relief"],
+      "camera": "warteg_ibu_reaction",
+      "cameraOverride": {
+        "position": [-1.56, 1.5, 1.12],
+        "lookAt": [0.05, 1.48, -1.36],
+        "dollyEndPosition": [-1.46, 1.5, 1.0],
+        "dollyEndLookAt": [0.05, 1.48, -1.36],
+        "fov": 38,
+        "fovEnd": 36.5,
+        "easing": "outCubic"
+      },
+      "lighting": "warm_warteg",
+      "actors": {
+        "ibu": {
+          "visible": true,
+          "pose": "tolak_halus",
+          "posture": "standing",
+          "acting": "nod_awkward",
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "raised",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "smug_lean",
+          "face": {
+            "eyes": "sparkle_hope",
+            "brows": "smug_arch",
+            "mouth": "smirk_pede",
+            "fx": "sparkle_aura"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "chime_relief", "atOffsetSec": 0.08, "volume": 0.42 }
+      ]
+    },
+    "b02b": {
+      "tags": ["plot_twist", "visual_payoff"],
+      "transition": "whip_pan",
+      "camera": "warteg_ibu_reaction_tight",
+      "cameraOverride": {
+        "position": [-1.28, 1.46, 0.78],
+        "lookAt": [0.05, 1.42, -1.36],
+        "dollyEndPosition": [-1.2, 1.46, 0.68],
+        "dollyEndLookAt": [0.05, 1.42, -1.36],
+        "fov": 33,
+        "fovEnd": 31.5,
+        "easing": "outExpo"
+      },
+      "lighting": "tense_dilemma",
+      "actors": {
+        "ibu": {
+          "visible": true,
+          "pose": "tangan_di_pinggang",
+          "posture": "standing",
+          "acting": "none",
+          "face": {
+            "eyes": "deadpan",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "error_beep", "atOffsetSec": -0.2, "volume": 0.65 },
+        { "id": "whip_pan", "atOffsetSec": 0.0, "volume": 0.46 }
+      ]
+    },
+    "b03_shock": {
+      "camera": "warteg_hero_panic_dutch",
+      "cameraOverride": {
+        "position": [-2.74, 1.48, -1.62],
+        "lookAt": [-0.42, 1.32, 0.82],
+        "dollyEndPosition": [-2.68, 1.47, -1.56],
+        "dollyEndLookAt": [-0.42, 1.32, 0.82],
+        "fov": 36,
+        "fovEnd": 35,
+        "rollRad": 0.055,
+        "easing": "outExpo"
+      },
+      "lighting": "tense_dilemma",
+      "bgmTrack": "tension_drone",
+      "hideActors": ["neighbor"],
+      "actors": {
+        "hero": {
+          "visible": true,
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "shock_recoil",
+          "face": {
+            "eyes": "panic_wide",
+            "brows": "worried",
+            "mouth": "open_gasp",
+            "fx": "sweat_drop"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "thud_soft", "atOffsetSec": 0.02, "volume": 0.48 }
+      ]
+    },
+    "b03": {
+      "camera": "warteg_table_money_reveal",
+      "cameraOverride": {
+        "position": [-2.36, 2.08, -1.28],
+        "lookAt": [-0.42, 1.06, 0.34],
+        "dollyEndPosition": [-2.24, 2.02, -1.16],
+        "dollyEndLookAt": [-0.42, 1.06, 0.34],
+        "fov": 45,
+        "fovEnd": 43,
+        "easing": "outCubic"
+      },
+      "lighting": "tense_dilemma",
+      "hideActors": ["neighbor"],
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "theme": "light",
+        "header": "MODAL RAKA",
+        "lines": [
+          "Uang di Meja: Rp15.000",
+          "Koreksi Ibu: Rp18.000"
+        ]
+      },
+      "actors": {
+        "hero": {
+          "visible": true,
+          "pose": "sopan_buru_buru",
+          "posture": "sitting",
+          "acting": "plead_hands",
+          "face": {
+            "eyes": "pleading",
+            "brows": "worried",
+            "mouth": "auto_lipsync",
+            "fx": "sweat_drop"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "pop_ui", "atOffsetSec": 0.05, "volume": 0.44 }
+      ]
+    },
+    "b04": {
+      "camera": "warteg_bench_two_shot",
+      "cameraOverride": {
+        "position": [2.76, 1.76, -1.52],
+        "lookAt": [0.16, 1.2, 0.74],
+        "dollyEndPosition": [2.62, 1.74, -1.4],
+        "dollyEndLookAt": [0.16, 1.2, 0.74],
+        "fov": 50,
+        "fovEnd": 48,
+        "easing": "outCubic"
+      },
+      "lighting": "warm_warteg",
+      "uiOverlay": { "type": "none" },
+      "actors": {
+        "neighbor": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "smug_lean",
+          "headYawRad": -0.55,
+          "face": {
+            "eyes": "happy_arc",
+            "brows": "smug_arch",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "lean_in_curious",
+          "face": {
+            "eyes": "neutral",
+            "brows": "raised",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "pop_ui", "atOffsetSec": 0.06, "volume": 0.36 }
+      ]
+    },
+    "b05": {
+      "camera": "warteg_hero_orbit_smug",
+      "cameraOverride": {
+        "position": [-2.78, 1.5, -1.72],
+        "lookAt": [-0.42, 1.32, 0.82],
+        "dollyEndPosition": [-2.68, 1.49, -1.62],
+        "dollyEndLookAt": [-0.42, 1.32, 0.82],
+        "orbitDeg": -9,
+        "fov": 34,
+        "fovEnd": 32,
+        "easing": "outCubic"
+      },
+      "lighting": "warm_warteg",
+      "hideActors": ["neighbor"],
+      "actors": {
+        "hero": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "lean_in_curious",
+          "face": {
+            "eyes": "sparkle_hope",
+            "brows": "raised",
+            "mouth": "auto_lipsync",
+            "fx": "sparkle_aura"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "chime_relief", "atOffsetSec": 0.06, "volume": 0.44 }
+      ]
+    },
+    "b06a": {
+      "tags": ["false_relief"],
+      "camera": "warteg_neighbor_reaction",
+      "cameraOverride": {
+        "position": [2.78, 1.66, -1.42],
+        "lookAt": [0.22, 1.18, 0.74],
+        "dollyEndPosition": [2.66, 1.65, -1.32],
+        "dollyEndLookAt": [0.22, 1.18, 0.74],
+        "fov": 48.5,
+        "fovEnd": 47,
+        "easing": "outCubic"
+      },
+      "lighting": "warm_warteg",
+      "actors": {
+        "neighbor": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "lean_in_curious",
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "worried",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "nod_awkward",
+          "face": {
+            "eyes": "sparkle_hope",
+            "brows": "raised",
+            "mouth": "awkward_grin",
+            "fx": "sparkle_aura"
+          }
+        }
+      },
+      "sfx": []
+    },
+    "b06b": {
+      "tags": ["plot_twist", "visual_payoff"],
+      "transition": "whip_pan",
+      "camera": "warteg_wide_establish",
+      "cameraOverride": {
+        "position": [2.88, 1.84, -1.62],
+        "lookAt": [0.12, 1.1, 0.52],
+        "dollyEndPosition": [2.72, 1.81, -1.48],
+        "dollyEndLookAt": [0.12, 1.1, 0.52],
+        "fov": 50,
+        "fovEnd": 48,
+        "easing": "outExpo"
+      },
+      "lighting": "panic_peak",
+      "bgmTrack": "epic_panic",
+      "actors": {
+        "neighbor": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "smug_lean",
+          "face": {
+            "eyes": "happy_arc",
+            "brows": "raised",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "visible": true,
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "double_take",
+          "face": {
+            "eyes": "shocked_dots",
+            "brows": "worried",
+            "mouth": "jaw_drop",
+            "fx": "sweat_flood"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "error_beep", "atOffsetSec": -0.2, "volume": 0.68 },
+        { "id": "whip_pan", "atOffsetSec": 0.0, "volume": 0.48 }
+      ]
+    },
+    "b07": {
+      "camera": "warteg_ibu_skakmat_low",
+      "cameraOverride": {
+        "position": [-1.46, 1.4, 0.98],
+        "lookAt": [0.05, 1.66, -1.36],
+        "dollyEndPosition": [-1.38, 1.41, 0.86],
+        "dollyEndLookAt": [0.05, 1.66, -1.36],
+        "fov": 38.5,
+        "fovEnd": 37,
+        "easing": "outCubic"
+      },
+      "lighting": "panic_peak",
+      "uiOverlay": {
+        "type": "glass_overthinking_card",
+        "theme": "danger",
+        "header": "HARGA KEJUJURAN",
+        "lines": [
+          "Awal: Rp12.000",
+          "Jujur: Rp18.000",
+          "Dibantu: Rp25.000"
+        ]
+      },
+      "actors": {
+        "ibu": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "shrug_helpless",
+          "face": {
+            "eyes": "deadpan",
+            "brows": "skeptic_right",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "visible": true,
+          "pose": "dilema_tegang",
+          "posture": "sitting",
+          "acting": "plead_hands",
+          "face": {
+            "eyes": "pleading",
+            "brows": "worried",
+            "mouth": "jaw_drop",
+            "fx": "sweat_flood"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "vine_boom", "atOffsetSec": 0.08, "volume": 0.6 }
+      ]
+    },
+    "b08": {
+      "shots": [
+        {
+          "idSuffix": "_a",
+          "durationSec": 1.3,
+          "camera": "warteg_vertigo_panic",
+          "cameraOverride": {
+            "position": [-2.42, 1.5, -1.32],
+            "lookAt": [-0.42, 1.38, 0.82],
+            "dollyEndPosition": [-2.96, 1.52, -1.86],
+            "dollyEndLookAt": [-0.42, 1.38, 0.82],
+            "fov": 45,
+            "fovEnd": 36,
+            "rollRad": 0.035,
+            "easing": "outCubic"
+          },
+          "lighting": "panic_peak",
+          "hideActors": ["neighbor"],
+          "uiOverlay": { "type": "none" },
+          "subtitle": "Bu, uangku cuma lima belas ribu...",
+          "actors": {
+            "hero": {
+              "visible": true,
+              "pose": "dilema_tegang",
+              "posture": "sitting",
+              "acting": "plead_hands",
+              "face": {
+                "eyes": "pleading",
+                "brows": "worried",
+                "mouth": "auto_lipsync",
+                "fx": "sweat_flood"
+              }
+            },
+            "ibu": {
+              "visible": true,
+              "pose": "idle",
+              "posture": "standing",
+              "acting": "none",
+              "face": {
+                "eyes": "deadpan",
+                "brows": "flat",
+                "mouth": "closed_neutral",
+                "fx": "none"
+              }
+            }
+          },
+          "sfx": [
+            { "id": "heartbeat_loud", "atOffsetSec": 0.04, "volume": 0.54 }
+          ]
+        },
+        {
+          "idSuffix": "_b",
+          "camera": "warteg_hero_medium",
+          "cameraOverride": {
+            "position": [-2.78, 1.66, -1.68],
+            "lookAt": [-0.42, 1.3, 0.68],
+            "dollyEndPosition": [-2.66, 1.64, -1.56],
+            "dollyEndLookAt": [-0.42, 1.3, 0.68],
+            "fov": 38,
+            "fovEnd": 36,
+            "easing": "outCubic"
+          },
+          "lighting": "tense_dilemma",
+          "hideActors": ["neighbor"],
+          "subtitle": "nggak jadi jujur aja boleh?",
+          "actors": {
+            "hero": {
+              "visible": true,
+              "pose": "sopan_buru_buru",
+              "posture": "sitting",
+              "acting": "plead_hands",
+              "face": {
+                "eyes": "pleading",
+                "brows": "worried",
+                "mouth": "auto_lipsync",
+                "fx": "sweat_flood"
+              }
+            }
+          },
+          "sfx": []
+        }
+      ]
+    },
+    "b09a": {
+      "camera": "warteg_ibu_reaction",
+      "cameraOverride": {
+        "position": [-1.52, 1.48, 1.04],
+        "lookAt": [0.05, 1.42, -1.36],
+        "dollyEndPosition": [-1.44, 1.48, 0.96],
+        "dollyEndLookAt": [0.05, 1.42, -1.36],
+        "fov": 36,
+        "fovEnd": 35,
+        "easing": "outCubic"
+      },
+      "lighting": "warm_warteg",
+      "uiOverlay": { "type": "none" },
+      "actors": {
+        "ibu": {
+          "visible": true,
+          "pose": "tolak_halus",
+          "posture": "standing",
+          "acting": "none",
+          "face": {
+            "eyes": "awkward_smile",
+            "brows": "neutral",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "lean_in_curious",
+          "face": {
+            "eyes": "sparkle_hope",
+            "brows": "raised",
+            "mouth": "awkward_grin",
+            "fx": "sparkle_aura"
+          }
+        }
+      },
+      "sfx": [
+        { "id": "chime_relief", "atOffsetSec": 0.08, "volume": 0.42 }
+      ]
+    },
+    "b09_react": {
+      "tags": ["comedic_timing", "false_relief"],
+      "camera": "warteg_hero_closeup",
+      "cameraOverride": {
+        "position": [-2.94, 1.5, -1.86],
+        "lookAt": [-0.42, 1.32, 0.82],
+        "dollyEndPosition": [-2.82, 1.49, -1.74],
+        "dollyEndLookAt": [-0.42, 1.32, 0.82],
+        "fov": 34,
+        "fovEnd": 32.5,
+        "easing": "outCubic"
+      },
+      "lighting": "warm_warteg",
+      "hideActors": ["neighbor"],
+      "actors": {
+        "hero": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "lean_in_curious",
+          "face": {
+            "eyes": "sparkle_hope",
+            "brows": "raised",
+            "mouth": "awkward_grin",
+            "fx": "sparkle_aura"
+          }
+        },
+        "ibu": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "standing",
+          "acting": "none",
+          "face": {
+            "eyes": "deadpan",
+            "brows": "smug_arch",
+            "mouth": "closed_neutral",
+            "fx": "none"
+          }
+        }
+      },
+      "sfx": []
+    },
+    "b09b": {
+      "tags": ["irony", "visual_payoff"],
+      "transition": "hard_cut",
+      "camera": "warteg_ibu_reaction_tight",
+      "cameraOverride": {
+        "position": [-1.28, 1.46, 0.78],
+        "lookAt": [0.05, 1.38, -1.36],
+        "dollyEndPosition": [-1.2, 1.46, 0.68],
+        "dollyEndLookAt": [0.05, 1.38, -1.36],
+        "fov": 33,
+        "fovEnd": 31.5,
+        "easing": "outCubic"
+      },
+      "lighting": "comedic_freeze",
+      "bgmTrack": "none",
+      "actors": {
+        "ibu": {
+          "visible": true,
+          "pose": "tangan_di_pinggang",
+          "posture": "standing",
+          "acting": "none",
+          "face": {
+            "eyes": "deadpan",
+            "brows": "smug_arch",
+            "mouth": "auto_lipsync",
+            "fx": "none"
+          }
+        },
+        "hero": {
+          "visible": true,
+          "pose": "idle",
+          "posture": "sitting",
+          "acting": "none",
+          "lookAtCamera": false,
+          "face": {
+            "eyes": "blank_void",
+            "brows": "flat",
+            "mouth": "flat_line",
+            "fx": "dark_gloom",
+            "autoBlink": false
+          }
+        }
+      },
+      "sfx": [
+        { "id": "vine_boom", "atOffsetSec": -0.2, "volume": 0.42 }
+      ],
+      "holdTail": {
+        "id": "b10_hold",
+        "durationSec": 2.0,
+        "tags": ["closing_cta"],
+        "deliveryType": "silent_action",
+        "camera": "warteg_hero_defeat_high",
+        "cameraOverride": {
+          "position": [-3.02, 1.84, -1.92],
+          "lookAt": [-0.42, 1.38, 0.82],
+          "dollyEndPosition": [-2.94, 1.82, -1.84],
+          "dollyEndLookAt": [-0.42, 1.38, 0.82],
+          "fov": 36,
+          "fovEnd": 34.8,
+          "easing": "inOutSine"
+        },
+        "lighting": "comedic_freeze",
+        "bgmTrack": "none",
+        "hideActors": ["neighbor"],
+        "actors": {
+          "hero": {
+            "visible": true,
+            "pose": "idle",
+            "posture": "sitting",
+            "acting": "none",
+            "lookAtCamera": false,
+            "headPitchRad": 0.42,
+            "face": {
+              "eyes": "blank_void",
+              "brows": "flat",
+              "mouth": "flat_line",
+              "fx": "dark_gloom",
+              "autoBlink": false
+            }
+          },
+          "ibu": {
+            "visible": true,
+            "pose": "idle",
+            "posture": "standing",
+            "acting": "none",
+            "face": {
+              "eyes": "deadpan",
+              "brows": "neutral",
+              "mouth": "closed_neutral",
+              "fx": "none"
+            }
+          }
+        },
+        "sfx": [
+          { "id": "crickets_awkward", "atOffsetSec": 0.05, "volume": 0.68 }
+        ]
+      }
+    }
+  }
+}

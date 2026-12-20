@@ -1,0 +1,9 @@
+node_modules/
+.env
+out/
+public/episodes/
+.remotion-tmp/
+hasil/
+*.mp4
+*.png
+!assets/**/*.png

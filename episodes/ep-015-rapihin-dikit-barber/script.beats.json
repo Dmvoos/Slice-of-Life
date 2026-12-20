@@ -1,0 +1,122 @@
+{
+  "episodeId": "ep-015-rapihin-dikit-barber",
+  "title": "Definisi \"Rapihin Dikit\" (Drama Barbershop #01)",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "abtGate": {
+    "inMediasRes0to3s": true,
+    "abtStructure": {
+      "andSituationDesire": "Raka duduk di kursi barbershop dan secara jelas meminta potongan rapihin dikit: samping tipisin tipis, bagian atas jangan disentuh.",
+      "butMicroObstacle": "Mas Barber mengiyakan dengan sangat yakin, tetapi suara mesin cukur panjang terdengar tepat di atas ubun-ubun dengan dalih diratain sekalian biar seimbang.",
+      "thereforeReaction": "Saat cermin diangkat rambut Raka sudah berubah menjadi cepak 04 dan dua antrean di belakang menahan tawa; Raka pasrah menatap kamera mempertanyakan ukuran rapihin dikit di barbershop."
+    },
+    "ironyOrOpenEnding": true,
+    "noPreachyMoral": true
+  },
+  "defaultVoices": {
+    "hero": "Puck",
+    "barber": "Charon"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "role": "Face-First Hook & Request Eksplisit Rapihin Dikit",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "polite confident smiling young Indonesian man sitting in a barbershop chair giving clear haircut instructions",
+      "tempo": 1.38,
+      "text": "Mas, rapihin dikit aja ya. Samping tipisin tipis, atasnya jangan disentuh.",
+      "subtitle": "Mas, rapihin dikit aja ya. Samping tipisin tipis, atasnya jangan disentuh.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b02",
+      "role": "False Comfort - Mas Barber Mengiyakan Super Yakin",
+      "speaker": "barber",
+      "deliveryType": "counterpart_spoken",
+      "style": "warm calm confident Indonesian barber reassuring the customer casually",
+      "tempo": 1.28,
+      "text": "Siap, Mas. Paham banget. Cuma dirapihin dikit.",
+      "subtitle": "Siap, Mas. Paham banget. Cuma dirapihin dikit.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b03",
+      "role": "Ekspektasi Pede Raka (Sparkle Hope)",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "brisk upbeat cheerful fast inner thought of a young Indonesian man feeling relieved about his haircut, speak briskly without long pauses",
+      "tempo": 1.44,
+      "text": "Nah, enak nih tukang cukurnya nyambung. Aman lah rambut andalanku.",
+      "subtitle": "Nah, enak nih tukang cukurnya nyambung. Aman lah rambut andalanku.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b04",
+      "role": "Anomali Bunyi Clipper Panjang di Atas Kepala",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "suddenly alarmed fast panicked inner thought of a young Indonesian man hearing hair clippers buzzing on top of his head",
+      "tempo": 1.32,
+      "text": "Tunggu... kok suara mesin cukurnya panjang banget di atas ubun-ubun?!",
+      "subtitle": "Tunggu... kok suara mesin cukurnya panjang banget di atas ubun-ubun?!",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b05",
+      "role": "Usaha Protes Canggung Raka",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "style": "nervous pleading hesitant young Indonesian man nervously asking the barber while getting a haircut",
+      "tempo": 1.24,
+      "text": "Mas... bagian atas aman, kan?",
+      "subtitle": "Mas... bagian atas aman, kan?",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b06",
+      "role": "Skakmat Tanpa Dosa Mas Barber",
+      "speaker": "barber",
+      "deliveryType": "counterpart_spoken",
+      "style": "brisk casual matter-of-fact deadpan Indonesian barber explaining quickly why he shaved the top even, speak at normal-fast conversational pace without long pauses",
+      "tempo": 1.38,
+      "text": "Aman, Mas. Tadi agak miring dikit... jadi saya ratain sekalian biar seimbang.",
+      "subtitle": "Aman, Mas. Tadi agak miring dikit... jadi saya ratain sekalian biar seimbang.",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b07",
+      "role": "Plot Twist - Reveal Cermin & Rambut Cepak 3D",
+      "speaker": "barber",
+      "deliveryType": "counterpart_spoken",
+      "tags": ["plot_twist"],
+      "style": "proud cheerful Indonesian barber happily presenting the finished haircut with a mirror",
+      "tempo": 1.28,
+      "text": "Nah, udah selesai! Coba lihat hasilnya, Mas.",
+      "subtitle": "Nah, udah selesai! Coba lihat hasilnya, Mas.",
+      "postPauseSec": 0.06
+    },
+    {
+      "id": "b08",
+      "role": "Bukti Katalog 01 vs 04 & Reaksi Antrean",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "style": "shocked incredulous fast inner thought of a young Indonesian man seeing his buzzcut",
+      "tempo": 1.38,
+      "text": "Lah?! Minta nomor satu, jadinya malah nomor empat cepak begini?!",
+      "subtitle": "Lah?! Minta nomor satu, jadinya malah nomor empat cepak begini?!",
+      "postPauseSec": 0.08
+    },
+    {
+      "id": "b09",
+      "role": "4th Wall Lock Punchline (Blank Void + Cepak)",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "style": "crisp dry deadpan brisk young Indonesian man speaking straight to the camera with comedic disbelief, no long trailing pause",
+      "tempo": 1.38,
+      "text": "Serius nanya... ukuran rapihin dikit di barbershop tuh sebenarnya berapa senti sih?",
+      "subtitle": "Serius nanya... ukuran rapihin dikit di barbershop tuh sebenarnya berapa senti sih?",
+      "postPauseSec": 0.04
+    }
+  ]
+}

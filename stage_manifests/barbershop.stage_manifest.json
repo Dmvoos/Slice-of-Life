@@ -1,0 +1,468 @@
+{
+  "stage_id": "barbershop",
+  "alias": "barbershop",
+  "label": "Barbershop Abang Jaya — Lokal Terang & Pop (Indoor 360° + Storefront)",
+  "description": "Studio barbershop lokal terang berstandar next-gen PBR 360°: dinding keramik subway putih-krem dengan aksen teal-merah, etalase kaca depan jalanan cerah + barber pole berputar + pintu kaca beranimasi, 2 kursi cukur hidrolik proper, cermin backlit LED besar, troli alat cukur anti-floating, poster Katalog Gaya Rambut, papan Daftar Harga upsell, kipas dinding, dan bangku antrean sudut.",
+  "zones": [
+    {
+      "id": "zone_barber_chair",
+      "scene": "barbershop",
+      "label": "Zona Kursi Cukur Utama & Troli Alat",
+      "description": "Kursi cukur hidrolik #1 (seat y=0.31m), posisi berdiri Mas Tukang Cukur, dan troli alat cukur 3 tingkat (top y=0.78m).",
+      "bounds": {
+        "min": [
+          -1.75,
+          0,
+          -1.55
+        ],
+        "max": [
+          1.35,
+          3.2,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "zone_barber_waiting",
+      "scene": "barbershop",
+      "label": "Zona Bangku Antrean & Papan Daftar Harga",
+      "description": "Bangku tunggu kulit karamel bentuk L (2 slot pelanggan antre), papan Daftar Harga & Add-On upsell, jam dinding, dan kipas dinding.",
+      "bounds": {
+        "min": [
+          1.15,
+          0,
+          -2.75
+        ],
+        "max": [
+          3.15,
+          3.2,
+          0.75
+        ]
+      }
+    },
+    {
+      "id": "zone_barber_storefront",
+      "scene": "barbershop",
+      "label": "Zona Etalase Kaca Depan, Barber Pole & Pintu Masuk",
+      "description": "Jendela kaca besar menghadap jalanan cerah, barber pole 3D berputar, dan pintu kaca beranimasi (doorState).",
+      "bounds": {
+        "min": [
+          -3.15,
+          0,
+          -2.55
+        ],
+        "max": [
+          -1.45,
+          3.2,
+          2.25
+        ]
+      }
+    },
+    {
+      "id": "zone_barber_mirror",
+      "scene": "barbershop",
+      "label": "Zona Cermin Backlit LED & Konsol Depan",
+      "description": "Cermin barbershop lebar dengan backlight LED hangat, meja konsol depan (top y=0.80m), handuk, dan toples Barbicide.",
+      "bounds": {
+        "min": [
+          -2.25,
+          0,
+          2.15
+        ],
+        "max": [
+          2.25,
+          3.2,
+          3.55
+        ]
+      }
+    }
+  ],
+  "character_slots": [
+    {
+      "slot_id": "kursi_barber",
+      "zone_id": "zone_barber_chair",
+      "default_posture": "sitting",
+      "position": [
+        -0.18,
+        0,
+        -0.42
+      ],
+      "rotation_y": -0.1,
+      "default_facing": "Duduk di kursi cukur hidrolik utama (memakai barber_cape) menghadap cermin (+Z)",
+      "bounding_box": [
+        0.68,
+        1.55,
+        0.66
+      ],
+      "min_clearance_m": 0.55
+    },
+    {
+      "slot_id": "samping_kursi_barber",
+      "zone_id": "zone_barber_chair",
+      "default_posture": "standing",
+      "position": [
+        0.66,
+        0,
+        -0.96
+      ],
+      "rotation_y": -0.24,
+      "default_facing": "Mas Tukang Cukur berdiri di samping belakang kursi cukur utama",
+      "bounding_box": [
+        0.64,
+        1.78,
+        0.48
+      ],
+      "min_clearance_m": 0.55
+    },
+    {
+      "slot_id": "sofa_tunggu_barber",
+      "zone_id": "zone_barber_waiting",
+      "default_posture": "sitting",
+      "position": [
+        1.88,
+        0,
+        -2.02
+      ],
+      "rotation_y": -0.45,
+      "default_facing": "Pelanggan antre #1 duduk di bangku tunggu sudut kanan-belakang",
+      "bounding_box": [
+        0.66,
+        1.54,
+        0.62
+      ],
+      "min_clearance_m": 0.55
+    },
+    {
+      "slot_id": "sofa_tunggu_barber_2",
+      "zone_id": "zone_barber_waiting",
+      "default_posture": "sitting",
+      "position": [
+        2.36,
+        0,
+        -0.96
+      ],
+      "rotation_y": -1.35,
+      "default_facing": "Pelanggan antre #2 duduk di bangku tunggu sisi timur menghadap kursi cukur",
+      "bounding_box": [
+        0.66,
+        1.54,
+        0.62
+      ],
+      "min_clearance_m": 0.55
+    },
+    {
+      "slot_id": "pintu_barber",
+      "zone_id": "zone_barber_storefront",
+      "default_posture": "standing",
+      "position": [
+        -2.05,
+        0,
+        1.15
+      ],
+      "rotation_y": 1.25,
+      "default_facing": "Pelanggan berdiri masuk di depan pintu kaca etalase barat",
+      "bounding_box": [
+        0.64,
+        1.74,
+        0.48
+      ],
+      "min_clearance_m": 0.55
+    }
+  ],
+  "camera_roles": {
+    "establishing_wide": {
+      "role": "establishing_wide",
+      "preset": "barber_wide_establish",
+      "alternates": [
+        "barber_two_shot_chair"
+      ],
+      "description": "Wide diorama cerah Barbershop Abang Jaya: Raka di kursi cukur, Mas Barber, troli alat, kaca depan jalanan, papan nama, katalog, dan bangku antrean.",
+      "safe_headroom_px": 340,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_medium": {
+      "role": "hero_medium",
+      "preset": "barber_mirror_ots",
+      "alternates": [
+        "barber_two_shot_chair",
+        "barber_hero_orbit_smug",
+        "barber_hair_tilt_reveal",
+        "barber_ots_barber_to_hero",
+        "barber_trolley_macro"
+      ],
+      "description": "Medium 3/4 Mirror-POV wajah Raka berkain cukur dengan tepi troli di FG serta Mas Barber & interior terang di BG.",
+      "safe_headroom_px": 350,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "hero_closeup_tension": {
+      "role": "hero_closeup_tension",
+      "preset": "barber_closeup_hero",
+      "alternates": [
+        "barber_hook_pullout",
+        "barber_hero_panic_dutch",
+        "barber_vertigo_panic",
+        "barber_hair_tilt_reveal"
+      ],
+      "description": "Close-up ekspresif Raka duduk di kursi cukur dengan headroom UI aman >= 350px.",
+      "safe_headroom_px": 360,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "counterpart_reaction": {
+      "role": "counterpart_reaction",
+      "preset": "barber_closeup_npc",
+      "alternates": [
+        "barber_barber_skakmat_low",
+        "barber_two_shot_chair",
+        "barber_catalog_reveal",
+        "barber_pricelist_shock"
+      ],
+      "description": "Close-up reaksi deadpan Mas Tukang Cukur berlatar keramik subway terang & rak pomade.",
+      "safe_headroom_px": 350,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "pressure_group": {
+      "role": "pressure_group",
+      "preset": "barber_waiting_pressure",
+      "alternates": [
+        "barber_wide_establish",
+        "barber_pricelist_shock"
+      ],
+      "description": "Tekanan sosial 2 pelanggan antrean duduk di bangku kulit di bawah papan Daftar Harga.",
+      "safe_headroom_px": 340,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    },
+    "twist_reveal": {
+      "role": "twist_reveal",
+      "preset": "barber_punchline_reveal",
+      "alternates": [
+        "barber_fourth_wall_snap",
+        "barber_hair_tilt_reveal",
+        "barber_pricelist_shock",
+        "barber_catalog_reveal",
+        "barber_two_shot_chair"
+      ],
+      "description": "4th-wall deadpan stare Raka lurus ke lensa kamera di kursi cukur dengan push-in halus.",
+      "safe_headroom_px": 360,
+      "occluder_free": true,
+      "uses_camera_shake": false
+    }
+  },
+  "prop_anchors": [
+    {
+      "anchor_id": "anchor_barber_trolley_left",
+      "zone_id": "zone_barber_chair",
+      "tier": "hero",
+      "surface_slot": "barber_trolley_left",
+      "position": [
+        -1.34,
+        0.78,
+        -0.42
+      ],
+      "surface_height_y": 0.78,
+      "rotation_y": 0.16,
+      "bounding_box": [
+        0.16,
+        0.18,
+        0.16
+      ],
+      "min_clearance_m": 0.1,
+      "supported_props": [
+        "spray_bottle",
+        "barber_comb",
+        "barber_scissors",
+        "hair_clipper",
+        "smartphone_qris"
+      ],
+      "spatial_relation": "Slot kiri baki atas troli alat cukur (y=0.780m)."
+    },
+    {
+      "anchor_id": "anchor_barber_trolley_center",
+      "zone_id": "zone_barber_chair",
+      "tier": "hero",
+      "surface_slot": "barber_trolley_center",
+      "position": [
+        -1.24,
+        0.78,
+        -0.58
+      ],
+      "surface_height_y": 0.78,
+      "rotation_y": 0.08,
+      "bounding_box": [
+        0.18,
+        0.16,
+        0.18
+      ],
+      "min_clearance_m": 0.1,
+      "supported_props": [
+        "hair_clipper",
+        "barber_scissors",
+        "hand_mirror",
+        "uang_tunai",
+        "dompet_kosong"
+      ],
+      "spatial_relation": "Slot tengah baki atas troli alat cukur (y=0.780m)."
+    },
+    {
+      "anchor_id": "anchor_barber_trolley_right",
+      "zone_id": "zone_barber_chair",
+      "tier": "hero",
+      "surface_slot": "barber_trolley_right",
+      "position": [
+        -1.14,
+        0.78,
+        -0.74
+      ],
+      "surface_height_y": 0.78,
+      "rotation_y": -0.12,
+      "bounding_box": [
+        0.16,
+        0.16,
+        0.16
+      ],
+      "min_clearance_m": 0.1,
+      "supported_props": [
+        "barber_comb",
+        "spray_bottle",
+        "struk_kertas",
+        "smartphone_error"
+      ],
+      "spatial_relation": "Slot kanan baki atas troli alat cukur (y=0.780m)."
+    },
+    {
+      "anchor_id": "anchor_barber_console_center",
+      "zone_id": "zone_barber_mirror",
+      "tier": "hero",
+      "surface_slot": "barber_console_center",
+      "position": [
+        -0.18,
+        0.8,
+        2.98
+      ],
+      "surface_height_y": 0.8,
+      "rotation_y": 3.141592653589793,
+      "bounding_box": [
+        0.24,
+        0.16,
+        0.2
+      ],
+      "min_clearance_m": 0.12,
+      "supported_props": [
+        "hand_mirror",
+        "hair_clipper",
+        "mesin_edc",
+        "smartphone_qris",
+        "uang_tunai"
+      ],
+      "spatial_relation": "Slot tengah meja konsol di bawah cermin backlit depan (y=0.800m)."
+    },
+    {
+      "anchor_id": "anchor_barber_pricelist",
+      "zone_id": "zone_barber_waiting",
+      "tier": "contextual",
+      "position": [
+        3.08,
+        1.98,
+        -0.82
+      ],
+      "surface_height_y": 1.4,
+      "rotation_y": -1.5707963267948966,
+      "bounding_box": [
+        0.06,
+        1.16,
+        1.48
+      ],
+      "min_clearance_m": 0.2,
+      "supported_props": [],
+      "spatial_relation": "Papan Daftar Harga & Add-On upsell di dinding timur di atas bangku antrean."
+    },
+    {
+      "anchor_id": "anchor_barber_catalog",
+      "zone_id": "zone_barber_chair",
+      "tier": "contextual",
+      "position": [
+        -0.22,
+        1.72,
+        -2.78
+      ],
+      "surface_height_y": 1.24,
+      "rotation_y": 0,
+      "bounding_box": [
+        1.18,
+        0.98,
+        0.05
+      ],
+      "min_clearance_m": 0.2,
+      "supported_props": [],
+      "spatial_relation": "Poster Katalog Gaya Rambut (01 Rapihin Dikit — 04 Cepak ABRI) di dinding belakang."
+    }
+  ],
+  "mood_presets": {
+    "warm_barbershop": {
+      "mood_id": "warm_barbershop",
+      "label": "Terang Cerah Barbershop Lokal (Bright Feed Pop Default)",
+      "lighting_3point": "Sinar matahari jendela kaca depan + softbox LED plafon salon terang + rim langit sejuk + cahaya hangat cermin backlit",
+      "practical_lights": [
+        "lampu_plafon_led_barber",
+        "lampu_cermin_backlit",
+        "barber_pole_glow"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.24
+    },
+    "tense_dilemma": {
+      "mood_id": "tense_dilemma",
+      "label": "Dilema Bunyi Clipper / Ditawari Add-On",
+      "lighting_3point": "Key sedikit meredup + spotlight fokus kursi cukur + rim biru kontras",
+      "practical_lights": [
+        "lampu_cermin_backlit"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.36
+    },
+    "panic_peak": {
+      "mood_id": "panic_peak",
+      "label": "Panik Salah Potong / Total Harga Membengkak",
+      "lighting_3point": "Kontras dramatis + rim koral lembut tanpa flash kasar",
+      "practical_lights": [
+        "lampu_cermin_backlit"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.42
+    },
+    "comedic_freeze": {
+      "mood_id": "comedic_freeze",
+      "label": "Deadpan Comedic Freeze Pasrah di Kursi Cukur",
+      "lighting_3point": "Netral-terang kontras tajam untuk ekspresi deadpan 4th wall",
+      "practical_lights": [
+        "lampu_plafon_led_barber"
+      ],
+      "transition_duration_sec": 0.4,
+      "vignette": 0.32
+    }
+  },
+  "supported_cameras": [
+    "barber_wide_establish",
+    "barber_mirror_ots",
+    "barber_closeup_hero",
+    "barber_closeup_npc",
+    "barber_punchline_reveal",
+    "barber_two_shot_chair",
+    "barber_hook_pullout",
+    "barber_trolley_macro",
+    "barber_hero_panic_dutch",
+    "barber_barber_skakmat_low",
+    "barber_fourth_wall_snap",
+    "barber_vertigo_panic",
+    "barber_hair_tilt_reveal",
+    "barber_hero_orbit_smug",
+    "barber_waiting_pressure",
+    "barber_pricelist_shock",
+    "barber_catalog_reveal",
+    "barber_ots_barber_to_hero"
+  ]
+}

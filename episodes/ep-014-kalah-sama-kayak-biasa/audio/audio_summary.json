@@ -1,0 +1,152 @@
+{
+  "episodeId": "ep-014-kalah-sama-kayak-biasa",
+  "deliveryMode": "inner_monologue_4th_wall",
+  "clipType": "episode",
+  "totalDurationSec": 41.228,
+  "withinSweetSpot": false,
+  "beats": [
+    {
+      "id": "b01",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 0,
+      "durationSec": 4.458,
+      "postPauseSec": 0.06,
+      "subtitle": "Dari pagi udah apes terus. Minimal siang ini, ayam goreng terakhir itu punyaku."
+    },
+    {
+      "id": "b02",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 4.518,
+      "durationSec": 2.21,
+      "postPauseSec": 0.06,
+      "subtitle": "Bu, nasi sama ayam goreng yang tinggal satu itu, ya."
+    },
+    {
+      "id": "b03",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 6.788,
+      "durationSec": 0.925,
+      "postPauseSec": 0.06,
+      "subtitle": "Sebentar ya, Mas."
+    },
+    {
+      "id": "b04",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 7.773,
+      "durationSec": 1.2,
+      "postPauseSec": 0.06,
+      "subtitle": "Bu, kayak biasa ya."
+    },
+    {
+      "id": "b05",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 9.033,
+      "durationSec": 3.614,
+      "postPauseSec": 0.06,
+      "subtitle": "Santai, aku datang duluan. Pesananku bentar lagi jadi kok."
+    },
+    {
+      "id": "b06",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 12.707,
+      "durationSec": 2.17,
+      "postPauseSec": 0.06,
+      "subtitle": "Wah, pas banget! Makasih, Bu!"
+    },
+    {
+      "id": "b07",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 14.937,
+      "durationSec": 3.408,
+      "postPauseSec": 0.06,
+      "subtitle": "Ini Mas Budi, kayak biasa... pas banget ayamnya tinggal satu!"
+    },
+    {
+      "id": "b08",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 18.405,
+      "durationSec": 3.471,
+      "postPauseSec": 0.06,
+      "subtitle": "Hah?! Itu ayam incaranku! Udah terlanjur bilang makasih lagi... malu banget!"
+    },
+    {
+      "id": "b09",
+      "speaker": "neighbor",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 21.936,
+      "durationSec": 0.705,
+      "postPauseSec": 0.06,
+      "subtitle": "Duluan ya, Mas."
+    },
+    {
+      "id": "b10",
+      "speaker": "hero",
+      "deliveryType": "raka_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 22.701,
+      "durationSec": 3.247,
+      "postPauseSec": 0.06,
+      "subtitle": "Iya, Mas... Bu, saya pesan duluan tadi. Ganti telur balado aja deh."
+    },
+    {
+      "id": "b11",
+      "speaker": "ibu",
+      "deliveryType": "counterpart_spoken",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 26.008,
+      "durationSec": 5.142,
+      "postPauseSec": 0.06,
+      "subtitle": "Oh iya, maaf Mas, Ibu lupa! Tapi telurnya barusan habis... tinggal orek sama kuah."
+    },
+    {
+      "id": "b12",
+      "speaker": "hero",
+      "deliveryType": "raka_inner",
+      "lipSync": false,
+      "audioEffect": "inner_monologue",
+      "startSec": 31.21,
+      "durationSec": 5.842,
+      "postPauseSec": 0.06,
+      "subtitle": "Datang pertama, nunggu paling lama, kalah sama 'kayak biasa', sekarang tinggal sisa..."
+    },
+    {
+      "id": "b13",
+      "speaker": "hero",
+      "deliveryType": "raka_fourth_wall",
+      "lipSync": true,
+      "audioEffect": "none",
+      "startSec": 37.112,
+      "durationSec": 4.116,
+      "postPauseSec": 0,
+      "subtitle": "Kalau besok aku datang sebelum wartegnya buka... ayam terakhirnya tetap buat Mas Budi, ya?"
+    }
+  ]
+}
