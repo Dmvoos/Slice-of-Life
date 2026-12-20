@@ -19,7 +19,7 @@
     "viewer:build": "node stage_viewer/build-viewer.mjs"
   },
   "dependencies": {
-    "@google/genai": "latest",
+    "@google/genai": "3.6.1",
     "@react-three/fiber": "^8.17.10",
     "@react-three/postprocessing": "^2.19.1",
     "@remotion/cli": "^4.0.290",

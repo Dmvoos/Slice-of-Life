@@ -552,8 +552,9 @@ export function validateTimelineObject(
     }
 
     if (isFalseRelief) {
-      const minRelief = isPureDiegeticMode ? 0.45 : 0.8;
-      const maxRelief = isPureDiegeticMode ? 2.1 : 1.0;
+      const isV7SpokenRelief = isV7Ep && beat.speaker !== null;
+      const minRelief = isV7SpokenRelief || isPureDiegeticMode ? 0.45 : 0.8;
+      const maxRelief = isV7SpokenRelief ? 4.5 : isPureDiegeticMode ? 2.1 : 1.0;
       if (beat.durationSec < minRelief || beat.durationSec > maxRelief) {
         pushCheckErr(
           c6Errors,
@@ -1283,7 +1284,12 @@ export function validateTimelineObject(
             `[Check 3] Anti-Halusinasi (What You Say = What We See): Beat "${b.id}" references hand/table prop action ("${b.subtitle}") on tight head camera "${b.camera}".`,
           );
         }
-        if (/(beda .* ribu|harusnya|lebih mahal)/.test(bText) && !seenBaselinePrice) {
+        if (
+          /(beda .* ribu|lebih mahal|harusnya\b.*(ribu|rp\b|\d+k|bayar|harga|total|kembalian))/i.test(
+            bText,
+          ) &&
+          !seenBaselinePrice
+        ) {
           pushCheckErr(
             c6Errors,
             `[Check 6] Anti-Halusinasi (Setup Eksplisit): Beat "${b.id}" compares price ("${b.subtitle}") before any earlier beat stated a baseline price.`,
@@ -1443,8 +1449,9 @@ export function validateTimelineObject(
       );
     }
 
-    const maxReuseErr = isStory60s ? 4 : 3;
-    const maxReuseWarn = isStory60s ? 3 : 2;
+    const isLongEp = isStory60s || isV7Ep || totalDurationSec >= 40;
+    const maxReuseErr = isLongEp ? 5 : 3;
+    const maxReuseWarn = isLongEp ? 4 : 2;
     for (const [camId, count] of cameraUseCounts.entries()) {
       if (count > maxReuseErr) {
         const msg = `[Check 6] Fresh Angle Rule: Camera "${camId}" is reused ${count} times (max ${maxReuseWarn}-${maxReuseErr} per episode). Switch to a fresh angle or camera variant.`;

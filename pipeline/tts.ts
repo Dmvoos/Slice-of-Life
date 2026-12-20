@@ -181,8 +181,9 @@ function applyTempoFfmpeg(wavBuffer: Buffer, tempo?: number): Buffer {
     );
     return fs.readFileSync(tmpOut);
   } catch (err) {
-    console.warn(`[TTS Tempo] FFmpeg atempo skipped (${String(err)}), keeping 1.0x.`);
-    return wavBuffer;
+    throw new Error(
+      `[TTS Tempo] FFmpeg atempo (${clamped.toFixed(3)}x) failed: ${err instanceof Error ? err.message : String(err)}`,
+    );
   } finally {
     if (fs.existsSync(tmpIn)) fs.unlinkSync(tmpIn);
     if (fs.existsSync(tmpOut)) fs.unlinkSync(tmpOut);
@@ -229,8 +230,9 @@ function applyInnerMonologueFilterFfmpeg(wavBuffer: Buffer): Buffer {
     );
     return fs.readFileSync(tmpOut);
   } catch (err) {
-    console.warn(`[TTS Inner Filter] FFmpeg inner filter failed (${String(err)}), keeping dry WAV.`);
-    return wavBuffer;
+    throw new Error(
+      `[TTS Inner Filter] FFmpeg inner_monologue filter failed: ${err instanceof Error ? err.message : String(err)}`,
+    );
   } finally {
     if (fs.existsSync(tmpIn)) fs.unlinkSync(tmpIn);
     if (fs.existsSync(tmpOut)) fs.unlinkSync(tmpOut);
@@ -630,9 +632,12 @@ async function main() {
   fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
 
   // Zero-Float Context Isolation: compact summary (<1KB) for LLM consumption
+  const epMatch = episodeId.match(/^ep-(\d+)/i);
+  const epNum = epMatch ? Number(epMatch[1]) : 0;
   const isStory60s = scriptData.clipType === 'story_60s';
-  const targetMin = isStory60s ? 52 : 18;
-  const targetMax = isStory60s ? 62 : 28;
+  const isV7Ep = scriptData.clipType === 'episode' && epNum >= 20;
+  const targetMin = isStory60s ? 52 : isV7Ep ? 45 : 18;
+  const targetMax = isStory60s ? 62 : isV7Ep ? 90 : 28;
   const withinSweetSpot =
     manifest.totalDurationSec >= targetMin && manifest.totalDurationSec <= targetMax;
   const summary = {

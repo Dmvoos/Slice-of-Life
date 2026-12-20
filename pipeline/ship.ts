@@ -9,6 +9,7 @@ import { printQaReport, validateEpisodeFile } from './validate';
  * ONE-SHOT GPU SHIP (RTX 3060 Render -> Volumedetect -> Frame Spotcheck -> Copy Output -> Cleanup)
  * Usage:
  *   npm run ep:ship -- <episodeId>
+ *   npm run ep:ship -- <episodeId> --preview
  *   npm run ep:ship -- <episodeId> --still 90
  */
 
@@ -18,23 +19,50 @@ function checkAudioLoudness(videoPath: string): { meanDb: number; maxDb: number 
     ['-i', videoPath, '-af', 'volumedetect', '-f', 'null', '-'],
     { encoding: 'utf-8' },
   );
+  if (res.error) {
+    throw new Error(`[Audio QA] Failed to execute ffmpeg volumedetect: ${res.error.message}`);
+  }
   const stderr = res.stderr ?? '';
+  if (res.status !== 0) {
+    throw new Error(
+      `[Audio QA] ffmpeg volumedetect failed (exit=${res.status}): ${stderr.trim() || 'no stderr output'}`,
+    );
+  }
   const meanMatch = stderr.match(/mean_volume:\s*([-\d.]+)\s*dB/);
   const maxMatch = stderr.match(/max_volume:\s*([-\d.]+)\s*dB/);
-  const meanDb = meanMatch ? Number(meanMatch[1]) : -99;
-  const maxDb = maxMatch ? Number(maxMatch[1]) : 0;
+  if (!meanMatch || !maxMatch) {
+    throw new Error(
+      `[Audio QA] Could not parse mean_volume/max_volume from ffmpeg volumedetect output for ${videoPath}.`,
+    );
+  }
+  const meanDb = Number(meanMatch[1]);
+  const maxDb = Number(maxMatch[1]);
   return { meanDb, maxDb };
 }
 
 function main() {
   const args = process.argv.slice(2);
-  const episodeId = args.find((a) => !a.startsWith('--'));
   const stillFlagIdx = args.indexOf('--still');
-  const stillFrame = stillFlagIdx >= 0 ? args[stillFlagIdx + 1] : null;
+  const isPreview = args.includes('--preview');
   const skipValidate = args.includes('--skip-validate');
+  const usage = 'Usage: npm run ep:ship -- <episodeId> [--preview] [--still <frame>]';
+
+  let stillFrame: number | null = null;
+  if (stillFlagIdx >= 0) {
+    const rawStill = args[stillFlagIdx + 1];
+    if (!rawStill || rawStill.startsWith('--') || !/^\d+$/.test(rawStill)) {
+      console.error(`[Ship] Invalid or missing frame number for --still.\n${usage}`);
+      process.exit(1);
+    }
+    stillFrame = Number(rawStill);
+  }
+
+  const episodeId = args.find(
+    (a, idx) => !a.startsWith('--') && (stillFlagIdx < 0 || idx !== stillFlagIdx + 1),
+  );
 
   if (!episodeId) {
-    console.error('Usage: npm run ep:ship -- <episodeId> [--still <frame>]');
+    console.error(usage);
     process.exit(1);
   }
 
@@ -85,7 +113,11 @@ function main() {
       return;
     }
 
-    const outVideo = path.join(epDir, 'final_video.mp4');
+    const outVideo = path.join(epDir, isPreview ? 'preview_video.mp4' : 'final_video.mp4');
+    const renderQualityFlags = isPreview
+      ? ['--video-bitrate=12M', '--image-format=jpeg', '--jpeg-quality=85']
+      : ['--video-bitrate=22M', '--image-format=png'];
+
     execFileSync(
       process.execPath,
       [
@@ -98,10 +130,10 @@ function main() {
         propsPath,
         '--gl=angle',
         '--hardware-acceleration=required',
+        '--color-space=bt709',
         '--concurrency=4',
         '--codec=h264',
-        '--video-bitrate=10M',
-        '--image-format=png',
+        ...renderQualityFlags,
         '--overwrite',
       ],
       { cwd: ROOT, stdio: 'inherit' },
@@ -138,21 +170,25 @@ function main() {
       }
     }
 
-    // 4. Copy to d:\Slice of Life\hasil\ (and sync to d:\Roger\hasil\ if present)
-    const now = new Date();
-    const dateStamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
-    const filename = `${dateStamp}_style03_${episodeId}.mp4`;
+    // 4. Copy to d:\Slice of Life\hasil\ (and sync to d:\Roger\hasil\ if present) — skip in --preview mode
+    if (isPreview) {
+      console.log(`[Ship] Preview render complete (hasil/ untouched): ${outVideo}`);
+    } else {
+      const now = new Date();
+      const dateStamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      const filename = `${dateStamp}_style03_${episodeId}.mp4`;
 
-    fs.mkdirSync(HASIL_DIR, { recursive: true });
-    const primaryHasil = path.join(HASIL_DIR, filename);
-    fs.copyFileSync(outVideo, primaryHasil);
-    console.log(`[Ship] Saved primary output: ${primaryHasil}`);
+      fs.mkdirSync(HASIL_DIR, { recursive: true });
+      const primaryHasil = path.join(HASIL_DIR, filename);
+      fs.copyFileSync(outVideo, primaryHasil);
+      console.log(`[Ship] Saved primary output: ${primaryHasil}`);
 
-    if (fs.existsSync(path.dirname(LEGACY_HASIL_DIR))) {
-      fs.mkdirSync(LEGACY_HASIL_DIR, { recursive: true });
-      const legacyHasil = path.join(LEGACY_HASIL_DIR, filename);
-      fs.copyFileSync(outVideo, legacyHasil);
-      console.log(`[Ship] Synced centralized output: ${legacyHasil}`);
+      if (fs.existsSync(path.dirname(LEGACY_HASIL_DIR))) {
+        fs.mkdirSync(LEGACY_HASIL_DIR, { recursive: true });
+        const legacyHasil = path.join(LEGACY_HASIL_DIR, filename);
+        fs.copyFileSync(outVideo, legacyHasil);
+        console.log(`[Ship] Synced centralized output: ${legacyHasil}`);
+      }
     }
   } finally {
     if (fs.existsSync(propsPath)) {

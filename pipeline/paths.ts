@@ -33,10 +33,45 @@ export function syncDirectory(src: string, dest: string): void {
   }
 }
 
+function episodeRequiresAudio(episodeId: string): boolean {
+  const manifestPath = path.join(episodeAudioDir(episodeId), 'audio_manifest.json');
+  if (fs.existsSync(manifestPath)) {
+    try {
+      const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as {
+        beats?: Array<{ audioFile?: string | null }>;
+      };
+      if (Array.isArray(manifest.beats)) {
+        return manifest.beats.some((b) => Boolean(b.audioFile));
+      }
+    } catch {
+      return true;
+    }
+  }
+  const timelinePath = path.join(episodeDir(episodeId), 'timeline.json');
+  if (fs.existsSync(timelinePath)) {
+    try {
+      const timeline = JSON.parse(fs.readFileSync(timelinePath, 'utf-8')) as {
+        beats?: Array<{ audioFile?: string | null }>;
+      };
+      if (Array.isArray(timeline.beats)) {
+        return timeline.beats.some((b) => Boolean(b.audioFile));
+      }
+    } catch {
+      return true;
+    }
+  }
+  return true;
+}
+
 export function ensurePublicAssets(episodeId: string): void {
   syncDirectory(ASSETS_AUDIO_DIR, PUBLIC_AUDIO_DIR);
   const pubEpAudio = publicEpisodeAudioDir(episodeId);
-  if (!fs.existsSync(pubEpAudio) || fs.readdirSync(pubEpAudio).length === 0) {
-    syncDirectory(episodeAudioDir(episodeId), pubEpAudio);
+  const hasProcessedAudio =
+    fs.existsSync(pubEpAudio) &&
+    fs.readdirSync(pubEpAudio).some((entry) => entry.toLowerCase().endsWith('.wav'));
+  if (!hasProcessedAudio && episodeRequiresAudio(episodeId)) {
+    throw new Error(
+      `Missing processed audio in ${pubEpAudio}. Run: npm run tts -- ${episodeId}`,
+    );
   }
 }

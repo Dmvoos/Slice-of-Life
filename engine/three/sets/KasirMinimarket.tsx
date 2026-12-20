@@ -801,7 +801,17 @@ export const KasirMinimarketSet: React.FC<KasirMinimarketSetProps> = ({
   useEffect(() => {
     return () => {
       tentCardTex?.dispose();
+    };
+  }, [tentCardTex]);
+
+  useEffect(() => {
+    return () => {
       popupBadgeTex?.dispose();
+    };
+  }, [popupBadgeTex]);
+
+  useEffect(() => {
+    return () => {
       aisleSignSnackTex.dispose();
       aisleSignDrinkTex.dispose();
       aisleSignDailyTex.dispose();
@@ -810,17 +820,8 @@ export const KasirMinimarketSet: React.FC<KasirMinimarketSetProps> = ({
       posScreenTex.dispose();
       snackTextures.forEach((t) => t.dispose());
     };
-  }, [
-    tentCardTex,
-    popupBadgeTex,
-    aisleSignSnackTex,
-    aisleSignDrinkTex,
-    aisleSignDailyTex,
-    counterStickerTex,
-    welcomeMatTex,
-    posScreenTex,
-    snackTextures,
-  ]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const popupScale = effectiveStage?.popupBadge
     ? spring({ frame: framesIntoBeat, fps, config: THEME.springs.punch, durationInFrames: 14 })

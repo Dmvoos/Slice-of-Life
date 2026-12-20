@@ -1303,12 +1303,20 @@ function buildRakaCharacter(): RakaRigInstance {
   const leftLeg = buildLeg(-1);
   const rightLeg = buildLeg(1);
 
+  const ownedGeometries = new Set<THREE.BufferGeometry>();
+  const collectOwnedGeometries = (node: THREE.Object3D) => {
+    if (node === leftArm.propSocket || node === rightArm.propSocket) return;
+    if (node instanceof THREE.Mesh && node.geometry) {
+      ownedGeometries.add(node.geometry);
+    }
+    for (const child of node.children) {
+      collectOwnedGeometries(child);
+    }
+  };
+  collectOwnedGeometries(root);
+
   const dispose = () => {
-    root.traverse((obj) => {
-      if (obj instanceof THREE.Mesh) {
-        obj.geometry.dispose();
-      }
-    });
+    ownedGeometries.forEach((geo) => geo.dispose());
     gloomTex.dispose();
     gloomMat.dispose();
     capeMat.dispose();
