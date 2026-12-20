@@ -1,12 +1,13 @@
 ---
 name: slice-of-life-scriptwriter
-description: SOP penulisan dan revisi naskah animasi 3D Slice of Life v7.0 (`ep-020+`) berstandar Deadpan Misread Clues — Deadpan VO + Dialog (`45–90 detik`, narasi orang pertama Raka + dialog singkat in-world). Gunakan HANYA saat merancang premis, menulis, atau merevisi `script.md` (AV Beat Sheet + 4-Layer SEO) dan `script.beats.json`. JANGAN gunakan untuk mengedit `storyboard.json`, debugging `engine/`, atau mengubah arsip `ep-007`–`ep-019`.
+description: SOP penulisan dan revisi naskah animasi 3D Slice of Life v7.2 (`ep-021+`) berstandar Deadpan Misread Clues — Deadpan VO + Dialog (`45–60 detik`, sweet spot `48–56 detik`, narasi orang pertama Raka + dialog singkat in-world). Gunakan HANYA saat merancang premis, menulis, atau merevisi `script.md` (AV Beat Sheet + 4-Layer SEO) dan `script.beats.json`. JANGAN gunakan untuk mengedit `storyboard.json`, debugging `engine/`, atau mengubah arsip `ep-007`–`ep-020`.
 ---
 
-# Scriptwriter Skill — Slice of Life 3D (v7.0 `Deadpan VO + Dialog`)
+# Scriptwriter Skill — Slice of Life 3D (v7.2 `Deadpan VO + Dialog`)
 
 > **Kompatibilitas Versi:**
-> - **`ep-020+` (Standar Aktif v7.0):** *Deadpan Misread Clues* — `45–90 detik` (sweet spot `55–75 detik`), memakai `deliveryMode: "inner_monologue_4th_wall"` dengan kombinasi **VO orang pertama deadpan (`raka_inner`) + dialog in-world singkat (`raka_spoken`, `counterpart_spoken`) + `silent_action`**, tanpa wajib 4th-wall stare (`0–2` opsional).
+> - **`ep-021+` (Standar Aktif v7.2):** *Deadpan Misread Clues* ketat — **`45–60 detik`** (sweet spot **`48–56 detik`**, batas keras `42–65 detik`), twist jatuh di **`30–40 detik`**, pasca-twist maks **`10–14 detik`**, lawan bicara masuk **`<= 8–10 detik`**, memakai `deliveryMode: "inner_monologue_4th_wall"` (**VO `raka_inner` `Orus` `1.14x` Close-Mic Broadcast EQ + dialog in-world `raka_spoken`/`counterpart_spoken` + `silent_action`**, 4th-wall opsional `0–2` beat).
+> - **`ep-020` (Arsip v7.0):** `45–90 detik` (`85,3s`). Jangan ubah aturan arsip ini.
 > - **`ep-016`–`ep-019` (Arsip v6.0):** `pure_diegetic` (`22–30 detik`). Jangan ubah aturan arsip ini.
 
 ## 1. Alur Kerja Wajib (Langkah 0 → Approval Gate)
@@ -26,19 +27,17 @@ description: SOP penulisan dan revisi naskah animasi 3D Slice of Life v7.0 (`ep-
 
 **DNA Cerita:** Raka bukan korban pasif "uang pas / kena tagihan". Raka adalah **narator orang pertama yang tenang, observasional, dan yakin 100% tafsirnya paling masuk akal** — padahal ia berangkat dari **1 informasi yang terpotong/keliru**. Seluruh dunia di sekitarnya berjalan normal, bahkan orang lain sempat memberi tanda atau peringatan, tetapi *confirmation bias* Raka memelintir semua bukti aneh itu agar cocok dengan teorinya sendiri — sampai 1 kalimat datar di akhir membalik makna seluruh adegan sebelumnya 180°.
 
-### Struktur Wajib 3 Babak (`45–90 detik`, ~130–230 kata)
-1. **Babak 1 — Setup, Informasi Terpotong, & Petunjuk Awal (`00:00–20:00`):**
-   - **Detik `0–3` (*In Medias Res*):** Langsung masuk ke situasi spesifik + tujuan/asumsi awal Raka tanpa intro klise. Wajah ekspresif + prop kunci terlihat sejak frame pertama.
-   - Tanam **1 informasi terpotong / salah dengar** yang jadi dasar keyakinan Raka.
-   - Tanam **Petunjuk #1 & #2** (tingkah aneh NPC, detail benda, atau komentar singkat yang terasa janggal, lalu langsung ditafsirkan pede oleh VO Raka).
-2. **Babak 2 — *Confirmation Bias* & Eskalasi (`20:00–50:00`):**
-   - Situasi makin janggal (**Petunjuk #3** lebih gamblang — penonton mulai curiga ada yang tidak beres).
-   - Bukannya sadar, Raka justru *double-down* dengan teori pintarnya (*"Fix. Pasti mereka takut kalah."* / *"Jelas ini strategi."*).
-   - Beri 1 momen **harapan palsu (*false relief*)** saat Raka merasa rencananya berhasil total.
-3. **Babak 3 — *Reverse-Meaning Twist* & *Button Ending* (`50:00–85:00`):**
-   - **Klik Serentak:** 1 kalimat datar/polos dari NPC (atau fakta telak di depan mata) langsung membongkar informasi yang terpotong tadi — membalik arti semua petunjuk dari Babak 1 & 2 sekaligus.
-   - **Reaksi *Underplayed*:** Dilarang teriak lebay (*"TIDAAAK!"*, *"WADUH GAWAT!"*). Reaksi Raka cukup diam membeku, melirik, atau 1 pertanyaan tenang yang memicu jawaban telak terakhir.
-   - **Button Ending Kering (Nol Moral):** Tutup dengan 1 detail ironis/*callback* benda dari Babak 1 + *closing hold* `2.00s` (`closing_cta`).
+### Struktur Wajib 3 Babak (`45–60 detik`, sweet spot `48–56 detik`, ~120–155 kata, 13–17 beat)
+1. **Babak 1 — Setup, Informasi Terpotong, & Clue #1 Cepat (`00:00–14:00`):**
+   - **Detik `0–3` (*In Medias Res* + Face-First):** Langsung buka dengan wajah ekspresif Raka (`<= 3.0s`, dilarang `*_wide_establish` jauh) + **1 informasi terpotong** yang jadi dasar keyakinan Raka.
+   - **Lawan Bicara `<= Detik 6–10` (WAJIB):** Hadirkan **Petunjuk #1** dari dialog NPC dalam `6–10 detik` pertama (dilarang solo monolog/benda mati `> 10s`), lalu langsung ditafsirkan pede oleh VO Raka.
+2. **Babak 2 — *Confirmation Bias* & Eskalasi Padat (`14:00–32:00`):**
+   - Eskalasi cepat **Petunjuk #2 & #3** lewat interaksi aktif (nol cutaway pintu/benda mati `> 1.5s`; maks keras `2.5s`).
+   - Bukannya sadar, Raka *double-down* dengan teori pintarnya, lalu beri 1 momen **harapan palsu (*false relief*, `2.0–2.8s`)**.
+3. **Babak 3 — *Reverse-Meaning Twist* (`32:00–40:00`) & *Button Ending* Ketat (`<= 14 detik` pasca-twist):**
+   - **Klik Serentak di Detik `30–40`:** 1 kalimat datar/polos dari NPC langsung membongkar informasi yang terpotong — membalik arti semua petunjuk dari Babak 1 & 2 sekaligus.
+   - **Reaksi *Underplayed* + Konfirmasi Ringkas (`<= 6s`):** Dilarang teriak lebay dan dilarang *over-explaining* bertele-tele pasca-twist.
+   - **Button Ending Kering (Nol Moral):** Tutup dengan 1 kalimat ironis singkat (`3–4s`) + *closing hold* `1.8–2.0s` (`closing_cta`).
 
 ### Lima Aturan Craft Penulisan (Wajib Dipatuhi)
 1. **Ritme *Staccato* (Kalimat Pendek & Kering):** Pecah kalimat panjang menjadi potongan pendek berirama (*"Kamis. Jam enam pagi. Satu kelas remedial. Kecuali aku."*). Hindari kata sambung bertele-tele (*"kemudian pada akhirnya"*, *"ternyata sebenarnya"*).
@@ -52,15 +51,17 @@ description: SOP penulisan dan revisi naskah animasi 3D Slice of Life v7.0 (`ep-
 1. **`deliveryMode` & `deliveryType`:**
    - Set `"deliveryMode": "inner_monologue_4th_wall"` secara eksplisit di `script.beats.json`.
    - **DILARANG** memakai `speaker: "narator"` / `"narrator"` (pihak ketiga). Narasi orang pertama WAJIB memakai `speaker: "hero"`, `deliveryType: "raka_inner"` (`lipSync: false`).
-   - **4 `deliveryType` valid:**
-     - `raka_inner` (`speaker: "hero"`, `lipSync: false`) — VO orang pertama *deadpan* di kepala Raka.
-     - `raka_spoken` (`speaker: "hero"`, `lipSync: true`) — dialog lisan Raka ke lawan bicara.
-     - `counterpart_spoken` (`speaker: "neighbor" | "ibu" | "kasir" | "barber" | ...`, `lipSync: true`) — dialog lisan NPC.
-     - `silent_action` (`speaker: null`, `text: ""`, `subtitle: ""`) — jeda hening terukur (`<= 0.40s` biasa, `0.50–0.80s` bertag `comedic_timing`/`dramatic_pause`, atau `2.00s` bertag `closing_cta`).
+   - **5 `deliveryType` valid (`BeatDeliveryTypeSchema`):**
+     - `raka_inner` (`speaker: "hero"`, `lipSync: false`, Close-Mic Broadcast EQ + `Orus 1.14x`) — VO orang pertama *deadpan* di kepala Raka.
+     - `raka_spoken` (`speaker: "hero"`, `lipSync: true`, `Orus 1.14x`) — dialog lisan Raka ke lawan bicara.
+     - `raka_fourth_wall` (`speaker: "hero"`, `lipSync: true`, opsional `0–2` beat) — celetukan pendek Raka langsung ke kamera (`look_at_camera`).
+     - `counterpart_spoken` (`speaker: "neighbor" | "ibu" | "kasir" | "barber" | ...`, `lipSync: true`, pitch `1.00x`) — dialog lisan NPC.
+     - `silent_action` (`speaker: null`, `text: ""`, `subtitle: ""`) — jeda hening terukur (`<= 0.40s` biasa, `0.50–0.80s` bertag `comedic_timing`/`dramatic_pause`, atau `1.80–2.00s` bertag `closing_cta`).
    - `fourth_wall_stare` / `look_at_camera` bersifat **opsional (`0–2` beat)** — tidak wajib dipakai jika *in-world deadpan* lebih kuat.
 2. **ABT + Hook Gatekeeper (`abtGate` wajib lolos `pipeline/abt-gate.ts`):**
    - `inMediasRes0to3s: true`, `abtStructure` lengkap (`andSituationDesire` → `butMicroObstacle` → `thereforeReaction`), `ironyOrOpenEnding: true`, `noPreachyMoral: true`.
-3. **Zero Subtitle Leakage & Verbatim:**
+3. **Zero Subtitle Leakage, Batas 120 Karakter, & Verbatim:**
+   - **Batas Keras `<= 120` Karakter per Beat (Ideal `<= 95` Karakter):** Skema `ScriptBeatInputSchema` & `TimelineBeatSchema` menolak `subtitle` > 120 karakter. Pecah beat VO panjang menjadi 2 beat pendek (`2.5–4.0s` per beat).
    - **Clause-Split Wajib:** Setiap momen *false relief* → *twist* wajib dipecah ke beat TTS terpisah (`false_relief` vs `plot_twist` / `irony`) agar subtitle *punchline* tidak bocor lebih dulu.
    - **100% Verbatim:** `subtitle` di `script.beats.json` wajib identik 100% dengan `text` TTS (tanpa `[prosody tags]`).
    - **What You Say = What We See:** Setiap prop atau aksi yang disebut VO/dialog wajib ada di `stage_manifest` dan sinkron dengan catatan visual AV Beat Sheet.
@@ -69,10 +70,11 @@ description: SOP penulisan dan revisi naskah animasi 3D Slice of Life v7.0 (`ep-
 
 ## 4. Checklist Self-Audit Sebelum Serah Terima
 
-- [ ] Target durasi **`45–90 detik`** (sweet spot `55–75 detik`), memakai `deliveryMode: "inner_monologue_4th_wall"` tanpa `speaker: "narator"`.
+- [ ] Target durasi **`45–60 detik`** (sweet spot **`48–56 detik`**), twist jatuh di **`30–40s`**, pasca-twist `<= 14s`, memakai `deliveryMode: "inner_monologue_4th_wall"` tanpa `speaker: "narator"`.
+- [ ] Lawan bicara (`counterpart_spoken`) sudah masuk **`<= detik 8–10`**, dan tidak ada beat `subtitle` > `120` karakter (ideal `<= 95` karakter).
 - [ ] Peta **1 Informasi Terpotong + 2–4 *Planted Clues* → *Reverse-Meaning Payoff*** lengkap dan semuanya klik di Babak 3.
 - [ ] Ritme kalimat *staccato* kering, dialog NPC hemat, reaksi *underplayed* (nol teriakan melodrama), dan bebas template "uang pas".
 - [ ] Seluruh 3 cek `abtGate` bernilai `true` dan ending berupa *button ending* ironis (nol nasihat moral).
-- [ ] Semua beat *twist* di-split per klausa, `subtitle` 100% verbatim dengan `text`, dan `tempo` dalam rentang `0.75–1.45`.
-- [ ] Semua prop yang disebut ada di `stage_manifest` / `MANIFEST.txt`, dan diksi patuh aturan audiens 13–44 netral gender.
+- [ ] Semua beat *twist* di-split per klausa, `subtitle` 100% verbatim dengan `text`, dan `tempo` dalam rentang `1.20–1.35` (VO Raka) / `1.05–1.25` (NPC/twist).
+- [ ] Semua prop yang disebut ada di `stage_manifest` / `MANIFEST.txt`, cast suara memakai `Orus` (`hero`), `Iapetus` (`neighbor`), `Charon` (`kasir`/`barber`), `Alnilam` (NPC tambahan), `Kore` (`ibu`).
 - [ ] Menunggu persetujuan user pada `script.md` sebelum menjalankan `npm run tts`.

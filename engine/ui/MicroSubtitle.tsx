@@ -92,9 +92,9 @@ export const MicroSubtitle: React.FC<MicroSubtitleProps> = ({
     return tokens.map((tok, i) => {
       const isPriceOrNumber = /^(Rp[\d.,]+[\?!.,]*|\d+[\d.,]*(rb|ribu)?[\?!.,]*)$/i.test(tok);
       const isStrong = tok.startsWith('**') && tok.endsWith('**');
-      const cleanTok = isStrong ? tok.slice(2, -2) : tok;
-      const highlight = isPriceOrNumber || isStrong;
-      const isBigDanger = /48|25/.test(cleanTok);
+      const isDangerTag = tok.startsWith('!!') && tok.endsWith('!!');
+      const cleanTok = isStrong || isDangerTag ? tok.slice(2, -2) : tok;
+      const highlight = isPriceOrNumber || isStrong || isDangerTag;
       return (
         <span
           key={i}
@@ -105,7 +105,7 @@ export const MicroSubtitle: React.FC<MicroSubtitleProps> = ({
             fontSize: highlight ? 48 : 42,
             fontWeight: highlight ? 900 : 700,
             color: highlight
-              ? isBigDanger
+              ? isDangerTag
                 ? '#FF4D4D'
                 : '#FFE14D'
               : THEME.colors.textPrimary,
@@ -123,7 +123,7 @@ export const MicroSubtitle: React.FC<MicroSubtitleProps> = ({
     <div
       style={{
         position: 'absolute',
-        // Strict 60-68% height safe zone (bottom: 620px -> top ~1220px on 1920px canvas)
+        // Strict 60-68% height safe zone (THEME.safeZone.subtitleBottom = 500px on 1920px canvas)
         bottom: THEME.safeZone.subtitleBottom,
         left: THEME.safeZone.left,
         right: THEME.safeZone.right,

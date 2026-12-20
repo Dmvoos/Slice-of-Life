@@ -834,8 +834,14 @@ function buildRakaCharacter(): RakaRigInstance {
     const eyeGroup = new THREE.Group();
     eyeGroup.position.set(side * 0.13, 0.24, 0.271);
 
-    const sclera = createBlock(0.12, 0.13, 0.016, 0.04, materials.white, 2);
+    const sclera = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.056, 0.056, 0.014, 28),
+      materials.white,
+    );
+    sclera.rotation.x = Math.PI / 2;
+    sclera.scale.set(0.98, 1, 1.06);
     sclera.castShadow = false;
+    sclera.receiveShadow = false;
     sclera.position.z = -0.002;
     sclera.visible = false;
     eyeGroup.add(sclera);

@@ -824,7 +824,7 @@ export const ScriptBeatInputSchema = z.object({
   style: z.string().optional(),
   tempo: z.number().min(0.75).max(1.45).optional(),
   text: z.string(),
-  subtitle: z.string().optional(),
+  subtitle: z.string().max(120).optional(),
   postPauseSec: z.number().min(0).default(0.12),
   silenceDurationSec: z.number().min(0).optional(),
 });
@@ -857,7 +857,7 @@ export const AudioManifestBeatSchema = z.object({
   durationSec: z.number().positive(),
   postPauseSec: z.number().min(0),
   text: z.string(),
-  subtitle: z.string().optional(),
+  subtitle: z.string().max(120).optional(),
   lipSyncEnvelope: z.array(z.number().min(0).max(1)),
 });
 export type AudioManifestBeat = z.infer<typeof AudioManifestBeatSchema>;

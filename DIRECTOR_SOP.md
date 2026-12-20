@@ -1,6 +1,6 @@
-# SOP Director Agent — Slice of Life 3D (v7.1 — Deadpan VO + Dialog, Deep QC Framing & Konsistensi Otomatis)
+# SOP Director Agent — Slice of Life 3D (v7.2 — Tight Deadpan VO + Dialog, Face-First Opening & Deep QC Framing)
 
-Dokumen ini adalah panduan permanen wajib bagi **Director Agent** saat menerjemahkan `script.md` (AV Beat Sheet) & `audio_summary.json` menjadi `storyboard.json` lintas dunia 3D pada standar aktif **`ep-020+` (`deliveryMode: "inner_monologue_4th_wall"`, durasi `45–90 detik`, kombinasi VO orang pertama *deadpan* `raka_inner` + dialog singkat *in-world* `raka_spoken`/`counterpart_spoken` + `silent_action`, tanpa narator pihak ketiga, 4th-wall opsional `0–2` beat)**. *(Arsip `ep-016`–`ep-019` tetap memakai `pure_diegetic` `22–30 detik` untuk backward compatibility.)*
+Dokumen ini adalah panduan permanen wajib bagi **Director Agent** saat menerjemahkan `script.md` (AV Beat Sheet) & `audio_summary.json` menjadi `storyboard.json` lintas dunia 3D pada standar aktif **`ep-021+` (`deliveryMode: "inner_monologue_4th_wall"`, durasi ketat `45–60 detik` / sweet spot `48–56 detik`, twist di `30–40s`, lawan bicara `< 8–10s`, kombinasi VO *close-mic* `raka_inner` `Orus 1.14x` + dialog singkat *in-world* `raka_spoken`/`counterpart_spoken` + `silent_action`, 4th-wall opsional `0–2` beat)**. *(Arsip `ep-020` `45–90s`; `ep-016`–`ep-019` tetap `pure_diegetic` `22–30 detik` untuk backward compatibility.)*
 
 > **Aturan Mutlak:** Director **DILARANG** menebak koordinat XYZ mentah. Seluruh penempatan karakter, sudut kamera, properti, dan pencahayaan **WAJIB** merujuk pada `stage_manifests/<stage_id>.stage_manifest.json` (sumber kode: [`stageManifest.ts`](file:///d:/Slice%20of%20Life/engine/three/sets/stageManifest.ts) dan [`MANIFEST.txt`](file:///d:/Slice%20of%20Life/MANIFEST.txt)).
 
@@ -59,7 +59,7 @@ Dokumen ini adalah panduan permanen wajib bagi **Director Agent** saat menerjema
    - Seluruh prop meja/permukaan wajib memakai `surfaceSlot` dari `prop_anchors` lokasi terkait agar menempel tepat di `surface_height_y` + contact shadow.
    - Seluruh Hero Prop yang disebut dalam naskah wajib terpasang pada beat terkait (*Story Prop Binding*).
 6. **Transisi Pencahayaan Mood (`mood_presets`) & Contrast/Rim-Light Enforcer:**
-   - Hanya gunakan `mood_preset` yang terdaftar (`bright_minimarket`, `tense_dilemma`, `panic_peak`, `outdoor_parking`, `comedic_freeze`) dengan interpolasi halus `0.40s`. **Dilarang keras** memakai `shakeAmp` kamera kasar pada momen getar.
+   - Hanya gunakan `mood_preset` yang terdaftar (`bright_minimarket`, `warm_warteg`, `warm_kafe`, `warm_barbershop`, `golden_hour_kosan`, `night_kosan`, `tense_dilemma`, `panic_peak`, `outdoor_parking`, `comedic_freeze`) dengan interpolasi halus `0.40s`. **Dilarang keras** memakai `shakeAmp` kamera kasar pada momen getar.
    - Material lantai, meja/konter, dan dinding wajib memiliki variasi *roughness* (`getRoughnessVariationMap`) agar tidak tampak seragam/plastik, dan setiap karakter utama aktif otomatis mendapat *rim light* tipis kontras (`CharacterRimLights`) dengan pembatas anti-overexposure saat karakter berdekatan.
 7. **Zero Dead-Air & False Relief -> Subversion (`tags` & `twistBeat`):**
    - **Zero Dead-Air (`<= 0.4s`):** Jeda hening / `postPauseSec > 0.4s` tanpa tag `dramatic_pause` atau `comedic_timing` otomatis dipangkas oleh `trim_shot()` di compiler (kecuali `closing_cta` akhir). Jeda bertag `dramatic_pause`/`comedic_timing` maksimal `0.5–0.8s` sebelum twist.
@@ -70,7 +70,7 @@ Dokumen ini adalah panduan permanen wajib bagi **Director Agent** saat menerjema
 ## 2. Zona Aman UI & Verifikasi Pra-Render
 
 - **Kartu Atas (`hookBanner`, `uiOverlay`, `commentPrompt`):** Tetap berada di `top: 272px` dengan headroom bersih di atas puncak rambut karakter.
-- **Subtitle Lower-Third Safe Zone:** Terkunci di `subtitleBottom: 415px` (di atas tombol bawah Shorts/TikTok/Reels, di bawah dagu MC dan di bawah papan Hero Prop seperti `"PARKIR GRATIS"`).
+- **Subtitle Lower-Third Safe Zone:** Terkunci di `subtitleBottom: 500px` (`engine/theme.ts`, di atas tombol bawah Shorts/TikTok/Reels, di bawah dagu MC dan di bawah papan Hero Prop seperti `"PARKIR GRATIS"`).
 - **Wajib Lulus 6-Check Automated QA Linter (`npm run ep:prep -- <slug>`):**
   1. Verbatim Audio-Subtitle Match (100% identik dengan TTS)
   2. Manifest Integrity (`character_slots`, `camera_roles`, `prop_anchors`, `mood_presets` valid)
@@ -90,8 +90,11 @@ Dokumen ini adalah panduan permanen wajib bagi **Director Agent** saat menerjema
 
 ---
 
-## Camera Cinematography Rules (3D Slice of Life 9:16 — v7.1 Konsistensi VO–Visual–Kamera)
-1. **Konsistensi VO–Visual, Bukti Layar, & Framing Aman 9:16 (`ep-020+` / v7.1 Aktif):**
+## Camera Cinematography Rules (3D Slice of Life 9:16 — v7.2 Face-First, Anti-Cutaway Panjang, & Konsistensi VO–Visual)
+1. **Konsistensi VO–Visual, Face-First Opening, & Framing Aman 9:16 (`ep-021+` / v7.2 Aktif):**
+   - **Face-First Opening (`00:00` — Tervalidasi di `validate.ts`):** Dilarang membuka `b01` dengan `*_wide_establish` jauh yang membuat Raka kecil di pojok. Buka langsung dengan `*_hook_pullout*` / `*_hero_medium` (wajah ekspresif mengisi `30–45%` frame), dan hadirkan lawan bicara dalam `6–10 detik` pertama.
+   - **Anti-Dead-Cutaway (`<= 2.5s` keras, ideal `<= 1.5s`):** Dilarang menahan cutaway benda mati/pintu kosong (`kosan_wall_door_silence`, `kosan_evidence_*`, dll.) lebih dari `2.5s`.
+   - **Headroom CTA & Skala NPC:** Pastikan kartu `uiOverlay` / `commentPrompt` atas (`top: 272px`) tidak menabrak jambul/konde karakter. Untuk NPC (`CharacterRig`), hindari *extreme tight closeup* (`*_tight` terlalu dekat) agar proporsi wajah tetap rapi, dan pastikan prop tangan (kertas/uang/gelas) masuk frame utuh tanpa terpotong tepi bawah.
    - **What You Say = What We See per Klausa:** Jika 1 beat VO menyebut 2 objek/aksi berurutan, **wajib pecah menjadi multi-shot** (`shots: [...]`) sesuai urutan klausa VO.
    - **Bukti Layar (`stage_kosan`):** Jika VO/subtitle menyebut membaca *chat / pesan / grup / pengumuman / notifikasi*, **wajib isi `stageState.monitorScreen`** dan arahkan minimal 1 shot ke layar memakai **`kosan_monitor_screen_clean`** (hindari `kosan_ots_desk_screen` yang rawan ketutup kepala chibi Raka di `9:16`). *(Larangan monitor teks & kuota `>= 80%` wajah v5.0 hanya berlaku untuk arsip `ep-015`–`ep-019`.)*
    - **Object-on-Screen, Spatial Anchor, & Zero Wasted Cutaway Acting:** Jangan hapus prop (`cup_mie_instan`, dll.) tepat pada shot yang sedang menyebutnya di VO—pakai **`kosan_desk_cup_speaker`** untuk sorotan cup mie + speaker meja. Buka interaksi pintu pertama dengan *spatial anchor* (`kosan_two_shot_door` / `kosan_wide_establish`) agar orientasi meja–pintu jelas, dan jangan taruh `acting` Raka (`listen_side_wall`, dll.) pada cutaway pintu kosong (`kosan_wall_door_silence`) tanpa menampilkan Raka di frame.

@@ -154,12 +154,12 @@ export const KOSAN_CAMERAS: Partial<Record<CameraPresetId, CameraPresetConfig>> 
   },
   // Role 6: Direct 4th-Wall Deadpan Stare right across desk into Raka's eyes (dist ~3.02m)
   kosan_fourth_wall_stare: {
-    position: [-0.14, 1.26, 1.44],
-    lookAt: [-0.22, 1.24, -1.58],
-    dollyEndPosition: [-0.15, 1.26, 1.30],
-    dollyEndLookAt: [-0.22, 1.24, -1.58],
-    fov: 30,
-    fovEnd: 28.5,
+    position: [-0.14, 1.3, 1.52],
+    lookAt: [-0.22, 1.33, -1.58],
+    dollyEndPosition: [-0.15, 1.3, 1.38],
+    dollyEndLookAt: [-0.22, 1.33, -1.58],
+    fov: 32,
+    fovEnd: 30.5,
     disableRoll: true,
     easing: 'inOutSine',
   },

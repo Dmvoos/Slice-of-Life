@@ -1,6 +1,6 @@
-# Cast, Suara TTS, Diksi Audiens, & Panduan Lintas Stage (v7.0)
+# Cast, Suara TTS, Diksi Audiens, & Panduan Lintas Stage (v7.2)
 
-Gunakan referensi ini agar naskah *Deadpan Misread Clues* (`45–90 detik`) konsisten dengan identitas akun dan bervariasi lintas lokasi — tanpa mengulang template lama "uang pas / tagihan melonjak".
+Gunakan referensi ini agar naskah *Deadpan Misread Clues* (`45–60 detik`, sweet spot `48–56 detik`) konsisten dengan identitas akun dan bervariasi lintas lokasi — tanpa mengulang template lama "uang pas / tagihan melonjak".
 
 ---
 
@@ -37,6 +37,6 @@ Sebelum menulis, selalu baca `stage_manifests/<stage_id>.stage_manifest.json` un
 | `stage_kafe` | `warm_kafe` | Barista / Teman | Sok paham istilah kopi/aturan *silent corner*, salah menafsirkan kode barista sebagai perlakuan VIP padahal salah pesanan atau salah meja. |
 | `barbershop` | `warm_barbershop` | Mas Barber | Salah baca nama potongan di poster/referensi, mengira ekspresi ragu tukang cukur sebagai kekaguman pada selera rambutnya. |
 | `kasir_minimarket` | `bright_minimarket` | Kasir Minimarket / Pelanggan | Salah tafsir antrean kosong/sepi yang dikira keberuntungan, atau aturan promo yang cuma dibaca baris pertamanya. |
-| `luar_minimarket` | *(cek manifest)* | Teman / Pelanggan | Salah paham kode parkir/titip barang, mengira orang ramah lagi menawarkan tumpangan padahal minta dibantu dorong/angkat barang. |
+| `luar_minimarket` | `outdoor_parking` | Teman / Pelanggan | Salah paham kode parkir/titip barang, mengira orang ramah lagi menawarkan tumpangan padahal minta dibantu dorong/angkat barang. |
 
 **Catatan Anti-Repetisi:** Pastikan tiap episode punya **1 informasi terpotong yang berbeda** dan **minimal 2–3 petunjuk visual/dialog** yang maknanya benar-benar terbalik 180° di Babak 3.

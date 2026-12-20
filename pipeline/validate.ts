@@ -192,6 +192,15 @@ const BACK_VIEW_OPENING_CAMERAS = new Set([
   'barber_ots_barber_to_hero',
 ]);
 
+const DISTANT_WIDE_OPENING_CAMERAS = new Set([
+  'wide_establish',
+  'outdoor_wide_exit',
+  'barber_wide_establish',
+  'warteg_wide_establish',
+  'kafe_wide_establish',
+  'kosan_wide_establish',
+]);
+
 const TIGHT_HEAD_CAMERAS = new Set([
   'ecu_hero_eyes',
   'warteg_hero_closeup',
@@ -337,6 +346,20 @@ function isV7DeadpanStoryEpisode(episodeId: string): boolean {
   return Boolean(m && Number(m[1]) >= 20);
 }
 
+function isV72TightStoryEpisode(episodeId: string): boolean {
+  const m = episodeId.match(/^ep-(\d+)/i);
+  return Boolean(m && Number(m[1]) >= 21);
+}
+
+function isShotOfManifestBeat(shotId: string, manifestBeatId: string): boolean {
+  if (shotId === manifestBeatId) return true;
+  if (shotId.startsWith(`${manifestBeatId}_`)) return true;
+  if (shotId.startsWith(manifestBeatId) && /\d$/.test(manifestBeatId)) {
+    return /^[a-z](?:$|_)/i.test(shotId.slice(manifestBeatId.length));
+  }
+  return false;
+}
+
 function collectBeatProps(beat: Timeline['beats'][number]): Set<string> {
   const props = new Set<string>();
   for (const aState of Object.values(beat.actorStates)) {
@@ -377,7 +400,7 @@ export function validateTimelineObject(
       const matchingShots = timeline.beats.filter(
         (b) =>
           b.id === mBeat.id ||
-          (b.id.startsWith(mBeat.id) &&
+          (isShotOfManifestBeat(b.id, mBeat.id) &&
             b.speaker === mBeat.speaker &&
             !b.id.endsWith('_hold')),
       );
@@ -439,6 +462,7 @@ export function validateTimelineObject(
   const isHyperDynamicEp = !isTestClip && isHyperDynamicCutEpisode(timeline.episodeId);
   const isV5Ep = !isTestClip && isV5WartegDnaEpisode(timeline.episodeId);
   const isV7Ep = !isTestClip && isV7DeadpanStoryEpisode(timeline.episodeId);
+  const isV72Ep = !isTestClip && isV72TightStoryEpisode(timeline.episodeId);
 
   if (!isTestClip && !timeline.beats[0]?.hookBanner?.trim()) {
     pushCheckErr(
@@ -484,6 +508,8 @@ export function validateTimelineObject(
   let inCtaSpan = false;
   let counterpartSpokenBeats = 0;
   let faceInteractionSec = 0;
+  let firstCounterpartStartSec: number | null = null;
+  let firstTwistStartSec: number | null = null;
 
   for (let i = 0; i < timeline.beats.length; i++) {
     const beat = timeline.beats[i];
@@ -519,7 +545,32 @@ export function validateTimelineObject(
         `[Check 6] Anti-Halusinasi (Face-First Hook): Beat "${beat.id}" at 00:00.0 uses back-view camera "${beat.camera}" while speaker/inner monologue is active.`,
       );
     }
+    if (isV72Ep && i === 0 && DISTANT_WIDE_OPENING_CAMERAS.has(beat.camera)) {
+      pushCheckErr(
+        c6Errors,
+        `[Check 6] v7.2 Face-First Opening (ep-021+): Beat "${beat.id}" at 00:00.0 uses distant wide camera "${beat.camera}". Open with a face-first medium/hook-pullout shot.`,
+      );
+    }
+    if (isV72Ep && STATIC_OBJECT_CUTAWAY_CAMERAS.has(beat.camera) && beatSpan > 2.5) {
+      pushCheckErr(
+        c6Errors,
+        `[Check 6] v7.2 Anti-Dead-Cutaway (ep-021+): Beat "${beat.id}" holds static/empty cutaway "${beat.camera}" for ${beatSpan.toFixed(2)}s (>2.5s max). Keep object/door cutaways <= 1.5s.`,
+      );
+    }
     const beatTags = new Set(beat.tags ?? []);
+    if (
+      firstCounterpartStartSec === null &&
+      (beat.deliveryType === 'counterpart_spoken' ||
+        (beat.speaker !== null && beat.speaker !== 'hero' && beat.speaker !== 'narator'))
+    ) {
+      firstCounterpartStartSec = beat.startSec;
+    }
+    if (
+      firstTwistStartSec === null &&
+      (beatTags.has('plot_twist') || beatTags.has('visual_payoff'))
+    ) {
+      firstTwistStartSec = beat.startSec;
+    }
     const isClosingCtaBeat =
       beatTags.has('closing_cta') ||
       (i === timeline.beats.length - 1 &&
@@ -1490,6 +1541,40 @@ export function validateTimelineObject(
       );
     } else if (totalDurationSec < 52 || totalDurationSec > 62) {
       warnings.push(`Story 60s duration ${totalDurationSec.toFixed(1)}s outside 52-62s sweet spot.`);
+    }
+  } else if (isV72Ep) {
+    if (totalDurationSec < 42 || totalDurationSec > 65) {
+      pushCheckErr(
+        c5Errors,
+        `[Check 5] v7.2 Tight Deadpan Story (ep-021+) duration ${totalDurationSec.toFixed(1)}s out of hard 42-65s envelope (sweet spot 48-56s).`,
+      );
+    } else if (totalDurationSec < 45 || totalDurationSec > 60) {
+      warnings.push(
+        `v7.2 Duration ${totalDurationSec.toFixed(1)}s outside 45-60s target range (sweet spot 48-56s).`,
+      );
+    }
+    if (firstCounterpartStartSec === null || firstCounterpartStartSec > 16) {
+      pushCheckErr(
+        c6Errors,
+        `[Check 6] v7.2 Early Social Hook (ep-021+): First counterpart dialogue starts at ${firstCounterpartStartSec === null ? 'NEVER' : `${firstCounterpartStartSec.toFixed(1)}s`} (>16s max). Introduce counterpart interaction within 6-10s.`,
+      );
+    } else if (firstCounterpartStartSec > 10) {
+      warnings.push(
+        `[Check 6] v7.2 Early Social Hook (ep-021+): First counterpart dialogue starts at ${firstCounterpartStartSec.toFixed(1)}s (recommended <= 8-10s).`,
+      );
+    }
+    if (firstTwistStartSec !== null) {
+      if (firstTwistStartSec > 45) {
+        warnings.push(
+          `[Check 6] v7.2 Twist Timing (ep-021+): Primary twist lands late at ${firstTwistStartSec.toFixed(1)}s (target 30-40s to maximize APV).`,
+        );
+      }
+      const postTwistSec = totalDurationSec - firstTwistStartSec;
+      if (postTwistSec > 20) {
+        warnings.push(
+          `[Check 6] v7.2 Tight Ending (ep-021+): Post-twist section lasts ${postTwistSec.toFixed(1)}s (>20s; target 10-14s including closing hold).`,
+        );
+      }
     }
   } else if (isV7Ep) {
     if (totalDurationSec < 40 || totalDurationSec > 95) {

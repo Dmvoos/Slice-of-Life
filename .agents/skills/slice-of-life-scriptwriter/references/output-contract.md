@@ -1,6 +1,6 @@
-# Output Contract — `script.md` & `script.beats.json` (v7.0)
+# Output Contract — `script.md` & `script.beats.json` (v7.2)
 
-Gunakan referensi ini saat menulis `episodes/<slug>/script.md` dan `episodes/<slug>/script.beats.json` untuk episode **`ep-020+`** agar langsung lolos `pipeline/tts.ts`, `pipeline/abt-gate.ts`, dan `pipeline/validate.ts` pada percobaan pertama.
+Gunakan referensi ini saat menulis `episodes/<slug>/script.md` dan `episodes/<slug>/script.beats.json` untuk episode **`ep-021+`** agar langsung lolos `pipeline/tts.ts`, `pipeline/abt-gate.ts`, dan `pipeline/validate.ts` pada percobaan pertama.
 
 ---
 
@@ -12,7 +12,7 @@ Cantumkan:
 - **Stage ID & Mood Preset** (wajib *Bright Feed Pop* / mood resmi dari `stage_manifests/<stage_id>.stage_manifest.json`)
 - **Cast & Suara TTS**
 - **Ringkasan ABT** (`AND` / `BUT` / `THEREFORE`)
-- **Target Durasi** (`45–90 detik`, sweet spot `55–75 detik`) & **Hook Banner** (`<= 40` karakter, berbasis situasi/konflik tanpa spoiler)
+- **Target Durasi** (`45–60 detik`, sweet spot `48–56 detik`, twist di `30–40s`, pasca-twist `<= 14s`) & **Hook Banner** (`<= 40` karakter, berbasis situasi/konflik tanpa spoiler)
 
 ### B. Peta Petunjuk (*Planted Clues → Reverse-Meaning Payoff*)
 Cantumkan tabel ringkas sebelum AV Beat Sheet agar logika salah tafsir terverifikasi sebelum menulis dialog:
@@ -46,14 +46,15 @@ Skema nyata di `engine/schema/timeline.schema.ts`:
 - `clipType` *(wajib)*: `"episode"`.
 - `abtGate` *(wajib)*: objek dengan `inMediasRes0to3s: true`, `abtStructure: { andSituationDesire, butMicroObstacle, thereforeReaction }`, `ironyOrOpenEnding: true`, `noPreachyMoral: true`.
 - `defaultVoices` *(wajib)*: mapping `speaker` → nama suara Google AI Studio TTS (`"Orus"` untuk `hero` Raka — otomatis *pitch* `1.14x` di `tts.ts`, `"Iapetus"` untuk `neighbor`, `"Charon"` untuk `kasir`/`barber`, `"Alnilam"` untuk NPC cowok tambahan, `"Kore"` untuk `ibu`).
-- `beats` *(array, min 1; tipikal `18–28` beat untuk `45–90 detik`)*:
+- `beats` *(array, min 1; tipikal `13–18` beat untuk `45–60 detik`)*:
   - `id` *(string, wajib)*
   - `role` *(string, wajib)*: deskripsi fungsi beat & clue (mis. `"Babak 1 - Clue 1 (VO)"`, `"Babak 3 - Reverse Twist"`).
   - `speaker` *(string | null, wajib)*: `"hero"`, `"neighbor"`, `"ibu"`, `"kasir"`, `"barber"`, atau `null` untuk `silent_action`. **Dilarang `"narator"` / `"narrator"`.**
   - `deliveryType` *(wajib)*:
-    - `"raka_inner"` — VO orang pertama *deadpan* Raka (`speaker: "hero"`, tanpa lip-sync).
-    - `"raka_spoken"` — dialog lisan Raka (`speaker: "hero"`, lip-sync aktif).
-    - `"counterpart_spoken"` — dialog lisan NPC (`speaker: "ibu" | "neighbor" | ...`, lip-sync aktif).
+    - `"raka_inner"` — VO orang pertama *deadpan* Raka (`speaker: "hero"`, tanpa lip-sync, Close-Mic Broadcast EQ + `Orus 1.14x`).
+    - `"raka_spoken"` — dialog lisan Raka (`speaker: "hero"`, lip-sync aktif, `Orus 1.14x`).
+    - `"raka_fourth_wall"` — celetukan pendek Raka langsung ke kamera (`speaker: "hero"`, lip-sync aktif, opsional `0–2` beat).
+    - `"counterpart_spoken"` — dialog lisan NPC (`speaker: "ibu" | "neighbor" | ...`, lip-sync aktif, pitch `1.00x`).
     - `"silent_action"` — jeda visual/hening (`speaker: null`).
   - `tags` *(opsional, array enum valid)*: hanya boleh memakai nilai berikut:
     - `"dramatic_pause"`
@@ -63,12 +64,12 @@ Skema nyata di `engine/schema/timeline.schema.ts`:
     - `"false_relief"`
     - `"visual_payoff"`
     - `"closing_cta"`
-  - `style` *(string, opsional untuk `silent_action`, wajib untuk beat bicara)*: arahan gaya bicara TTS dalam bahasa Inggris. Untuk `raka_inner`, arahkan ke *calm deadpan observational Indonesian young man, crisp staccato pacing*.
-  - `tempo` *(number `0.75`–`1.45`, opsional)*: `1.15–1.30` untuk VO *staccato* yang enak diikuti, `0.95–1.12` untuk kalimat *deadpan* atau *twist* yang butuh ruang bernapas.
-  - `text` *(string, wajib)*: teks bersih tanpa `[prosody tags]`; `""` untuk `silent_action`.
-  - `subtitle` *(string, wajib)*: **100% identik** dengan `text`; `""` untuk `silent_action`.
-  - `postPauseSec` *(number `>= 0`, default `0.12`)*: `0.06–0.14` untuk ritme *staccato* alami, `0` untuk `silent_action`.
-  - `silenceDurationSec` *(number `>= 0`, wajib untuk `silent_action`)*: mis. `0.30` (jeda kaget mikro), `0.55–0.75` (jeda hening `comedic_timing` / `dramatic_pause`), atau `2.00` (*closing hold* `closing_cta`).
+  - `style` *(string, opsional untuk `silent_action`, wajib untuk beat bicara)*: arahan gaya bicara TTS dalam bahasa Inggris. Untuk `raka_inner`, arahkan ke *urgent crisp close-mic Indonesian male storyteller, tight punchy cadence, clear consonants, dry studio broadcast delivery*.
+  - `tempo` *(number `0.75`–`1.45`, opsional)*: `1.22–1.34` untuk VO *staccato* Raka, `1.08–1.24` untuk dialog NPC atau *twist* yang butuh penekanan datar.
+  - `text` *(string, wajib)*: teks bersih tanpa `[prosody tags]`, **maksimal `120` karakter** (ideal `<= 95` karakter); `""` untuk `silent_action`.
+  - `subtitle` *(string, wajib, **max `120` karakter** di Zod schema)*: **100% identik** dengan `text`; `""` untuk `silent_action`.
+  - `postPauseSec` *(number `>= 0`, default `0.12`)*: `0.05–0.08` untuk ritme *staccato* rapat, `0` untuk `silent_action`.
+  - `silenceDurationSec` *(number `>= 0`, wajib untuk `silent_action`)*: mis. `0.30` (jeda kaget mikro), `0.50–0.65` (jeda hening `comedic_timing` / `dramatic_pause`), atau `1.80–2.00` (*closing hold* `closing_cta`).
 
 ### Contoh Minimal Hybrid VO Deadpan + Dialog & Clause-Split
 
