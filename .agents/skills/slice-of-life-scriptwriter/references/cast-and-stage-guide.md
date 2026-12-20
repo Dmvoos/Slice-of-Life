@@ -6,12 +6,13 @@ Gunakan referensi ini agar naskah *Deadpan Misread Clues* (`45–90 detik`) kons
 
 ## 1. Cast Tetap & Rekomendasi Suara Google AI Studio TTS
 
-| Speaker ID | Peran / Persona | Suara TTS | Karakteristik Suara & Peran di v7.0 |
-| :--- | :--- | :--- | :--- |
-| `hero` | **Raka** | `Puck` | Narator orang pertama yang tenang, *staccato*, merasa analisanya paling tajam padahal salah paham dari awal. Saat twist jatuh: *underplayed* (diam/datar, bukan teriak). |
-| `neighbor` | **Teman Kos / Pelanggan Sebelah** | `Fenrir` | Santai, hemat kata, sering memberi petunjuk atau peringatan jujur yang justru disalahartikan Raka. |
-| `ibu` | **Ibu Kos (Bu Rohmah) / Ibu Warteg** | `Kore` | Ramah-*deadpan*, menyampaikan aturan terbalik atau fakta telak dengan nada datar penuh kasih sayang. |
-| `kasir` / `barber` | **Kasir Minimarket / Mas Barber / Barista** | `Charon` | Kalem, profesional-*deadpan*, terlalu harfiah dalam menanggapi asumsi sok tahu Raka. |
+| Speaker ID | Peran / Persona | Suara TTS | Pitch (`tts.ts`) | Karakteristik Suara & Peran di v7.0 |
+| :--- | :--- | :--- | :--- | :--- |
+| `hero` | **Raka** | **`Orus`** | **`1.14x`** *(otomatis di `ep-020+`)* | Narator orang pertama *close-mic* yang tajam, *staccato*, terasa pede dengan analisanya padahal salah paham dari awal. Saat twist jatuh: *underplayed* (diam/datar, bukan teriak). |
+| `neighbor` | **Teman Kos / Pelanggan Sebelah** | **`Iapetus`** | `1.00x` | Santai, cepat, hemat kata, sering memberi petunjuk atau peringatan jujur yang justru disalahartikan Raka. |
+| `kasir` / `barber` | **Kasir Minimarket / Mas Barber / Barista** | **`Charon`** | `1.00x` | Kalem, profesional-*deadpan*, terlalu harfiah dalam menanggapi asumsi sok tahu Raka. |
+| `figuran` / NPC cowok lain | **Pelanggan Tambahan / Tukang Parkir / Teman Lain** | **`Alnilam`** | `1.00x` | Tegas, jernih, kontras jelas dengan suara Raka maupun lawan bicara utama. |
+| `ibu` | **Ibu Kos (Bu Rohmah) / Ibu Warteg** | **`Kore`** | `1.00x` | Ramah-*deadpan*, menyampaikan aturan terbalik atau fakta telak dengan nada datar penuh kasih sayang. |
 
 ---
 

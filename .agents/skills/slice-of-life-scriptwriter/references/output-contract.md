@@ -45,7 +45,7 @@ Skema nyata di `engine/schema/timeline.schema.ts`:
 - `deliveryMode` *(wajib eksplisit)*: **`"inner_monologue_4th_wall"`** (mendukung VO orang pertama `raka_inner` + dialog in-world `raka_spoken` & `counterpart_spoken` + `silent_action`; pada `ep-020+`, `fourth_wall_stare` bersifat opsional `0–2` beat).
 - `clipType` *(wajib)*: `"episode"`.
 - `abtGate` *(wajib)*: objek dengan `inMediasRes0to3s: true`, `abtStructure: { andSituationDesire, butMicroObstacle, thereforeReaction }`, `ironyOrOpenEnding: true`, `noPreachyMoral: true`.
-- `defaultVoices` *(wajib)*: mapping `speaker` → nama suara Google AI Studio TTS (`"Puck"`, `"Fenrir"`, `"Kore"`, `"Charon"`).
+- `defaultVoices` *(wajib)*: mapping `speaker` → nama suara Google AI Studio TTS (`"Orus"` untuk `hero` Raka — otomatis *pitch* `1.14x` di `tts.ts`, `"Iapetus"` untuk `neighbor`, `"Charon"` untuk `kasir`/`barber`, `"Alnilam"` untuk NPC cowok tambahan, `"Kore"` untuk `ibu`).
 - `beats` *(array, min 1; tipikal `18–28` beat untuk `45–90 detik`)*:
   - `id` *(string, wajib)*
   - `role` *(string, wajib)*: deskripsi fungsi beat & clue (mis. `"Babak 1 - Clue 1 (VO)"`, `"Babak 3 - Reverse Twist"`).
@@ -89,8 +89,8 @@ Skema nyata di `engine/schema/timeline.schema.ts`:
     "noPreachyMoral": true
   },
   "defaultVoices": {
-    "hero": "Puck",
-    "neighbor": "Fenrir",
+    "hero": "Orus",
+    "neighbor": "Iapetus",
     "ibu": "Kore"
   },
   "beats": [

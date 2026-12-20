@@ -153,9 +153,26 @@ function trimAndTightenWavSilence(
   return wrapPcmToWav(Buffer.concat(keptChunks), sampleRate);
 }
 
-function applyTempoFfmpeg(wavBuffer: Buffer, tempo?: number): Buffer {
-  if (!tempo || Math.abs(tempo - 1.0) < 0.015) return wavBuffer;
-  const clamped = Math.max(0.75, Math.min(1.45, tempo));
+function applyTempoFfmpeg(wavBuffer: Buffer, tempo?: number, pitch = 1.0): Buffer {
+  const clampedTempo = tempo ? Math.max(0.75, Math.min(1.45, tempo)) : 1.0;
+  const clampedPitch = Math.max(0.75, Math.min(1.45, pitch));
+  const needsTempo = Math.abs(clampedTempo - 1.0) >= 0.015;
+  const needsPitch = Math.abs(clampedPitch - 1.0) >= 0.005;
+  if (!needsTempo && !needsPitch) return wavBuffer;
+
+  const sampleRate = inspectWavHeader(wavBuffer)?.sampleRate ?? 24000;
+  const filters: string[] = [];
+  if (needsPitch) {
+    const shiftedRate = Math.round(sampleRate * clampedPitch);
+    const compensatedTempo = clampedTempo / clampedPitch;
+    filters.push(`asetrate=${shiftedRate}`, `aresample=${sampleRate}`);
+    if (Math.abs(compensatedTempo - 1.0) >= 0.015) {
+      filters.push(`atempo=${compensatedTempo.toFixed(3)}`);
+    }
+  } else {
+    filters.push(`atempo=${clampedTempo.toFixed(3)}`);
+  }
+
   const tmpIn = path.join(os.tmpdir(), `sol_tts_in_${process.pid}_${Date.now()}.wav`);
   const tmpOut = path.join(os.tmpdir(), `sol_tts_out_${process.pid}_${Date.now()}.wav`);
   try {
@@ -169,7 +186,7 @@ function applyTempoFfmpeg(wavBuffer: Buffer, tempo?: number): Buffer {
         '-i',
         tmpIn,
         '-filter:a',
-        `atempo=${clamped.toFixed(3)}`,
+        filters.join(','),
         '-ac',
         '1',
         '-ar',
@@ -183,7 +200,7 @@ function applyTempoFfmpeg(wavBuffer: Buffer, tempo?: number): Buffer {
     return fs.readFileSync(tmpOut);
   } catch (err) {
     throw new Error(
-      `[TTS Tempo] FFmpeg atempo (${clamped.toFixed(3)}x) failed: ${err instanceof Error ? err.message : String(err)}`,
+      `[TTS Tempo/Pitch] FFmpeg filter (${filters.join(',')}) failed: ${err instanceof Error ? err.message : String(err)}`,
     );
   } finally {
     if (fs.existsSync(tmpIn)) fs.unlinkSync(tmpIn);
@@ -450,23 +467,47 @@ const AUDITION_TEXT =
 const AUDITION_STYLE =
   'urgent crisp close-mic Indonesian male storyteller, tight punchy cadence, clear consonants, dry studio broadcast delivery, slight narrative tension without shouting';
 
-async function runVoiceAudition(client: GoogleGenAI | null, model: string): Promise<void> {
+const RAKA_V7_DEFAULT_PITCH = 1.14;
+const AUDITION_DEFAULT_PITCH = RAKA_V7_DEFAULT_PITCH;
+const AUDITION_DEFAULT_TEMPO = 1.28;
+
+async function runVoiceAudition(
+  client: GoogleGenAI | null,
+  model: string,
+  options: { pitch: number; tempo: number; force: boolean },
+): Promise<void> {
   const auditionDir = path.join(EPISODES_DIR, '_voice_audition');
-  fs.mkdirSync(auditionDir, { recursive: true });
-  console.log(`[TTS Audition] Model=${model}, voices=${AUDITION_VOICES.join(', ')}`);
+  const rawDir = path.join(auditionDir, '_raw');
+  fs.mkdirSync(rawDir, { recursive: true });
+  console.log(
+    `[TTS Audition] Model=${model}, pitch=${options.pitch.toFixed(2)}x, tempo=${options.tempo.toFixed(2)}x, voices=${AUDITION_VOICES.join(', ')}`,
+  );
+
+  const rawByVoice = new Map<string, Buffer>();
 
   for (let i = 0; i < AUDITION_VOICES.length; i++) {
     const voice = AUDITION_VOICES[i];
-    const filename = `${String(i + 1).padStart(2, '0')}_${voice}.wav`;
+    const filename = `${String(i + 1).padStart(2, '0')}_${voice}_p${Math.round(options.pitch * 100)}.wav`;
+    const rawPath = path.join(rawDir, `${voice}.wav`);
     const outPath = path.join(auditionDir, filename);
-    console.log(`[TTS Audition] Generating ${filename} (${voice})...`);
 
-    const rawWav = client
-      ? await synthesizeBeatWav(client, model, AUDITION_TEXT, voice, AUDITION_STYLE)
-      : await synthesizeBeatViaCli(model, AUDITION_TEXT, voice, outPath, AUDITION_STYLE);
+    let rawWav: Buffer;
+    if (fs.existsSync(rawPath) && !options.force) {
+      console.log(`[TTS Audition Cache] ${voice} -> ${filename}`);
+      rawWav = fs.readFileSync(rawPath);
+    } else {
+      console.log(`[TTS Audition Gen] ${voice} -> ${filename}...`);
+      rawWav = client
+        ? await synthesizeBeatWav(client, model, AUDITION_TEXT, voice, AUDITION_STYLE)
+        : await synthesizeBeatViaCli(model, AUDITION_TEXT, voice, rawPath, AUDITION_STYLE);
+      if (client) {
+        fs.writeFileSync(rawPath, rawWav);
+      }
+    }
+    rawByVoice.set(voice, rawWav);
 
-    const tempoWav = applyTempoFfmpeg(rawWav, 1.22);
-    const trimmedWav = trimAndTightenWavSilence(tempoWav);
+    const pitchedWav = applyTempoFfmpeg(rawWav, options.tempo, options.pitch);
+    const trimmedWav = trimAndTightenWavSilence(pitchedWav, 0.02, 0.04, 0.14);
     const finalWav = applyInnerMonologueFilterFfmpeg(trimmedWav);
     fs.writeFileSync(outPath, finalWav);
 
@@ -474,6 +515,23 @@ async function runVoiceAudition(client: GoogleGenAI | null, model: string): Prom
     console.log(
       `  -> ${filename}: ${metrics.durationSec}s (${finalWav.length} bytes)`,
     );
+  }
+
+  // Generate 3-level pitch ladder on Iapetus & Orus (0 extra API calls) so user can fine-tune exact pitch
+  const ladderPitches = [1.14, 1.2, 1.26];
+  const ladderVoice = 'Orus';
+  const baseRaw = rawByVoice.get(ladderVoice);
+  if (baseRaw) {
+    for (const p of ladderPitches) {
+      const ladderName = `pitch_ladder_${ladderVoice}_p${Math.round(p * 100)}.wav`;
+      const ladderPath = path.join(auditionDir, ladderName);
+      const pitched = applyTempoFfmpeg(baseRaw, options.tempo, p);
+      const trimmed = trimAndTightenWavSilence(pitched, 0.02, 0.04, 0.14);
+      const finalWav = applyInnerMonologueFilterFfmpeg(trimmed);
+      fs.writeFileSync(ladderPath, finalWav);
+      const metrics = parseWavAndExtractEnvelope(finalWav, FPS);
+      console.log(`  -> ${ladderName}: ${metrics.durationSec}s (${finalWav.length} bytes)`);
+    }
   }
 
   console.log(`[TTS Audition] Done! Files saved to: ${auditionDir}`);
@@ -485,23 +543,51 @@ async function main() {
   const force = args.includes('--force');
   const modelFlagIdx = args.indexOf('--model');
   const cliModelOverride = modelFlagIdx >= 0 ? args[modelFlagIdx + 1] : undefined;
-  const episodeId = args.find(
-    (a, idx) => !a.startsWith('--') && (modelFlagIdx < 0 || idx !== modelFlagIdx + 1),
-  );
+  const pitchFlagIdx = args.indexOf('--pitch');
+  const cliPitchRaw = pitchFlagIdx >= 0 ? args[pitchFlagIdx + 1] : undefined;
+  const cliPitch = cliPitchRaw ? Number(cliPitchRaw) : undefined;
+  if (pitchFlagIdx >= 0 && (!cliPitch || Number.isNaN(cliPitch) || cliPitch < 0.75 || cliPitch > 1.45)) {
+    console.error('Invalid --pitch value. Expected number between 0.75 and 1.45 (e.g. --pitch 1.20).');
+    process.exit(1);
+  }
+  const tempoFlagIdx = args.indexOf('--tempo');
+  const cliTempoRaw = tempoFlagIdx >= 0 ? args[tempoFlagIdx + 1] : undefined;
+  const cliTempo = cliTempoRaw ? Number(cliTempoRaw) : undefined;
+  if (tempoFlagIdx >= 0 && (!cliTempo || Number.isNaN(cliTempo) || cliTempo < 0.75 || cliTempo > 1.45)) {
+    console.error('Invalid --tempo value. Expected number between 0.75 and 1.45 (e.g. --tempo 1.28).');
+    process.exit(1);
+  }
+
+  const valueArgIndices = new Set<number>();
+  if (modelFlagIdx >= 0) valueArgIndices.add(modelFlagIdx + 1);
+  if (pitchFlagIdx >= 0) valueArgIndices.add(pitchFlagIdx + 1);
+  if (tempoFlagIdx >= 0) valueArgIndices.add(tempoFlagIdx + 1);
+
+  const episodeId = args.find((a, idx) => !a.startsWith('--') && !valueArgIndices.has(idx));
 
   const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
   const model = cliModelOverride || process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
   const client = apiKey ? new GoogleGenAI({ apiKey, httpOptions: { apiVersion: 'v1beta' } }) : null;
 
   if (isAudition) {
-    await runVoiceAudition(client, model);
+    await runVoiceAudition(client, model, {
+      pitch: cliPitch ?? AUDITION_DEFAULT_PITCH,
+      tempo: cliTempo ?? AUDITION_DEFAULT_TEMPO,
+      force,
+    });
     return;
   }
 
   if (!episodeId) {
-    console.error('Usage: npm run tts -- <episodeId> [--force] [--model <tts-model>] | --audition');
+    console.error(
+      'Usage: npm run tts -- <episodeId> [--force] [--model <tts-model>] [--pitch <0.75..1.45>] | --audition [--pitch <0.75..1.45>] [--tempo <0.75..1.45>]',
+    );
     process.exit(1);
   }
+
+  const envPitch = process.env.GEMINI_TTS_PITCH ? Number(process.env.GEMINI_TTS_PITCH) : undefined;
+  const epMatch = episodeId.match(/^ep-(\d+)/i);
+  const epNum = epMatch ? Number(epMatch[1]) : 0;
 
   const epDir = episodeDir(episodeId);
   const scriptPath = path.join(epDir, 'script.beats.json');
@@ -513,6 +599,11 @@ async function main() {
   const scriptData = ScriptBeatsFileSchema.parse(
     JSON.parse(fs.readFileSync(scriptPath, 'utf-8')),
   );
+  const isStory60s = scriptData.clipType === 'story_60s';
+  const isV7Ep = scriptData.clipType === 'episode' && epNum >= 20;
+  const heroPitch =
+    cliPitch ??
+    (envPitch && !Number.isNaN(envPitch) ? envPitch : isV7Ep ? RAKA_V7_DEFAULT_PITCH : 1.0);
 
   // ABT + Hook Gatekeeper (Wajib lolos 3 cek biner sebelum TTS / JSON Storyboard)
   const endingTexts = scriptData.beats.slice(-2).map((b) => b.text);
@@ -618,8 +709,10 @@ async function main() {
     const lipSync = !isInnerMonologue;
     const audioEffect = isInnerMonologue ? 'inner_monologue' : 'none';
 
-    const voice = beat.voice || scriptData.defaultVoices[beat.speaker] || 'Puck';
+    const fallbackVoice = beat.speaker === 'hero' && isV7Ep ? 'Orus' : 'Puck';
+    const voice = beat.voice || scriptData.defaultVoices[beat.speaker] || fallbackVoice;
     const beatStyle = beat.style ?? '';
+    const beatPitch = beat.speaker === 'hero' ? heroPitch : 1.0;
     const wavFilename = `${beat.id}.wav`;
     const wavPath = path.join(audioDir, wavFilename);
     const publicWavPath = path.join(pubAudioDir, wavFilename);
@@ -636,12 +729,12 @@ async function main() {
     let rawWavBuffer: Buffer;
     if (cacheHit) {
       console.log(
-        `[TTS Cache] ${wavFilename} (type=${resolvedDeliveryType}, tempo=${beat.tempo ?? 1.0}x)`,
+        `[TTS Cache] ${wavFilename} (type=${resolvedDeliveryType}, tempo=${beat.tempo ?? 1.0}x, pitch=${beatPitch.toFixed(2)}x)`,
       );
       rawWavBuffer = fs.readFileSync(wavPath);
     } else {
       console.log(
-        `[TTS Gen] ${beat.id} (${beat.speaker}/${voice}, type=${resolvedDeliveryType}, tempo=${beat.tempo ?? 1.0}x)`,
+        `[TTS Gen] ${beat.id} (${beat.speaker}/${voice}, type=${resolvedDeliveryType}, tempo=${beat.tempo ?? 1.0}x, pitch=${beatPitch.toFixed(2)}x)`,
       );
       if (client) {
         rawWavBuffer = await synthesizeBeatWav(client, model, beat.text, voice, beat.style);
@@ -659,8 +752,13 @@ async function main() {
       fs.writeFileSync(cachePath, JSON.stringify(ttsCache, null, 2));
     }
 
-    const tempoAdjustedWav = applyTempoFfmpeg(rawWavBuffer, beat.tempo);
-    const trimmedWav = trimAndTightenWavSilence(tempoAdjustedWav);
+    const tempoAdjustedWav = applyTempoFfmpeg(rawWavBuffer, beat.tempo, beatPitch);
+    const trimmedWav = trimAndTightenWavSilence(
+      tempoAdjustedWav,
+      beatPitch > 1.05 ? 0.02 : 0.03,
+      beatPitch > 1.05 ? 0.04 : 0.06,
+      beatPitch > 1.05 ? 0.14 : 0.24,
+    );
     const finalWav = isInnerMonologue
       ? applyInnerMonologueFilterFfmpeg(trimmedWav)
       : trimmedWav;
@@ -706,10 +804,6 @@ async function main() {
   fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
 
   // Zero-Float Context Isolation: compact summary (<1KB) for LLM consumption
-  const epMatch = episodeId.match(/^ep-(\d+)/i);
-  const epNum = epMatch ? Number(epMatch[1]) : 0;
-  const isStory60s = scriptData.clipType === 'story_60s';
-  const isV7Ep = scriptData.clipType === 'episode' && epNum >= 20;
   const targetMin = isStory60s ? 52 : isV7Ep ? 45 : 18;
   const targetMax = isStory60s ? 62 : isV7Ep ? 60 : 28;
   const withinSweetSpot =
